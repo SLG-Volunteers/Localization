@@ -71746,6 +71746,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Pollution Grace">
         <source xml:space="preserve">Pollution Grace</source>
+        <target state="translated">Загрязнённое</target>
       </trans-unit>
       <trans-unit id="Pollution Containment" xml:space="preserve">
         <source xml:space="preserve">Pollution Containment</source>
@@ -71985,6 +71986,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="{0} pipe segment(s), {1} node(s), {2} conflicted. {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> pipe segment(s), <ph id="1">{1}</ph> node(s), <ph id="2">{2}</ph> conflicted. <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> сегменты труб, <ph id="1">{1}</ph> узлы, <ph id="2">{2}</ph> конфликтует. <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Pipe Networks" xml:space="preserve">
         <source xml:space="preserve">Pipe Networks</source>
@@ -72003,6 +72005,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Can't change the shape of a block within another world object.">
         <source xml:space="preserve">Can't change the shape of a block within another world object.</source>
+        <target state="translated">Нельзя изменить форму блока внутри другого объекта.</target>
       </trans-unit>
       <trans-unit id="You don't meet the requirements to build this shape." xml:space="preserve">
         <source xml:space="preserve">You don't meet the requirements to build this shape.</source>
@@ -72018,6 +72021,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="ProduceGarbage.ItemUsed">
         <source xml:space="preserve">ProduceGarbage.ItemUsed</source>
+        <target state="translated">ПроизводитьМусор.Использовать</target>
       </trans-unit>
       <trans-unit id="Cannot pick up while recycling an item." xml:space="preserve">
         <source xml:space="preserve">Cannot pick up while recycling an item.</source>
@@ -72029,6 +72033,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Recycler Item">
         <source xml:space="preserve">Recycler Item</source>
+        <target state="translated">Предмет для переработки</target>
       </trans-unit>
       <trans-unit id="Soil {0}" xml:space="preserve">
         <source xml:space="preserve">Soil <ph id="0">{0}</ph></source>
@@ -72092,18 +72097,23 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Star investment: {0}">
         <source xml:space="preserve">Star investment: <ph id="0">{0}</ph></source>
+        <target state="translated">Звездные инвестиции: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} already has all the stars it needs.">
         <source xml:space="preserve"><ph id="0">{0}</ph> already has all the stars it needs.</source>
+        <target state="translated"><ph id="0">{0}</ph> уже имеет все необходимые звёзды.</target>
       </trans-unit>
       <trans-unit id="You have no stars available to invest.">
         <source xml:space="preserve">You have no stars available to invest.</source>
+        <target state="translated">У вас нет звёзд для инвестирования.</target>
       </trans-unit>
       <trans-unit id="Invest 1 star into {0}? ({1}/{2} invested so far). Stars invested here are not refundable.">
         <source xml:space="preserve">Invest 1 star into <ph id="0">{0}</ph>? (<ph id="1">{1}</ph>/<ph id="2">{2}</ph> invested so far). Stars invested here are not refundable.</source>
+        <target state="translated">Вложить 1 звезду в <ph id="0">{0}</ph>? (<ph id="1">{1}</ph>/<ph id="2">{2}</ph> вложено на данный момент). Вложенные здесь звёзды не подлежат возврату.</target>
       </trans-unit>
       <trans-unit id="Benefits are active.">
         <source xml:space="preserve">Benefits are active.</source>
+        <target state="translated">Преимущества активны.</target>
       </trans-unit>
       <trans-unit id="Benefits are inactive until all requirements are met." xml:space="preserve">
         <source xml:space="preserve">Benefits are inactive until all requirements are met.</source>
@@ -72111,12 +72121,15 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="{0} has received all required stars!">
         <source xml:space="preserve"><ph id="0">{0}</ph> has received all required stars!</source>
+        <target state="translated"><ph id="0">{0}</ph> получил все необходимые звёзды!</target>
       </trans-unit>
       <trans-unit id="crafting within {0} blocks">
         <source xml:space="preserve">crafting within <ph id="0">{0}</ph> blocks</source>
+        <target state="translated">Изготовление внутри <ph id="0">{0}</ph> блоков</target>
       </trans-unit>
       <trans-unit id="crafting throughout the assigned settlement">
         <source xml:space="preserve">crafting throughout the assigned settlement</source>
+        <target state="translated">создание предметов по всему назначенному поселению</target>
       </trans-unit>
       <trans-unit id="Enable/Disable fly mode">
         <source xml:space="preserve">Enable/Disable fly mode</source>
@@ -72249,6 +72262,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="myweather">
         <source xml:space="preserve">myweather</source>
+        <target state="translated">Мояпогода</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="List of commands to change the weather for yourself only." xml:space="preserve">
@@ -72288,6 +72302,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="The catalyst this filter consumes: how many are stocked in the linked inventories, and the charge left on the loaded one.">
         <source xml:space="preserve">The catalyst this filter consumes: how many are stocked in the linked inventories, and the charge left on the loaded one.</source>
+        <target state="translated">Катализатор, который расходует этот фильтр: сколько его осталось в связанных с ним запасах и сколько заряда осталось в загруженном фильтре.</target>
       </trans-unit>
       <trans-unit id="Catalyst" xml:space="preserve">
         <source xml:space="preserve">Catalyst</source>
@@ -72295,18 +72310,22 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.">
         <source xml:space="preserve">Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.</source>
+        <target state="translated">Твердые побочные продукты, улавливаемые этим фильтром: по мере обработки жидкости они накапливаются и по мере заполнения выбрасываются в виде блока.</target>
       </trans-unit>
       <trans-unit id="Squash Population Threshold">
         <source xml:space="preserve">Squash Population Threshold</source>
+        <target state="translated">Порог численности кабачков</target>
       </trans-unit>
       <trans-unit id="Squash Max Deferral Hours">
         <source xml:space="preserve">Squash Max Deferral Hours</source>
+        <target state="translated">Максимум часов отсрочки кабачков</target>
       </trans-unit>
       <trans-unit id="Skip the hourly stats squash while online player count exceeds this, since the LiteDB churn it causes competes with live gameplay for GC time. Set to 0 to disable.">
         <source xml:space="preserve">Skip the hourly stats squash while online player count exceeds this, since the LiteDB churn it causes competes with live gameplay for GC time. Set to 0 to disable.</source>
       </trans-unit>
       <trans-unit id="Even if the server stays busy, force a squash after this many hours so the backlog can't grow unbounded.">
         <source xml:space="preserve">Even if the server stays busy, force a squash after this many hours so the backlog can't grow unbounded.</source>
+        <target state="translated">Даже если сервер будет загружен, принудительно завершайте работу через указанное количество часов, чтобы бэклог не рос бесконтрольно.</target>
       </trans-unit>
       <trans-unit id="Sets a pollution layer value (soil/heavymineral/chemical/acidrain), on your claim or on every claim within a radius." xml:space="preserve">
         <source xml:space="preserve">Sets a pollution layer value (soil/heavymineral/chemical/acidrain), on your claim or on every claim within a radius.</source>
@@ -72566,6 +72585,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Agriculture Research Paper Basic">
         <source xml:space="preserve">Agriculture Research Paper Basic</source>
+        <target state="translated">Базовое исследование по сельскому хозяйству</target>
       </trans-unit>
       <trans-unit id="Gathering Research Paper Advanced" xml:space="preserve">
         <source xml:space="preserve">Gathering Research Paper Advanced</source>
@@ -72573,12 +72593,15 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Layout Defaults Applied">
         <source xml:space="preserve">Layout Defaults Applied</source>
+        <target state="translated">Применены настройки макета по умолчанию</target>
       </trans-unit>
       <trans-unit id="Your weather is back on the shared server weather.">
         <source xml:space="preserve">Your weather is back on the shared server weather.</source>
+        <target state="translated">Ваша погода снова на общем сервере.</target>
       </trans-unit>
       <trans-unit id="Weather set to {0} for you only. Use /myweather reset to rejoin everyone.">
         <source xml:space="preserve">Weather set to <ph id="0">{0}</ph> for you only. Use /myweather reset to rejoin everyone.</source>
+        <target state="translated">Погода установлена на <ph id="0">{0}</ph> только для Вас. Используйте /myweather reset, чтобы снова присоединиться ко всем.</target>
       </trans-unit>
       <trans-unit id="light rain" xml:space="preserve">
         <source xml:space="preserve">light rain</source>
@@ -72598,6 +72621,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="MyWeather">
         <source xml:space="preserve">MyWeather</source>
+        <target state="translated">МояПогода</target>
       </trans-unit>
       <trans-unit id="Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone." xml:space="preserve">
         <source xml:space="preserve">Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone.</source>
@@ -72617,12 +72641,15 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="MyTime">
         <source xml:space="preserve">MyTime</source>
+        <target state="translated">МоёВремя</target>
       </trans-unit>
       <trans-unit id="Building dimensions must be between 1 and {0}.">
         <source xml:space="preserve">Building dimensions must be between 1 and <ph id="0">{0}</ph>.</source>
+        <target state="translated">Размеры здания должны быть от 1 до <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Stories must be between 1 and {0}.">
         <source xml:space="preserve">Stories must be between 1 and <ph id="0">{0}</ph>.</source>
+        <target state="translated">Истории должны быть от 1 до <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Building would exceed the world height." xml:space="preserve">
         <source xml:space="preserve">Building would exceed the world height.</source>
@@ -72650,6 +72677,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Apply tag config to other recipes">
         <source xml:space="preserve">Apply tag config to other recipes</source>
+        <target state="translated">Применить конфигурацию тегов к другим рецептам</target>
       </trans-unit>
       <trans-unit id="Synthetic Phosphate Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Synthetic Phosphate Fertilizer</source>
@@ -72750,6 +72778,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="machine">
         <source xml:space="preserve">machine</source>
+        <target state="translated">Машина</target>
       </trans-unit>
       <trans-unit id="Used as Catalyst in" xml:space="preserve">
         <source xml:space="preserve">Used as Catalyst in</source>
@@ -72773,12 +72802,15 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="The container's load wouldn't fit back in and is still on the loader.">
         <source xml:space="preserve">The container's load wouldn't fit back in and is still on the loader.</source>
+        <target state="translated">Груз из контейнера не поместился обратно и остался на погрузчике.</target>
       </trans-unit>
       <trans-unit id="Use the loader's controls to pick up and set down containers.">
         <source xml:space="preserve">Use the loader's controls to pick up and set down containers.</source>
+        <target state="translated">Используйте элементы управления погрузчиком, чтобы поднимать и опускать контейнеры.</target>
       </trans-unit>
       <trans-unit id="{0} pollution set to {1:0.00} on {2} claim(s).">
         <source xml:space="preserve"><ph id="0">{0}</ph> pollution set to <ph id="1">{1:0.00}</ph> on <ph id="2">{2}</ph> claim(s).</source>
+        <target state="translated"><ph id="0">{0}</ph>загрязнения установлен на <ph id="1">{1:0.00}</ph> на <ph id="2">{2}</ph> претензия(и).</target>
       </trans-unit>
       <trans-unit id="{0} decontamination pending set to {1:0.00} on {2} claim(s)." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> decontamination pending set to <ph id="1">{1:0.00}</ph> on <ph id="2">{2}</ph> claim(s).</source>
@@ -72798,9 +72830,11 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="It still holds {0} L of {1}, which will spill on the spot — a polluting fluid applies its ground pollution immediately.">
         <source xml:space="preserve">It still holds <ph id="0">{0}</ph> L of <ph id="1">{1}</ph>, which will spill on the spot — a polluting fluid applies its ground pollution immediately.</source>
+        <target state="translated">Это всё ещё актуально <ph id="0">{0}</ph>Л на <ph id="1">{1}</ph>, которая разольется на месте — загрязняющая жидкость сразу же попадает в почву.</target>
       </trans-unit>
       <trans-unit id=" ({0} yield)">
         <source xml:space="preserve"> (<ph id="0">{0}</ph> yield)</source>
+        <target state="translated">(<ph id="0">{0}</ph> доходность)</target>
       </trans-unit>
       <trans-unit id="{0} Output{1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> Output<ph id="1">{1}</ph></source>
@@ -72868,15 +72902,19 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="Interactions: proxied {0} installed-component interaction(s) onto module items.">
         <source xml:space="preserve">Interactions: proxied <ph id="0">{0}</ph> installed-component interaction(s) onto module items.</source>
+        <target state="translated">Взаимодействия: проксированные <ph id="0">{0}</ph> взаимодействие(я) установленных компонентов с элементами модуля.</target>
       </trans-unit>
       <trans-unit id="Rejected game value {0} for {1}: not compatible with {2}.">
         <source xml:space="preserve">Rejected game value <ph id="0">{0}</ph> for <ph id="1">{1}</ph>: not compatible with <ph id="2">{2}</ph>.</source>
+        <target state="translated">Отклоненная игровая ценность <ph id="0">{0}</ph> для <ph id="1">{1}</ph>: несовместим с <ph id="2">{2}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} chance of {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> chance of <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> шанс <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id=" except with {0}">
         <source xml:space="preserve"> except with <ph id="0">{0}</ph></source>
+        <target state="translated">кроме как с <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Install modules below to apply bonuses to this workbench." xml:space="preserve">
         <source xml:space="preserve">Install modules below to apply bonuses to this workbench.</source>
@@ -72884,6 +72922,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="Can't stack more than {0} objects on top of each other.">
         <source xml:space="preserve">Can't stack more than <ph id="0">{0}</ph> objects on top of each other.</source>
+        <target state="translated">Нельзя складывать больше чем <ph id="0">{0}</ph> объекты друг на друге.</target>
       </trans-unit>
       <trans-unit id="No Access">
         <source xml:space="preserve">No Access</source>
@@ -72907,6 +72946,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="In-World Sale">
         <source xml:space="preserve">In-World Sale</source>
+        <target state="translated">Мировая распродажа</target>
       </trans-unit>
       <trans-unit id="A placed object sold where it stands, rather than goods sold through a store.">
         <source xml:space="preserve">A placed object sold where it stands, rather than goods sold through a store.</source>
@@ -72922,6 +72962,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="There is nothing to copy in this entry.">
         <source xml:space="preserve">There is nothing to copy in this entry.</source>
+        <target state="translated">В этой записи нечего копировать.</target>
       </trans-unit>
       <trans-unit id="Your clipboard is empty." xml:space="preserve">
         <source xml:space="preserve">Your clipboard is empty.</source>
@@ -72929,12 +72970,15 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="{0}: ignoring a {1} target of {2} slots, keeping the current inventory size.">
         <source xml:space="preserve"><ph id="0">{0}</ph>: ignoring a <ph id="1">{1}</ph> target of <ph id="2">{2}</ph> slots, keeping the current inventory size.</source>
+        <target state="translated"><ph id="0">{0}</ph>: игнорировать <ph id="1">{1}</ph> цель <ph id="2">{2}</ph> слотов, сохраняя текущий размер инвентаря.</target>
       </trans-unit>
       <trans-unit id="Slow world object {0}: {1} took {2:F0}ms (Pos: {3}, Owner: {4})">
         <source xml:space="preserve">Slow world object <ph id="0">{0}</ph>: <ph id="1">{1}</ph> took <ph id="2">{2:F0}</ph>ms (Pos: <ph id="3">{3}</ph>, Owner: <ph id="4">{4}</ph>)</source>
+        <target state="translated">Медленный объект мира <ph id="0">{0}</ph>: <ph id="1">{1}</ph> брать <ph id="2">{2:F0}</ph>мс (Поз. <ph id="3">{3}</ph>, Владелец: <ph id="4">{4}</ph>)</target>
       </trans-unit>
       <trans-unit id="Attempt interact on missing component type {0} '{1}'.">
         <source xml:space="preserve">Attempt interact on missing component type <ph id="0">{0}</ph> '<ph id="1">{1}</ph>'.</source>
+        <target state="translated">Попытка взаимодействия с отсутствующим типом компонента <ph id="0">{0}</ph> '<ph id="1">{1}</ph>'.</target>
       </trans-unit>
       <trans-unit id="Raises the table's required room tier by {0}. Installing is blocked unless the room already meets the raised requirement." xml:space="preserve">
         <source xml:space="preserve">Raises the table's required room tier by <ph id="0">{0}</ph>. Installing is blocked unless the room already meets the raised requirement.</source>
@@ -72942,9 +72986,11 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="Table '{0}' references unregistered module slot tag(s): {1}. These slots are skipped.">
         <source xml:space="preserve">Table '<ph id="0">{0}</ph>' references unregistered module slot tag(s): <ph id="1">{1}</ph>. These slots are skipped.</source>
+        <target state="translated">Стол '<ph id="0">{0}</ph>' ссылается на незарегистрированный тег(и) слота модуля: <ph id="1">{1}</ph>. Эти слоты пропущены.</target>
       </trans-unit>
       <trans-unit id="{0} was cancelled, collect its items instead.">
         <source xml:space="preserve"><ph id="0">{0}</ph> was cancelled, collect its items instead.</source>
+        <target state="translated"><ph id="0">{0}</ph> был отменен, вместо этого соберите его предметы.</target>
       </trans-unit>
       <trans-unit id="Module slot '{0}' of {1} is no longer registered (mod removed?). Its module is preserved but hidden until the slot is registered again.">
         <source xml:space="preserve">Module slot '<ph id="0">{0}</ph>' of <ph id="1">{1}</ph> is no longer registered (mod removed?). Its module is preserved but hidden until the slot is registered again.</source>
@@ -72971,9 +73017,11 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="This sorter is mid-item. Its contents will be carried with it.">
         <source xml:space="preserve">This sorter is mid-item. Its contents will be carried with it.</source>
+        <target state="translated">Этот сортировщик находится в середине списка. Его содержимое будет перенесено вместе с ним.</target>
       </trans-unit>
       <trans-unit id="Requirements raised by installed modules aren't met: module effects are disabled and the object runs at its base requirements.">
         <source xml:space="preserve">Requirements raised by installed modules aren't met: module effects are disabled and the object runs at its base requirements.</source>
+        <target state="translated">Требования, предъявляемые установленными модулями, не выполняются: эффекты модулей отключены, и объект работает в соответствии с базовыми требованиями.</target>
       </trans-unit>
       <trans-unit id="Installed modules are permanent and can't be cleared." xml:space="preserve">
         <source xml:space="preserve">Installed modules are permanent and can't be cleared.</source>
@@ -72981,6 +73029,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="{0} does not carry a module slot tag this table accepts ({1}).">
         <source xml:space="preserve"><ph id="0">{0}</ph> does not carry a module slot tag this table accepts (<ph id="1">{1}</ph>).</source>
+        <target state="translated"><ph id="0">{0}</ph> не имеет тега слота модуля, который принимает эта таблица (<ph id="1">{1}</ph>).</target>
       </trans-unit>
       <trans-unit id="Module install confirmation for {0} by {1} was never answered; reverting the install.">
         <source xml:space="preserve">Module install confirmation for <ph id="0">{0}</ph> by <ph id="1">{1}</ph> was never answered; reverting the install.</source>
