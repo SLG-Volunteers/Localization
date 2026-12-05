@@ -10696,7 +10696,7 @@
       </trans-unit>
       <trans-unit id="Invalid ip address or hostname" xml:space="preserve">
         <source xml:space="preserve">Invalid ip address or hostname</source>
-        <target xml:space="preserve" state="translated">Неверный IP или имя</target>
+        <target xml:space="preserve" state="translated">Неверный IP-адрес или имя хоста</target>
       </trans-unit>
       <trans-unit id="Amount:" xml:space="preserve">
         <source xml:space="preserve">Amount:</source>
@@ -12025,7 +12025,7 @@
       </trans-unit>
       <trans-unit id="psi" xml:space="preserve">
         <source xml:space="preserve">psi</source>
-        <target xml:space="preserve" state="translated">psi</target>
+        <target xml:space="preserve" state="translated">ф/кв. дюйм</target>
       </trans-unit>
       <trans-unit id="Repetitions:" xml:space="preserve">
         <source xml:space="preserve">Repetitions:</source>
@@ -12141,7 +12141,7 @@
       </trans-unit>
       <trans-unit id="Okay" xml:space="preserve">
         <source xml:space="preserve">Okay</source>
-        <target xml:space="preserve" state="translated">OK</target>
+        <target xml:space="preserve" state="translated">Окей</target>
       </trans-unit>
       <trans-unit id="Select All" xml:space="preserve">
         <source xml:space="preserve">Select All</source>
@@ -19468,11 +19468,11 @@
       </trans-unit>
       <trans-unit id="[When carried, use right-click to place.]" xml:space="preserve">
         <source xml:space="preserve">[When carried, use right-click to place.]</source>
-        <target xml:space="preserve" state="translated">[При переносе в руках, используйте ПКМ, чтобы положить.]</target>
+        <target xml:space="preserve" state="translated">[При переносе в руках, используйте ПКМ, чтобы разместить.]</target>
       </trans-unit>
       <trans-unit id="[When carried, use hammer to construct, or right-click to stack.]" xml:space="preserve">
         <source xml:space="preserve">[When carried, use hammer to construct, or right-click to stack.]</source>
-        <target xml:space="preserve" state="translated">[При переносе в руках, используйте молоток что бы строить или ПКМ что бы положить.]</target>
+        <target xml:space="preserve" state="translated">[При переносе в руках, используйте молоток что бы строить или ПКМ что бы сложить.]</target>
       </trans-unit>
       <trans-unit id="on table" xml:space="preserve">
         <source xml:space="preserve">on table</source>
@@ -23581,7 +23581,7 @@
       </trans-unit>
       <trans-unit id="rShift" xml:space="preserve">
         <source xml:space="preserve">rShift</source>
-        <target xml:space="preserve" state="translated">rShift</target>
+        <target xml:space="preserve" state="translated">пШифт</target>
       </trans-unit>
       <trans-unit id="Help" xml:space="preserve">
         <source xml:space="preserve">Help</source>
@@ -23674,7 +23674,7 @@
       </trans-unit>
       <trans-unit id="EconomyManager" xml:space="preserve">
         <source xml:space="preserve">EconomyManager</source>
-        <target xml:space="preserve" state="translated">EconomyManager</target>
+        <target xml:space="preserve" state="translated">Менеджер по экономике</target>
       </trans-unit>
       <trans-unit id="ViewTypeData" xml:space="preserve">
         <source xml:space="preserve">ViewTypeData</source>
@@ -23686,15 +23686,15 @@
       </trans-unit>
       <trans-unit id="Mod Object" xml:space="preserve">
         <source xml:space="preserve">Mod Object</source>
-        <target xml:space="preserve" state="translated">Mod Object</target>
+        <target xml:space="preserve" state="translated">Модифицированный объект</target>
       </trans-unit>
       <trans-unit id="Mod Item" xml:space="preserve">
         <source xml:space="preserve">Mod Item</source>
-        <target xml:space="preserve" state="translated">Mod Item</target>
+        <target xml:space="preserve" state="translated">Модифицированный предмет</target>
       </trans-unit>
       <trans-unit id="Mod Benefit" xml:space="preserve">
         <source xml:space="preserve">Mod Benefit</source>
-        <target xml:space="preserve" state="translated">Mod Benefit</target>
+        <target xml:space="preserve" state="translated">Польза модификации</target>
       </trans-unit>
       <trans-unit id="A dead snapping turtle." xml:space="preserve">
         <source xml:space="preserve">A dead snapping turtle.</source>
@@ -25293,7 +25293,7 @@
       </trans-unit>
       <trans-unit id="The rate of carbon dioxide being released in Parts Per Million." xml:space="preserve">
         <source xml:space="preserve">The rate of carbon dioxide being released in Parts Per Million.</source>
-        <target xml:space="preserve" state="translated">Скорость выброса CO2 в PPM.</target>
+        <target xml:space="preserve" state="translated">Скорость выделения углекислого газа в миллионных долях.</target>
       </trans-unit>
       <trans-unit id="{0} has stashed following elements:" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> has stashed following elements:</source>
@@ -26042,7 +26042,7 @@
       </trans-unit>
       <trans-unit id="Amount of carbon dioxide released into the atmosphere this interval (30 seconds) in Parts Per Million." xml:space="preserve">
         <source xml:space="preserve">Amount of carbon dioxide released into the atmosphere this interval (30 seconds) in Parts Per Million.</source>
-        <target xml:space="preserve" state="translated">Количество CO2 выброшенного в атмосферу за этот промежуток времени (30 секунд), в PPM.</target>
+        <target xml:space="preserve" state="translated">Количество углекислого газа, выброшенного в атмосферу за этот интервал (30 секунд), в миллионных долях.</target>
       </trans-unit>
       <trans-unit id="What interval of time was spent polluting?  This is assigned '0' for the first pollution action, then 30 seconds for subsequent actions." xml:space="preserve">
         <source xml:space="preserve">What interval of time was spent polluting?  This is assigned '0' for the first pollution action, then 30 seconds for subsequent actions.</source>
@@ -26297,7 +26297,7 @@
       </trans-unit>
       <trans-unit id="WorldObjects" xml:space="preserve">
         <source xml:space="preserve">WorldObjects</source>
-        <target xml:space="preserve" state="translated">WorldObjects</target>
+        <target xml:space="preserve" state="translated">Объекты мира</target>
       </trans-unit>
       <trans-unit id="Tier 0 buildings are made from unprocessed natural blocks (caves, mud huts, etc)." xml:space="preserve">
         <source xml:space="preserve">Tier 0 buildings are made from unprocessed natural blocks (caves, mud huts, etc).</source>
@@ -26417,7 +26417,7 @@
       </trans-unit>
       <trans-unit id="Clr" xml:space="preserve">
         <source xml:space="preserve">Clr</source>
-        <target xml:space="preserve" state="translated">Clr</target>
+        <target xml:space="preserve" state="translated">Сброс</target>
       </trans-unit>
       <trans-unit id="Esc" xml:space="preserve">
         <source xml:space="preserve">Esc</source>
@@ -26715,7 +26715,7 @@
       </trans-unit>
       <trans-unit id="(Animal lodding enabled, skipped due to not observed): {0}/s" xml:space="preserve">
         <source xml:space="preserve">(Animal lodding enabled, skipped due to not observed): <ph id="0">{0}</ph>/s</source>
-        <target xml:space="preserve" state="translated">(LOD животных включен и пропущен из-за невидимости): <ph id="0">{0}</ph>/с</target>
+        <target xml:space="preserve" state="translated">(Размещение животных включено, пропущено из-за отсутствия наблюдений): <ph id="0">{0}</ph>/s</target>
       </trans-unit>
       <trans-unit id="Should animals tick less when they're not being observed by a player?" xml:space="preserve">
         <source xml:space="preserve">Should animals tick less when they're not being observed by a player?</source>
@@ -27826,7 +27826,7 @@
       </trans-unit>
       <trans-unit id="Util" xml:space="preserve">
         <source xml:space="preserve">Util</source>
-        <target xml:space="preserve" state="translated">Util</target>
+        <target xml:space="preserve" state="translated">Использовать</target>
       </trans-unit>
       <trans-unit id="Emote" xml:space="preserve">
         <source xml:space="preserve">Emote</source>
@@ -28295,35 +28295,35 @@
       </trans-unit>
       <trans-unit id="Shows list of banned users or bans user by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Shows list of banned users or bans user by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Отображает список заблокированных пользователей или блокирует пользователя по ID аккаунта, steamid, slgid или имени пользователя</target>
+        <target xml:space="preserve" state="translated">Отображает список забаненных пользователей или позволяет забанить пользователя по идентификатору аккаунта, steamid, slgid или имени пользователя</target>
       </trans-unit>
       <trans-unit id="Unbans user by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Unbans user by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Снимает бан с пользователя по ID аккаунта, steamID, slgID или имени</target>
+        <target xml:space="preserve" state="translated">Разблокирует пользователя по id аккаунта, steamid, slgid или имени пользователя</target>
         <note from="developer">Help text for chat command /unban</note>
       </trans-unit>
       <trans-unit id="Shows list of muted users or mutes user by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Shows list of muted users or mutes user by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Отображает список заглушенных пользователей или глушит пользователя по ID аккаунта, steamid, slgid или имени пользователя</target>
+        <target xml:space="preserve" state="translated">Отображает список пользователей, которых вы отключили, или позволяет отключить пользователя по идентификатору аккаунта, steamid, slgid или имени пользователя</target>
       </trans-unit>
       <trans-unit id="Unmutes user by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Unmutes user by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Убирает пользователя из списка заглушенных по ID аккаунта, steamid, slgid или имени пользователя</target>
+        <target xml:space="preserve" state="translated">Отключает звук пользователя по id аккаунта, steamid, slgid или имени пользователя</target>
         <note from="developer">Help text for chat command /unmute</note>
       </trans-unit>
       <trans-unit id="Shows list of whitelisted users or adds user to the whitelist by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Shows list of whitelisted users or adds user to the whitelist by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Показывает пользователей в белом списке или добавляет пользователя в белый список по ID аккаунта, steamID, slgID или имени</target>
+        <target xml:space="preserve" state="translated">Отображает список пользователей из белого списка или добавляет пользователя в белый список по идентификатору аккаунта, steamid, slgid или имени пользователя.</target>
         <note from="developer">Help text for chat command /whitelist</note>
       </trans-unit>
       <trans-unit id="Removes user from the whitelist by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Removes user from the whitelist by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Исключает пользователя из белого списка по ID аккаунта, steamID, slgID или имени</target>
+        <target xml:space="preserve" state="translated">Удаляет пользователя из белого списка по идентификатору аккаунта, steamid, slgid или имени пользователя</target>
         <note from="developer">Help text for chat command /unwhitelist</note>
       </trans-unit>
       <trans-unit id="Shows list of admins or adds user as an Admin by account id, steamid, slgid, or username" xml:space="preserve">
         <source xml:space="preserve">Shows list of admins or adds user as an Admin by account id, steamid, slgid, or username</source>
-        <target xml:space="preserve" state="translated">Отображает список администраторов или делает пользователя администратором по ID аккаунта, steamid, slgid или имени пользователя</target>
+        <target xml:space="preserve" state="translated">Показывает список администраторов или добавляет пользователя в качестве администратора по идентификатору аккаунта, SteamID, SLGID или имени пользователя</target>
         <note from="developer">Help text for chat command /admin</note>
       </trans-unit>
       <trans-unit id="Removes user as an Admin by account id, steamid, slgid, or username" xml:space="preserve">
@@ -45576,7 +45576,7 @@
       </trans-unit>
       <trans-unit id="Blech!" xml:space="preserve">
         <source xml:space="preserve">Blech!</source>
-        <target xml:space="preserve" state="translated">Хлорка!</target>
+        <target xml:space="preserve" state="translated">Жестянка!</target>
       </trans-unit>
       <trans-unit id="Discover your most disliked food." xml:space="preserve">
         <source xml:space="preserve">Discover your most disliked food.</source>
@@ -74236,655 +74236,857 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Track Runtime Pauses">
         <source xml:space="preserve">Track Runtime Pauses</source>
+        <target state="translated">Отслеживать паузы во время выполнения</target>
       </trans-unit>
       <trans-unit id="At most this share of the machine's processors (0-100) goes to the long periodic simulation jobs such as the world layer tick, which run in the background at low priority instead of one burst across every core; the rest stays free for players. 0 runs those jobs at once like before.">
         <source xml:space="preserve">At most this share of the machine's processors (0-100) goes to the long periodic simulation jobs such as the world layer tick, which run in the background at low priority instead of one burst across every core; the rest stays free for players. 0 runs those jobs at once like before.</source>
+        <target state="translated">В лучшем случае эта доля процессоров машины (от 0 до 100) будет задействована в длительных периодических задачах моделирования, таких как обновление слоя мира, которые выполняются в фоновом режиме с низким приоритетом, а не по очереди на каждом ядре. Остальное время будет свободно для игроков. 0 запускает эти задачи одновременно, как и раньше.</target>
       </trans-unit>
       <trans-unit id="Executions of a recurring server job (periodic workers, background job units, client updates) slower than this many milliseconds are logged in Logs/Jobs with the time they spent on the CPU, waiting on locks, and otherwise blocked. 0 (default) disables these lines; 200 is a good value when investigating stalls.">
         <source xml:space="preserve">Executions of a recurring server job (periodic workers, background job units, client updates) slower than this many milliseconds are logged in Logs/Jobs with the time they spent on the CPU, waiting on locks, and otherwise blocked. 0 (default) disables these lines; 200 is a good value when investigating stalls.</source>
+        <target state="translated">Выполнение повторяющихся серверных задач (периодических рабочих процессов, фоновых заданий, обновлений клиентов), занимающее более указанного количества миллисекунд, регистрируется в разделе Logs/Jobs с указанием времени, затраченного на работу центрального процессора, ожидание снятия блокировок и другие блокировки. Значение 0 (по умолчанию) отключает эти строки. Значение 200 является оптимальным при анализе зависаний.</target>
       </trans-unit>
       <trans-unit id="Every this many minutes Logs/Jobs gets a summary of every recurring job (runs, wall, cpu, lock waits, worst run), the GC pauses, and who held the locks others waited on. 0 (default) disables the summary; 5 is a good value when investigating stalls.">
         <source xml:space="preserve">Every this many minutes Logs/Jobs gets a summary of every recurring job (runs, wall, cpu, lock waits, worst run), the GC pauses, and who held the locks others waited on. 0 (default) disables the summary; 5 is a good value when investigating stalls.</source>
+        <target state="translated">Каждые столько-то минут Logs/Jobs выводит сводную информацию о каждом повторяющемся задании (запуски, время ожидания, загрузка ЦП, время ожидания блокировки, наихудший запуск), о паузах в работе сборщика мусора и о том, кто удерживал блокировки, которых ждали другие. Значение 0 (по умолчанию) отключает вывод сводной информации. Значение 5 подходит для анализа зависаний.</target>
       </trans-unit>
       <trans-unit id="Attribute contended lock waits to the job that waited and the job or thread that held the lock, from the runtime's contention events. Off by default; costs nothing while locks are not contended.">
         <source xml:space="preserve">Attribute contended lock waits to the job that waited and the job or thread that held the lock, from the runtime's contention events. Off by default; costs nothing while locks are not contended.</source>
+        <target state="translated">Блокировка, вызванная конфликтом атрибутов, ожидает задания, которое ожидало, и задания или потока, который удерживал блокировку, из событий, связанных с конфликтом во время выполнения. По умолчанию отключено; ничего не стоит, пока блокировки не оспариваются.</target>
       </trans-unit>
       <trans-unit id="Log in Logs/Jobs every runtime pause over 200 ms (thread suspension time, then each GC run in it with generation, kind and reason) and every stall over 500 ms the runtime did not cause. Off by default; costs a few events per GC.">
         <source xml:space="preserve">Log in Logs/Jobs every runtime pause over 200 ms (thread suspension time, then each GC run in it with generation, kind and reason) and every stall over 500 ms the runtime did not cause. Off by default; costs a few events per GC.</source>
+        <target state="translated">Вход в Logs/Jobs при каждой паузе во время выполнения продолжительностью более 200 мс (время приостановки потока, затем каждый запуск сборщика мусора с указанием поколения, типа и причины) и при каждой остановке во время выполнения продолжительностью более 500 мс, не вызванной сборщиком мусора. По умолчанию отключено; генерируется несколько событий при каждом запуске сборщика мусора.</target>
       </trans-unit>
       <trans-unit id="Which mod.io account the server is signed in to, and what that adds.">
         <source xml:space="preserve">Which mod.io account the server is signed in to, and what that adds.</source>
+        <target state="translated">Под какой учетной записью mod.io зарегистрирован сервер и что это дает.</target>
         <note>Help text for chat command /account</note>
       </trans-unit>
       <trans-unit id="signout">
         <source xml:space="preserve">signout</source>
+        <target state="translated">signout</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Signs the server out of mod.io and forgets its token. Nothing is uninstalled.">
         <source xml:space="preserve">Signs the server out of mod.io and forgets its token. Nothing is uninstalled.</source>
+        <target state="translated">Выводит сервер из системы mod.io и удаляет его токен. Ничего не удаляется.</target>
         <note>Help text for chat command /signout</note>
       </trans-unit>
       <trans-unit id="collections">
         <source xml:space="preserve">collections</source>
+        <target state="translated">collections</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Lists the signed-in mod.io account's own collections and those it follows, with the ids /mods trackcollection takes.">
         <source xml:space="preserve">Lists the signed-in mod.io account's own collections and those it follows, with the ids /mods trackcollection takes.</source>
+        <target state="translated">Перечисляет собственные коллекции аккаунта mod.io, в котором выполнен вход, и те, на которые он подписан, с идентификаторами /mods trackcollection.</target>
         <note>Help text for chat command /collections</note>
       </trans-unit>
       <trans-unit id="subscriptions">
         <source xml:space="preserve">subscriptions</source>
+        <target state="translated">subscriptions</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Lists the Eco mods the signed-in mod.io account subscribes to, with the ids /mods track takes to follow only some of them.">
         <source xml:space="preserve">Lists the Eco mods the signed-in mod.io account subscribes to, with the ids /mods track takes to follow only some of them.</source>
+        <target state="translated">Перечисляет эко-моды, на которые подписан аккаунт mod.io, с указанием идентификаторов /mods track, чтобы можно было следить только за некоторыми из них.</target>
         <note>Help text for chat command /subscriptions</note>
       </trans-unit>
       <trans-unit id="Tracked Collections">
         <source xml:space="preserve">Tracked Collections</source>
+        <target state="translated">Отслеживаемые коллекции</target>
       </trans-unit>
       <trans-unit id="Mod Io Access Token">
         <source xml:space="preserve">Mod Io Access Token</source>
+        <target state="translated">токен доступа Mod Io</target>
       </trans-unit>
       <trans-unit id="Track Mod Io Subscriptions">
         <source xml:space="preserve">Track Mod Io Subscriptions</source>
+        <target state="translated">Отслеживание подписок Mod Io</target>
       </trans-unit>
       <trans-unit id="Follow Mod Io Collections">
         <source xml:space="preserve">Follow Mod Io Collections</source>
+        <target state="translated">Следовать коллекциям Mod Io</target>
       </trans-unit>
       <trans-unit id="Subscribe On Mod Io">
         <source xml:space="preserve">Subscribe On Mod Io</source>
+        <target state="translated">Подписаться на Mod Io</target>
       </trans-unit>
       <trans-unit id="Skipped Mods">
         <source xml:space="preserve">Skipped Mods</source>
+        <target state="translated">Пропущенные моды</target>
       </trans-unit>
       <trans-unit id="Mod Versions">
         <source xml:space="preserve">Mod Versions</source>
+        <target state="translated">Модифицированные версии</target>
       </trans-unit>
       <trans-unit id="Pinned Mods">
         <source xml:space="preserve">Pinned Mods</source>
+        <target state="translated">закреплённые моды</target>
       </trans-unit>
       <trans-unit id="Update Check Interval Hours">
         <source xml:space="preserve">Update Check Interval Hours</source>
+        <target state="translated">Интервал обновления в часах</target>
       </trans-unit>
       <trans-unit id="Check For Updates On Startup">
         <source xml:space="preserve">Check For Updates On Startup</source>
+        <target state="translated">Проверять наличие обновлений при запуске</target>
       </trans-unit>
       <trans-unit id="Mod Update Mode">
         <source xml:space="preserve">Mod Update Mode</source>
+        <target state="translated">Режим обновления модов</target>
       </trans-unit>
       <trans-unit id="Notify Admins Of Mod Updates">
         <source xml:space="preserve">Notify Admins Of Mod Updates</source>
+        <target state="translated">Уведомлять администраторов об обновлениях модов</target>
       </trans-unit>
       <trans-unit id="mod.io mod ids this server keeps installed and up to date (Track in the Browse Mods tab, or /mods track). Tracking is this server's list; it doesn't subscribe on mod.io.">
         <source xml:space="preserve">mod.io mod ids this server keeps installed and up to date (Track in the Browse Mods tab, or /mods track). Tracking is this server's list; it doesn't subscribe on mod.io.</source>
+        <target state="translated">Идентификаторы модов mod.io, которые этот сервер поддерживает и обновляет (отслеживайте их на вкладке «Обзор модов» или с помощью команды /mods track). Отслеживание осуществляется на уровне сервера, сервер не подписан на mod.io.</target>
       </trans-unit>
       <trans-unit id="mod.io collection ids whose mods this server keeps installed and up to date. Each check re-reads the collections, so curating one on mod.io changes what the server follows.">
         <source xml:space="preserve">mod.io collection ids whose mods this server keeps installed and up to date. Each check re-reads the collections, so curating one on mod.io changes what the server follows.</source>
+        <target state="translated">mod.io идентификаторы коллекций, моды для которых установлены и обновляются на этом сервере. При каждой проверке коллекции перечитываются, так что при выборе одной из них для мода меняется то, чему следует сервер.ввод-вывод изменяет то, чему следует сервер.</target>
       </trans-unit>
       <trans-unit id="An OAuth 2 access token made in your mod.io account, under API access, for the server to sign in to mod.io with. It adds private collections, the account's subscriptions and collections, and subscribing from the server; read-only access is enough unless SubscribeOnModIo is on. Empty: no account. Sign in from the Browse Mods tab writes it here; /mods reload picks up an edit.">
         <source xml:space="preserve">An OAuth 2 access token made in your mod.io account, under API access, for the server to sign in to mod.io with. It adds private collections, the account's subscriptions and collections, and subscribing from the server; read-only access is enough unless SubscribeOnModIo is on. Empty: no account. Sign in from the Browse Mods tab writes it here; /mods reload picks up an edit.</source>
+        <target state="translated">Токен доступа OAuth 2, созданный в вашей учетной записи mod.io в разделе «Доступ к API», который используется сервером для входа в mod.io. Он добавляет приватные коллекции, подписки и коллекции учетной записи, а также подписки с сервера. Доступа только для чтения достаточно, если не включен параметр SubscribeOnModIo. Пустое значение: учетная запись не создана. При входе на вкладке «Обзор модов» данные записываются сюда; /mods reload подхватывает изменения.</target>
       </trans-unit>
       <trans-unit id="When the server is signed in to mod.io: keep every mod that account subscribes to installed and up to date, including ones it subscribes to later, as if listed in SubscribedMods. To keep only some, leave this off and list those in SubscribedMods; &quot;Choose from account...&quot; in the Browse Mods tab does that.">
         <source xml:space="preserve">When the server is signed in to mod.io: keep every mod that account subscribes to installed and up to date, including ones it subscribes to later, as if listed in SubscribedMods. To keep only some, leave this off and list those in SubscribedMods; "Choose from account..." in the Browse Mods tab does that.</source>
+        <target state="translated">Когда сервер авторизован на mod.io: поддерживайте актуальность всех модов, на которые подписан аккаунт, включая те, на которые он подписался позже, как если бы они были перечислены в SubscribedMods. Чтобы оставить только некоторые из них, отключите эту функцию и перечислите их в SubscribedMods. Для этого нажмите «Выбрать из аккаунта...» на вкладке «Обзор модов».</target>
       </trans-unit>
       <trans-unit id="When the server is signed in to mod.io: follow every collection that account follows, including ones it follows later, as if listed in TrackedCollections. To follow only some, leave this off and list those in TrackedCollections; &quot;Choose from account...&quot; in the Browse Mods tab does that.">
         <source xml:space="preserve">When the server is signed in to mod.io: follow every collection that account follows, including ones it follows later, as if listed in TrackedCollections. To follow only some, leave this off and list those in TrackedCollections; "Choose from account..." in the Browse Mods tab does that.</source>
+        <target state="translated">Когда сервер авторизован на mod.io: следите за всеми коллекциями, на которые подписан аккаунт, включая те, на которые он подписался позже, как если бы они были перечислены в TrackedCollections. Чтобы следить только за некоторыми из них, отключите эту функцию и перечислите их в TrackedCollections; для этого используйте функцию «Выбрать из аккаунта...» на вкладке «Обзор модов».</target>
       </trans-unit>
       <trans-unit id="When the server is signed in to mod.io with a read+write token: Track and Untrack here also subscribe and unsubscribe that account on mod.io.">
         <source xml:space="preserve">When the server is signed in to mod.io with a read+write token: Track and Untrack here also subscribe and unsubscribe that account on mod.io.</source>
+        <target state="translated">Когда сервер авторизован на mod.io с токеном для чтения и записи: нажмите «Отследить» и «Убрать из отслеживания», чтобы подписаться и отписаться от аккаунта на mod.io.</target>
       </trans-unit>
       <trans-unit id="mod.io mod ids to leave out even though a followed collection holds them, or a tracked mod depends on them: never checked or installed.">
         <source xml:space="preserve">mod.io mod ids to leave out even though a followed collection holds them, or a tracked mod depends on them: never checked or installed.</source>
+        <target state="translated">Идентификаторы модов mod.io, которые можно не учитывать, даже если они есть в отслеживаемой коллекции или зависят от отслеживаемого мода: никогда не проверялись и не устанавливались.</target>
       </trans-unit>
       <trans-unit id="Which version to install of a mod whose package ships several side by side (one per language, say): one entry per mod, its mod.io id, '=' and the version's name or part of it, e.g. 4358905=English. Choosing a version in the Browse Mods tab or in game adds the entry.">
         <source xml:space="preserve">Which version to install of a mod whose package ships several side by side (one per language, say): one entry per mod, its mod.io id, '=' and the version's name or part of it, e.g. 4358905=English. Choosing a version in the Browse Mods tab or in game adds the entry.</source>
+        <target state="translated">Какую версию мода установить, если в пакете их несколько (например, по одной для каждого языка): одна запись для каждого мода, его id на mod.io, знак «=» и название версии или его часть, например 4358905=English. Выбор версии на вкладке «Обзор модов» или в игре добавляет запись.</target>
       </trans-unit>
       <trans-unit id="Tracked mod ids to keep at their installed version: their updates are listed but never downloaded, installed or announced.">
         <source xml:space="preserve">Tracked mod ids to keep at their installed version: their updates are listed but never downloaded, installed or announced.</source>
+        <target state="translated">Отслеживание идентификаторов модов для сохранения установленных версий: их обновления отображаются в списке, но не загружаются, не устанавливаются и не анонсируются.</target>
       </trans-unit>
       <trans-unit id="Hours between checks of the tracked mods for updates on mod.io, at most 720. 0 = only when an admin runs /mods check.">
         <source xml:space="preserve">Hours between checks of the tracked mods for updates on mod.io, at most 720. 0 = only when an admin runs /mods check.</source>
+        <target state="translated">Время между проверками отслеживаемых модов на наличие обновлений на mod.io, не более 720 часов. 0 = только при запуске /mods check администратором.</target>
       </trans-unit>
       <trans-unit id="Check the tracked mods for updates a minute after the server starts.">
         <source xml:space="preserve">Check the tracked mods for updates a minute after the server starts.</source>
+        <target state="translated">Через минуту после запуска сервера проверьте наличие обновлений для отслеживаемых модов.</target>
       </trans-unit>
       <trans-unit id="After each check. Notify: report missing mods and updates; /mods sync or the Browse Mods tab installs them. Download: also download their packages, verified. Install: also install them, to load at the next restart. Settings files an admin edited are always kept.">
         <source xml:space="preserve">After each check. Notify: report missing mods and updates; /mods sync or the Browse Mods tab installs them. Download: also download their packages, verified. Install: also install them, to load at the next restart. Settings files an admin edited are always kept.</source>
+        <target state="translated">После каждой проверки. Уведомление: сообщите о недостающих модах и обновлениях; они устанавливаются с помощью команды /mods sync или на вкладке «Обзор модов». Загрузка: также загрузите их проверенные пакеты. Установка: также установите их, чтобы они загрузились при следующем перезапуске. Файлы настроек, отредактированные администратором, сохраняются всегда.</target>
       </trans-unit>
       <trans-unit id="Tell admins in game when a check finds mod updates, and at login while any are waiting.">
         <source xml:space="preserve">Tell admins in game when a check finds mod updates, and at login while any are waiting.</source>
+        <target state="translated">Сообщайте администраторам в игре, когда проверка обнаруживает обновления модов, а также при входе в игру, если какие-то обновления ожидают установки.</target>
       </trans-unit>
       <trans-unit id="mods">
         <source xml:space="preserve">mods</source>
+        <target state="translated">mods</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Commands for tracking mod.io mods and their updates.">
         <source xml:space="preserve">Commands for tracking mod.io mods and their updates.</source>
+        <target state="translated">Команды для отслеживания модов mod.io и их обновлений.</target>
         <note>Help text for chat command /mods</note>
       </trans-unit>
       <trans-unit id="Lists the tracked mod.io mods and whether each has an update.">
         <source xml:space="preserve">Lists the tracked mod.io mods and whether each has an update.</source>
+        <target state="translated">Список отслеживаемых модов mod.io и информация о том, есть ли для каждого из них обновление.</target>
         <note>Help text for chat command /list</note>
       </trans-unit>
       <trans-unit id="check">
         <source xml:space="preserve">check</source>
+        <target state="translated">check</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Checks the tracked mods on mod.io now.">
         <source xml:space="preserve">Checks the tracked mods on mod.io now.</source>
+        <target state="translated">Теперь проверяет отслеживаемые моды на mod.io.</target>
         <note>Help text for chat command /check</note>
       </trans-unit>
       <trans-unit id="track">
         <source xml:space="preserve">track</source>
+        <target state="translated">track</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Tracks a mod by its mod.io id, the number under Mod ID on its mod.io page.">
         <source xml:space="preserve">Tracks a mod by its mod.io id, the number under Mod ID on its mod.io page.</source>
+        <target state="translated">Отслеживает мод по его идентификатору mod.io — номеру под надписью Mod ID на странице mod.io.</target>
         <note>Help text for chat command /track</note>
       </trans-unit>
       <trans-unit id="untrack">
         <source xml:space="preserve">untrack</source>
+        <target state="translated">untrack</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Stops tracking a mod by id, and unpins it. Nothing is uninstalled.">
         <source xml:space="preserve">Stops tracking a mod by id, and unpins it. Nothing is uninstalled.</source>
+        <target state="translated">Прекращает отслеживание мода по идентификатору и открепляет его. Ничего не удаляется.</target>
         <note>Help text for chat command /untrack</note>
       </trans-unit>
       <trans-unit id="trackcollection">
         <source xml:space="preserve">trackcollection</source>
+        <target state="translated">коллекция треков</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Tracks every mod in a mod.io collection, re-read at each check.">
         <source xml:space="preserve">Tracks every mod in a mod.io collection, re-read at each check.</source>
+        <target state="translated">Отслеживает каждый мод в коллекции mod.io и перечитывает их при каждой проверке.</target>
         <note>Help text for chat command /trackcollection</note>
       </trans-unit>
       <trans-unit id="untrackcollection">
         <source xml:space="preserve">untrackcollection</source>
+        <target state="translated">untrackcollection</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Stops following a mod.io collection. Nothing is uninstalled.">
         <source xml:space="preserve">Stops following a mod.io collection. Nothing is uninstalled.</source>
+        <target state="translated">Перестает следовать коллекции mod.io. Ничего не удаляется.</target>
         <note>Help text for chat command /untrackcollection</note>
       </trans-unit>
       <trans-unit id="pin">
         <source xml:space="preserve">pin</source>
+        <target state="translated">pin</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Keeps a tracked mod at its installed version: its updates are listed, never installed or announced.">
         <source xml:space="preserve">Keeps a tracked mod at its installed version: its updates are listed, never installed or announced.</source>
+        <target state="translated">Сохраняет отслеживаемый мод в установленной версии: его обновления отображаются в списке, но не устанавливаются и не анонсируются.</target>
         <note>Help text for chat command /pin</note>
       </trans-unit>
       <trans-unit id="unpin">
         <source xml:space="preserve">unpin</source>
+        <target state="translated">unpin</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Lets a pinned mod be updated again.">
         <source xml:space="preserve">Lets a pinned mod be updated again.</source>
+        <target state="translated">Позволяет снова обновить закрепленный мод.</target>
         <note>Help text for chat command /unpin</note>
       </trans-unit>
       <trans-unit id="skip">
         <source xml:space="preserve">skip</source>
+        <target state="translated">skip</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Leaves a mod out even though it is tracked, a followed collection holds it or a tracked mod needs it: it isn't checked or installed.">
         <source xml:space="preserve">Leaves a mod out even though it is tracked, a followed collection holds it or a tracked mod needs it: it isn't checked or installed.</source>
+        <target state="translated">Мод не устанавливается, даже если он отслеживается, входит в отслеживаемую коллекцию или нужен отслеживаемому моду: он не проверяется и не устанавливается.</target>
         <note>Help text for chat command /skip</note>
       </trans-unit>
       <trans-unit id="unskip">
         <source xml:space="preserve">unskip</source>
+        <target state="translated">unskip</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Stops skipping a mod, so the next check includes it again.">
         <source xml:space="preserve">Stops skipping a mod, so the next check includes it again.</source>
+        <target state="translated">Перестает пропускать мод, поэтому при следующей проверке он снова будет включен.</target>
         <note>Help text for chat command /unskip</note>
       </trans-unit>
       <trans-unit id="version">
         <source xml:space="preserve">version</source>
+        <target state="translated">version</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="For a mod that ships several versions (one per language, say), chooses which installs, by name or part of it: /mods version 4358905, English.">
         <source xml:space="preserve">For a mod that ships several versions (one per language, say), chooses which installs, by name or part of it: /mods version 4358905, English.</source>
+        <target state="translated">Для мода, который поставляется в нескольких версиях (например, по одной на каждый язык), выберите, какую версию установить, по названию или части названия: /mods version 4358905, English.</target>
         <note>Help text for chat command /version</note>
       </trans-unit>
       <trans-unit id="Records the copy of a mod on disk as mod.io's latest file, for one installed by hand.">
         <source xml:space="preserve">Records the copy of a mod on disk as mod.io's latest file, for one installed by hand.</source>
+        <target state="translated">Записывает копию мода на диск как последний файл mod.io для мода, установленного вручную.</target>
         <note>Help text for chat command /mark</note>
       </trans-unit>
       <trans-unit id="download">
         <source xml:space="preserve">download</source>
+        <target state="translated">download</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Downloads a mod's latest package from mod.io, verified, without installing it.">
         <source xml:space="preserve">Downloads a mod's latest package from mod.io, verified, without installing it.</source>
+        <target state="translated">Скачивает последнюю проверенную версию мода с mod.io без установки.</target>
         <note>Help text for chat command /download</note>
       </trans-unit>
       <trans-unit id="sync">
         <source xml:space="preserve">sync</source>
+        <target state="translated">sync</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Checks mod.io, then installs every tracked mod that is missing or has an update, except pinned and skipped ones. They load at the next restart.">
         <source xml:space="preserve">Checks mod.io, then installs every tracked mod that is missing or has an update, except pinned and skipped ones. They load at the next restart.</source>
+        <target state="translated">Проверяет mod.io, затем устанавливает все отслеживаемые моды, которых не хватает или которые требуют обновления, кроме закрепленных и пропущенных. Они загружаются при следующем перезапуске.</target>
         <note>Help text for chat command /sync</note>
       </trans-unit>
       <trans-unit id="reload">
         <source xml:space="preserve">reload</source>
+        <target state="translated">reload</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Re-reads Configs/ModKit.eco after it was edited by hand while the server runs, then checks mod.io.">
         <source xml:space="preserve">Re-reads Configs/ModKit.eco after it was edited by hand while the server runs, then checks mod.io.</source>
+        <target state="translated">Перечитывает файл Configs/ModKit.eco после ручного редактирования во время работы сервера, а затем проверяет mod.io.</target>
         <note>Help text for chat command /reload</note>
       </trans-unit>
       <trans-unit id="Each citizen may take specialties until they have this percent of the total number. 34 total available in vanilla.">
         <source xml:space="preserve">Each citizen may take specialties until they have this percent of the total number. 34 total available in vanilla.</source>
+        <target state="translated">Каждый гражданин может выбирать специальности до тех пор, пока не наберет этот процент от общего числа. Всего в ванильной версии доступно 34 специальности.</target>
       </trans-unit>
       <trans-unit id="Available Quantity">
         <source xml:space="preserve">Available Quantity</source>
+        <target state="translated">Доступное количество</target>
       </trans-unit>
       <trans-unit id="One Time Buy">
         <source xml:space="preserve">One Time Buy</source>
+        <target state="translated">Разовая покупка</target>
       </trans-unit>
       <trans-unit id="Minting">
         <source xml:space="preserve">Minting</source>
+        <target state="translated">Чеканить</target>
       </trans-unit>
       <trans-unit id="Ceiling">
         <source xml:space="preserve">Ceiling</source>
+        <target state="translated">Поток</target>
       </trans-unit>
       <trans-unit id="Abs">
         <source xml:space="preserve">Abs</source>
+        <target state="translated">Пресс</target>
       </trans-unit>
       <trans-unit id="Sqrt">
         <source xml:space="preserve">Sqrt</source>
+        <target state="translated">Sqrt</target>
       </trans-unit>
       <trans-unit id="Clamp">
         <source xml:space="preserve">Clamp</source>
+        <target state="translated">зажим</target>
       </trans-unit>
       <trans-unit id="Truncate">
         <source xml:space="preserve">Truncate</source>
+        <target state="translated">Обрезать</target>
       </trans-unit>
       <trans-unit id="userIdOrName">
         <source xml:space="preserve">userIdOrName</source>
+        <target state="translated">Параметр для нескольких команд чата</target>
         <note>Parameter for multiple chat commands</note>
       </trans-unit>
       <trans-unit id="rights">
         <source xml:space="preserve">rights</source>
+        <target state="translated">право</target>
         <note>Parameter for chat command /setauditor</note>
       </trans-unit>
       <trans-unit id="modId">
         <source xml:space="preserve">modId</source>
+        <target state="translated">modId</target>
         <note>Parameter for multiple chat commands</note>
       </trans-unit>
       <trans-unit id="collectionId">
         <source xml:space="preserve">collectionId</source>
+        <target state="translated">collectionId</target>
         <note>Parameter for multiple chat commands</note>
       </trans-unit>
       <trans-unit id="Carry size limit removed.">
         <source xml:space="preserve">Carry size limit removed.</source>
+        <target state="translated">Ограничение на размер переносимого снято.</target>
       </trans-unit>
       <trans-unit id="Per craft: {0}.">
         <source xml:space="preserve">Per craft: <ph id="0">{0}</ph>.</source>
+        <target state="translated">За единицу товара: <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Base value: {0}, {1} from this table's modules and your talents.">
         <source xml:space="preserve">Base value: <ph id="0">{0}</ph>, <ph id="1">{1}</ph> from this table's modules and your talents.</source>
+        <target state="translated">Базовая стоимость: <ph id="0">{0}</ph>, <ph id="1">{1}</ph> из модулей этой таблицы и ваших талантов.</target>
       </trans-unit>
       <trans-unit id="Whole order ({0} crafts): {1}.">
         <source xml:space="preserve">Whole order (<ph id="0">{0}</ph> crafts): <ph id="1">{1}</ph>.</source>
+        <target state="translated">Весь заказ (<ph id="0">{0}</ph> созданий): <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Operates {0}">
         <source xml:space="preserve">Operates <ph id="0">{0}</ph></source>
+        <target state="translated">Управлять <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Take ownership of this machine's process.">
         <source xml:space="preserve">Take ownership of this machine's process.</source>
+        <target state="translated">Возьмите на себя ответственность за процесс на этом станке.</target>
       </trans-unit>
       <trans-unit id="{0}+: -{1:0.#}%">
         <source xml:space="preserve"><ph id="0">{0}</ph>+: -<ph id="1">{1:0.#}</ph>%</source>
+        <target state="translated"><ph id="0">{0}</ph>+: -<ph id="1">{1:0.#}</ph>%</target>
       </trans-unit>
       <trans-unit id="+{0} more">
         <source xml:space="preserve">+<ph id="0">{0}</ph> more</source>
+        <target state="translated">+<ph id="0">{0}</ph> больше</target>
       </trans-unit>
       <trans-unit id="No Price Set">
         <source xml:space="preserve">No Price Set</source>
+        <target state="translated">Цена не установлена</target>
       </trans-unit>
       <trans-unit id="Day {0}, {1}:00">
         <source xml:space="preserve">Day <ph id="0">{0}</ph>, <ph id="1">{1}</ph>:00</source>
+        <target state="translated">День <ph id="0">{0}</ph>, <ph id="1">{1}</ph>:00</target>
       </trans-unit>
       <trans-unit id="Day {0}, {1}:59">
         <source xml:space="preserve">Day <ph id="0">{0}</ph>, <ph id="1">{1}</ph>:59</source>
+        <target state="translated">День <ph id="0">{0}</ph>, <ph id="1">{1}</ph>:59</target>
       </trans-unit>
       <trans-unit id="{0} {1}: {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph>: <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph>: <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} {1} {2} {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Net so far in this window">
         <source xml:space="preserve">Net so far in this window</source>
+        <target state="translated">Нетто на данный момент в этом окне</target>
       </trans-unit>
       <trans-unit id="Tax raised for the settlement">
         <source xml:space="preserve">Tax raised for the settlement</source>
+        <target state="translated">Налог, собранный для поселения</target>
       </trans-unit>
       <trans-unit id="receipts">
         <source xml:space="preserve">receipts</source>
+        <target state="translated">квитанция</target>
       </trans-unit>
       <trans-unit id="Sold to">
         <source xml:space="preserve">Sold to</source>
+        <target state="translated">Продаю</target>
       </trans-unit>
       <trans-unit id="Bought from">
         <source xml:space="preserve">Bought from</source>
+        <target state="translated">Куплено у</target>
       </trans-unit>
       <trans-unit id="someone">
         <source xml:space="preserve">someone</source>
+        <target state="translated">Кто</target>
       </trans-unit>
       <trans-unit id="Balance after">
         <source xml:space="preserve">Balance after</source>
+        <target state="translated">Баланс после</target>
       </trans-unit>
       <trans-unit id="transactions">
         <source xml:space="preserve">transactions</source>
+        <target state="translated">сделка</target>
       </trans-unit>
       <trans-unit id="Set Down Dumpster on Grid">
         <source xml:space="preserve">Set Down Dumpster on Grid</source>
+        <target state="translated">Установите мусорный контейнер на решетку</target>
       </trans-unit>
       <trans-unit id="Set Down Dumpster Freely">
         <source xml:space="preserve">Set Down Dumpster Freely</source>
+        <target state="translated">Свободно установите мусорный контейнер</target>
       </trans-unit>
       <trans-unit id="Recycled Charcoal Steel">
         <source xml:space="preserve">Recycled Charcoal Steel</source>
+        <target state="translated">Переработанная углеродистая сталь</target>
       </trans-unit>
       <trans-unit id="Recycled Boards">
         <source xml:space="preserve">Recycled Boards</source>
+        <target state="translated">Переработанные плиты</target>
       </trans-unit>
       <trans-unit id="Unexpected {0} at character {1}.">
         <source xml:space="preserve">Unexpected <ph id="0">{0}</ph> at character <ph id="1">{1}</ph>.</source>
+        <target state="translated">Неожиданный <ph id="0">{0}</ph> в характере <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Unknown function {0}">
         <source xml:space="preserve">Unknown function <ph id="0">{0}</ph></source>
+        <target state="translated">Неизвестная функция <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Expected an operand at character {0}.">
         <source xml:space="preserve">Expected an operand at character <ph id="0">{0}</ph>.</source>
+        <target state="translated">Ожидался операнд в символе <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} expects {1} {2} but got {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> expects <ph id="1">{1}</ph> <ph id="2">{2}</ph> but got <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> ожидал <ph id="1">{1}</ph> <ph id="2">{2}</ph> но получил <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Expression is nested too deeply (the limit is {0} levels of brackets or function calls).">
         <source xml:space="preserve">Expression is nested too deeply (the limit is <ph id="0">{0}</ph> levels of brackets or function calls).</source>
+        <target state="translated">Выражение слишком глубоко вложено (предел равен <ph id="0">{0}</ph> уровни скобок или вызовов функций).</target>
       </trans-unit>
       <trans-unit id="Running at {0} — output is blocked">
         <source xml:space="preserve">Running at <ph id="0">{0}</ph> — output is blocked</source>
+        <target state="translated">Бегущий на <ph id="0">{0}</ph> — вывод заблокирован</target>
       </trans-unit>
       <trans-unit id="customize">
         <source xml:space="preserve">customize</source>
+        <target state="translated">настраивать</target>
       </trans-unit>
       <trans-unit id="Degrades into {0}">
         <source xml:space="preserve">Degrades into <ph id="0">{0}</ph></source>
+        <target state="translated">Деградирует в <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} → {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> → <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> → <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Degrades Into">
         <source xml:space="preserve">Degrades Into</source>
+        <target state="translated">Деградирует в</target>
       </trans-unit>
       <trans-unit id="Generated From">
         <source xml:space="preserve">Generated From</source>
+        <target state="translated">Сгенерировано из</target>
       </trans-unit>
       <trans-unit id="This recipe produces several kinds of waste, so its garbage always comes out as a mixed block.">
         <source xml:space="preserve">This recipe produces several kinds of waste, so its garbage always comes out as a mixed block.</source>
+        <target state="translated">При приготовлении по этому рецепту образуется несколько видов отходов, поэтому мусор всегда получается в виде смешанного блока.</target>
       </trans-unit>
       <trans-unit id="A table that only crafts recipes producing this waste outputs pure blocks, which skip sorting.">
         <source xml:space="preserve">A table that only crafts recipes producing this waste outputs pure blocks, which skip sorting.</source>
+        <target state="translated">Стол, на котором создаются только рецепты, производящие эти отходы, выдает чистые блоки, минуя сортировку.</target>
       </trans-unit>
       <trans-unit id="Click to open its account history.">
         <source xml:space="preserve">Click to open its account history.</source>
+        <target state="translated">Нажмите, чтобы открыть историю его аккаунта.</target>
       </trans-unit>
       <trans-unit id="(Admin information)">
         <source xml:space="preserve">(Admin information)</source>
+        <target state="translated">(Информация для администратора)</target>
       </trans-unit>
       <trans-unit id="Dinner Party fresh! ({0} remaining)">
         <source xml:space="preserve">Dinner Party fresh! (<ph id="0">{0}</ph> remaining)</source>
+        <target state="translated">Званный ужин готов!(<ph id="0">{0}</ph> оставшиеся)</target>
       </trans-unit>
       <trans-unit id="The contents of this account are private.">
         <source xml:space="preserve">The contents of this account are private.</source>
+        <target state="translated">Содержимое этого аккаунта является конфиденциальным.</target>
       </trans-unit>
       <trans-unit id="to see how this item trades across the server">
         <source xml:space="preserve">to see how this item trades across the server</source>
+        <target state="translated">посмотреть, как этот предмет торгуется на сервере</target>
       </trans-unit>
       <trans-unit id="Click to see how this item trades across the server">
         <source xml:space="preserve">Click to see how this item trades across the server</source>
+        <target state="translated">Нажмите, чтобы посмотреть, как этот предмет торгуется на сервере</target>
       </trans-unit>
       <trans-unit id="to open this shop's history">
         <source xml:space="preserve">to open this shop's history</source>
+        <target state="translated">открыть историю этого магазина</target>
       </trans-unit>
       <trans-unit id="Admin: {0} to open this shop's history.">
         <source xml:space="preserve">Admin: <ph id="0">{0}</ph> to open this shop's history.</source>
+        <target state="translated">Админ: <ph id="0">{0}</ph> открыть историю этого магазина.</target>
       </trans-unit>
       <trans-unit id="Click to open this shop's history">
         <source xml:space="preserve">Click to open this shop's history</source>
+        <target state="translated">Нажмите, чтобы открыть историю этого магазина</target>
       </trans-unit>
       <trans-unit id="Admin: you don't own this shop, click to open its history with your admin rights.">
         <source xml:space="preserve">Admin: you don't own this shop, click to open its history with your admin rights.</source>
+        <target state="translated">Администратор: вы не являетесь владельцем этого магазина. Нажмите, чтобы открыть его историю с правами администратора.</target>
       </trans-unit>
       <trans-unit id="Can pay up to {0}">
         <source xml:space="preserve">Can pay up to <ph id="0">{0}</ph></source>
+        <target state="translated">Может заплатить до <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="The owner's balance is private.">
         <source xml:space="preserve">The owner's balance is private.</source>
+        <target state="translated">Баланс владельца является конфиденциальным.</target>
       </trans-unit>
       <trans-unit id="{0} has no price set and can't be traded.">
         <source xml:space="preserve"><ph id="0">{0}</ph> has no price set and can't be traded.</source>
+        <target state="translated"><ph id="0">{0}</ph> не имеет установленной цены и не может быть продано.</target>
       </trans-unit>
       <trans-unit id="Accepted by {0}">
         <source xml:space="preserve">Accepted by <ph id="0">{0}</ph></source>
+        <target state="translated">Принято <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Select the only tags and items this storage should accept, or Select All and untick what it should refuse. A tag ticks or unticks all its items with it. A full or empty selection restores the storage's normal rules.">
         <source xml:space="preserve">Select the only tags and items this storage should accept, or Select All and untick what it should refuse. A tag ticks or unticks all its items with it. A full or empty selection restores the storage's normal rules.</source>
+        <target state="translated">Выберите только те теги и элементы, которые должно принимать это хранилище, или выберите «Все» и снимите галочки с тех, которые оно должно отклонять. При выборе тега все связанные с ним элементы также отмечаются или снимаются с отметки. При полном или пустом выборе восстанавливаются стандартные правила хранилища.</target>
       </trans-unit>
       <trans-unit id="Items currently inside stay accepted no matter the selection.">
         <source xml:space="preserve">Items currently inside stay accepted no matter the selection.</source>
+        <target state="translated">Предметы, находящиеся внутри, остаются доступными независимо от выбора.</target>
       </trans-unit>
       <trans-unit id="entries">
         <source xml:space="preserve">entries</source>
+        <target state="translated">вступление</target>
       </trans-unit>
       <trans-unit id="Recycles a full garbage block every {0} seconds. Efficiency {1}: that share of each material keeps its type, the other {2} degrades into its {3} within the same block. Accepts only items with a {4}.">
         <source xml:space="preserve">Recycles a full garbage block every <ph id="0">{0}</ph> seconds. Efficiency <ph id="1">{1}</ph>: that share of each material keeps its type, the other <ph id="2">{2}</ph> degrades into its <ph id="3">{3}</ph> within the same block. Accepts only items with a <ph id="4">{4}</ph>.</source>
+        <target state="translated">Перерабатывает полный блок мусора каждые <ph id="0">{0}</ph> секунд. Эффективность <ph id="1">{1}</ph>: что доля каждого материала сохраняет свой тип, а другой <ph id="2">{2}</ph> деградирует в <ph id="3">{3}</ph> в пределах одного блока. Принимает только предметы с <ph id="4">{4}</ph>.</target>
       </trans-unit>
       <trans-unit id="residual">
         <source xml:space="preserve">residual</source>
+        <target state="translated">остаток</target>
       </trans-unit>
       <trans-unit id="Residuals">
         <source xml:space="preserve">Residuals</source>
+        <target state="translated">Остаток</target>
       </trans-unit>
       <trans-unit id="Processed by {0}">
         <source xml:space="preserve">Processed by <ph id="0">{0}</ph></source>
+        <target state="translated">Обработано <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Release your ownership of this machine's process?&#10;&#10;It will stop until another citizen takes it over.">
         <source xml:space="preserve">Release your ownership of this machine's process?
 
 It will stop until another citizen takes it over.</source>
+        <target state="translated">Отказаться от права собственности на процесс, запущенный на этой машине? Она будет простаивать до тех пор, пока ее не возьмет под контроль другой гражданин.</target>
       </trans-unit>
       <trans-unit id="Take over this machine's process from {0}?&#10;&#10;The machine will now run with your talents, and use the storages linked for you instead of theirs.">
         <source xml:space="preserve">Take over this machine's process from <ph id="0">{0}</ph>?
 
 The machine will now run with your talents, and use the storages linked for you instead of theirs.</source>
+        <target state="translated">Перенаправьте процесс на этой машине с <ph id="0">{0}</ph>? Теперь машина будет работать с использованием ваших талантов и связанных с вами хранилищ, а не их хранилищ.</target>
       </trans-unit>
       <trans-unit id="Requires {0} to run this machine's process.">
         <source xml:space="preserve">Requires <ph id="0">{0}</ph> to run this machine's process.</source>
+        <target state="translated">Требуется <ph id="0">{0}</ph> для запуска процесса на этом компьютере.</target>
       </trans-unit>
       <trans-unit id="No owner">
         <source xml:space="preserve">No owner</source>
+        <target state="translated">Нет владельца</target>
       </trans-unit>
       <trans-unit id="Release">
         <source xml:space="preserve">Release</source>
+        <target state="translated">Выпуск</target>
       </trans-unit>
       <trans-unit id="Take Ownership">
         <source xml:space="preserve">Take Ownership</source>
+        <target state="translated">Взять на себя ответственность</target>
       </trans-unit>
       <trans-unit id="Release Ownership">
         <source xml:space="preserve">Release Ownership</source>
+        <target state="translated">Право собственности на выпуск</target>
       </trans-unit>
       <trans-unit id="Walk away from this machine's process; it will stop until another citizen takes it over.">
         <source xml:space="preserve">Walk away from this machine's process; it will stop until another citizen takes it over.</source>
+        <target state="translated">Отойдите от этой машины, и она остановится, пока ее не займет другой гражданин.</target>
       </trans-unit>
       <trans-unit id="This machine stands on claimed land — you need authorization there to take over its process.">
         <source xml:space="preserve">This machine stands on claimed land — you need authorization there to take over its process.</source>
+        <target state="translated">Эта машина стоит на частной территории — вам потребуется разрешение, чтобы управлять ею.</target>
       </trans-unit>
       <trans-unit id="Become this machine's process owner: it will run on your behalf and use the storages linked to you.">
         <source xml:space="preserve">Become this machine's process owner: it will run on your behalf and use the storages linked to you.</source>
+        <target state="translated">Станьте владельцем процесса этой машины: она будет работать от вашего имени и использовать связанные с вами хранилища.</target>
       </trans-unit>
       <trans-unit id="My Accounts">
         <source xml:space="preserve">My Accounts</source>
+        <target state="translated">Мои аккаунты</target>
       </trans-unit>
       <trans-unit id="No price set, can't be traded.">
         <source xml:space="preserve">No price set, can't be traded.</source>
+        <target state="translated">Цена не установлена, не подлежит обмену.</target>
       </trans-unit>
       <trans-unit id="Fuel Supplies">
         <source xml:space="preserve">Fuel Supplies</source>
+        <target state="translated">Топливные поставки</target>
       </trans-unit>
       <trans-unit id="{0} hidden">
         <source xml:space="preserve"><ph id="0">{0}</ph> hidden</source>
+        <target state="translated"><ph id="0">{0}</ph> скрыто</target>
       </trans-unit>
       <trans-unit id="{0} • {1} private">
         <source xml:space="preserve"><ph id="0">{0}</ph> • <ph id="1">{1}</ph> private</source>
+        <target state="translated"><ph id="0">{0}</ph> • <ph id="1">{1}</ph> частный</target>
       </trans-unit>
       <trans-unit id="{0} private">
         <source xml:space="preserve"><ph id="0">{0}</ph> private</source>
+        <target state="translated"><ph id="0">{0}</ph> частный</target>
       </trans-unit>
       <trans-unit id="{0} enabled links point at storages you don't have access to (e.g. someone's personal vehicle). This object still uses them.">
         <source xml:space="preserve"><ph id="0">{0}</ph> enabled links point at storages you don't have access to (e.g. someone's personal vehicle). This object still uses them.</source>
+        <target state="translated"><ph id="0">{0}</ph> активные ссылки ведут на хранилища, к которым у вас нет доступа (например, на чей-то личный автомобиль). Этот объект по-прежнему их использует.</target>
       </trans-unit>
       <trans-unit id="+{0} matching items in hidden storages. Click to show them.">
         <source xml:space="preserve">+<ph id="0">{0}</ph> matching items in hidden storages. Click to show them.</source>
+        <target state="translated">+<ph id="0">{0}</ph> подходящих предметов в скрытых хранилищах. Нажмите, чтобы их показать.</target>
       </trans-unit>
       <trans-unit id="Hidden Storages">
         <source xml:space="preserve">Hidden Storages</source>
+        <target state="translated">Скрытые хранилища</target>
       </trans-unit>
       <trans-unit id="{0} of {1} storages match">
         <source xml:space="preserve"><ph id="0">{0}</ph> of <ph id="1">{1}</ph> storages match</source>
+        <target state="translated"><ph id="0">{0}</ph> от <ph id="1">{1}</ph> хранилища совпадают</target>
       </trans-unit>
       <trans-unit id="Sorts a full garbage block every {0} seconds, with no loss.">
         <source xml:space="preserve">Sorts a full garbage block every <ph id="0">{0}</ph> seconds, with no loss.</source>
+        <target state="translated">Отсортировывает полный блок мусора каждые <ph id="0">{0}</ph> секунд без потерь.</target>
       </trans-unit>
       <trans-unit id="Sorts a full garbage block every {0} seconds. Efficiency {1}: each line recovers that share of its material, the other {2} degrades into its {3}, collected in full along with any already in the input.">
         <source xml:space="preserve">Sorts a full garbage block every <ph id="0">{0}</ph> seconds. Efficiency <ph id="1">{1}</ph>: each line recovers that share of its material, the other <ph id="2">{2}</ph> degrades into its <ph id="3">{3}</ph>, collected in full along with any already in the input.</source>
+        <target state="translated">Сортирует полный блок мусора каждые <ph id="0">{0}</ph> секунд. Эффективность <ph id="1">{1}</ph>: каждая строка восстанавливает свою долю материала, а остальная <ph id="2">{2}</ph> распадается на <ph id="3">{3}</ph>, которые собираются в полном объеме вместе с теми, что уже есть во входных данных.</target>
       </trans-unit>
       <trans-unit id="Charge: {0:0.#} / {1:0.#} garbage units.">
         <source xml:space="preserve">Charge: <ph id="0">{0:0.#}</ph> / <ph id="1">{1:0.#}</ph> garbage units.</source>
+        <target state="translated">Заряд: <ph id="0">{0:0.#}</ph> / <ph id="1">{1:0.#}</ph> единиц мусора.</target>
       </trans-unit>
       <trans-unit id="Reaching level {0} in this specialty allows you to take ownership of this machine's process.">
         <source xml:space="preserve">Reaching level <ph id="0">{0}</ph> in this specialty allows you to take ownership of this machine's process.</source>
+        <target state="translated">Достижение уровня <ph id="0">{0}</ph> в этой специальности позволит вам взять на себя управление этим станком.</target>
       </trans-unit>
       <trans-unit id="Mod.io Mods ({0}):">
         <source xml:space="preserve">Mod.io Mods (<ph id="0">{0}</ph>):</source>
+        <target state="translated">Mod.io Моды (<ph id="0">{0}</ph>):</target>
       </trans-unit>
       <trans-unit id="Select All Visible">
         <source xml:space="preserve">Select All Visible</source>
+        <target state="translated">Выбрать все видимые</target>
       </trans-unit>
       <trans-unit id="Clear Visible">
         <source xml:space="preserve">Clear Visible</source>
+        <target state="translated">Очистить видимые</target>
       </trans-unit>
       <trans-unit id="Quantity discounts">
         <source xml:space="preserve">Quantity discounts</source>
+        <target state="translated">Скидки за объем</target>
       </trans-unit>
       <trans-unit id="Receipts">
         <source xml:space="preserve">Receipts</source>
+        <target state="translated">Квитанции</target>
       </trans-unit>
       <trans-unit id="sales in this window">
         <source xml:space="preserve">sales in this window</source>
+        <target state="translated">продажи в этом окне</target>
       </trans-unit>
       <trans-unit id="How many separate purchases your shops handled over the selected window.">
         <source xml:space="preserve">How many separate purchases your shops handled over the selected window.</source>
+        <target state="translated">Сколько отдельных покупок было совершено в ваших магазинах за выбранный период.</target>
       </trans-unit>
       <trans-unit id="Average basket">
         <source xml:space="preserve">Average basket</source>
+        <target state="translated">Средняя корзина</target>
       </trans-unit>
       <trans-unit id="in the main currency">
         <source xml:space="preserve">in the main currency</source>
+        <target state="translated">в основной валюте</target>
       </trans-unit>
       <trans-unit id="per receipt">
         <source xml:space="preserve">per receipt</source>
+        <target state="translated">согласно чеку</target>
       </trans-unit>
       <trans-unit id="What an average purchase came to, in the currency your shops earn most in.">
         <source xml:space="preserve">What an average purchase came to, in the currency your shops earn most in.</source>
+        <target state="translated">Сколько в среднем составляет сумма покупки в валюте, в которой ваши магазины зарабатывают больше всего.</target>
       </trans-unit>
       <trans-unit id="Items sold">
         <source xml:space="preserve">Items sold</source>
+        <target state="translated">Проданные товары</target>
       </trans-unit>
       <trans-unit id="How many items left your shops over the window, and how many they bought in.">
         <source xml:space="preserve">How many items left your shops over the window, and how many they bought in.</source>
+        <target state="translated">Сколько товаров осталось на витринах ваших магазинов, а сколько было куплено.</target>
       </trans-unit>
       <trans-unit id="Clients">
         <source xml:space="preserve">Clients</source>
+        <target state="translated">Клиенты</target>
       </trans-unit>
       <trans-unit id="suppliers">
         <source xml:space="preserve">suppliers</source>
+        <target state="translated">поставщики</target>
       </trans-unit>
       <trans-unit id="How many different citizens bought from your shops, and how many sold to them.">
         <source xml:space="preserve">How many different citizens bought from your shops, and how many sold to them.</source>
+        <target state="translated">Сколько разных граждан что-то купили в ваших магазинах и сколько продали им.</target>
       </trans-unit>
       <trans-unit id="Best seller">
         <source xml:space="preserve">Best seller</source>
+        <target state="translated">Бестселлер</target>
       </trans-unit>
       <trans-unit id="The item that brought in the most over the window.">
         <source xml:space="preserve">The item that brought in the most over the window.</source>
+        <target state="translated">Товар, который принес больше всего прибыли через витрину.</target>
       </trans-unit>
       <trans-unit id="Top client">
         <source xml:space="preserve">Top client</source>
+        <target state="translated">Топ-клиент</target>
       </trans-unit>
       <trans-unit id="purchases">
         <source xml:space="preserve">purchases</source>
+        <target state="translated">покупка</target>
       </trans-unit>
       <trans-unit id="The citizen who spent the most at your shops over the window.">
         <source xml:space="preserve">The citizen who spent the most at your shops over the window.</source>
+        <target state="translated">Гражданин, который потратил больше всего денег в ваших магазинах.</target>
       </trans-unit>
       <trans-unit id="visits">
         <source xml:space="preserve">visits</source>
+        <target state="translated">визит</target>
       </trans-unit>
       <trans-unit id="{0}: {1} {2} · {3} {4} · {5} {6} · {7} {8}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph> <ph id="6">{6}</ph> · <ph id="7">{7}</ph> <ph id="8">{8}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph> <ph id="6">{6}</ph> · <ph id="7">{7}</ph> <ph id="8">{8}</ph></target>
       </trans-unit>
       <trans-unit id="{0}: {1}&#10;{2}: {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph>
 <ph id="2">{2}</ph>: <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> <ph id="2">{2}</ph>: <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Shop History: {0}">
         <source xml:space="preserve">Shop History: <ph id="0">{0}</ph></source>
+        <target state="translated">История покупок: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Shop History: {0} shops">
         <source xml:space="preserve">Shop History: <ph id="0">{0}</ph> shops</source>
+        <target state="translated">История покупок: <ph id="0">{0}</ph> магазин</target>
       </trans-unit>
       <trans-unit id="{0}-{1} of {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph>-<ph id="1">{1}</ph> of <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>-<ph id="1">{1}</ph> от <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="+{0} more currencies">
         <source xml:space="preserve">+<ph id="0">{0}</ph> more currencies</source>
+        <target state="translated">+<ph id="0">{0}</ph> больше валют</target>
       </trans-unit>
       <trans-unit id="Whole history">
         <source xml:space="preserve">Whole history</source>
+        <target state="translated">Вся история</target>
       </trans-unit>
       <trans-unit id="Legend">
         <source xml:space="preserve">Legend</source>
+        <target state="translated">Легенда</target>
       </trans-unit>
       <trans-unit id="Bright date">
         <source xml:space="preserve">Bright date</source>
+        <target state="translated">Яркое свидание</target>
       </trans-unit>
       <trans-unit id="you were online when it happened.">
         <source xml:space="preserve">you were online when it happened.</source>
+        <target state="translated">ты был онлайн, когда это случилось.</target>
       </trans-unit>
       <trans-unit id="Dimmed date">
         <source xml:space="preserve">Dimmed date</source>
+        <target state="translated">Потускневшая дата</target>
       </trans-unit>
       <trans-unit id="it happened while you were away.">
         <source xml:space="preserve">it happened while you were away.</source>
+        <target state="translated">Это случилось, пока тебя не было.</target>
       </trans-unit>
       <trans-unit id="This shop">
         <source xml:space="preserve">This shop</source>
+        <target state="translated">Этот магазин</target>
       </trans-unit>
       <trans-unit id="In-world sales">
         <source xml:space="preserve">In-world sales</source>
+        <target state="translated">Продажи в игре</target>
       </trans-unit>
       <trans-unit id="Shop History">
         <source xml:space="preserve">Shop History</source>
+        <target state="translated">История покупок</target>
       </trans-unit>
       <trans-unit id="No money changed hands in this window.">
         <source xml:space="preserve">No money changed hands in this window.</source>
+        <target state="translated">В этом окне деньги не переходили из рук в руки.</target>
       </trans-unit>
       <trans-unit id="Sold">
         <source xml:space="preserve">Sold</source>
