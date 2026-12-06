@@ -36097,11 +36097,11 @@
       </trans-unit>
       <trans-unit id="You have completed your course in {0} taught by {1}!{2}" xml:space="preserve">
         <source xml:space="preserve">You have completed your course in <ph id="0">{0}</ph> taught by <ph id="1">{1}</ph>!<ph id="2">{2}</ph></source>
-        <target xml:space="preserve" state="translated">あなたは<ph id="1">{1}</ph>が教える <ph id="0">{0}</ph> コースを修了しました!<ph id="2">{2}</ph></target>
+        <target xml:space="preserve" state="translated">あなたは <ph id="1">{1}</ph> が教える <ph id="0">{0}</ph> コースを修了しました!<ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} has completed your course in {1}!{2}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> has completed your course in <ph id="1">{1}</ph>!<ph id="2">{2}</ph></source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph>のコースを修了しました!<ph id="2">{2}</ph></target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> のコースを修了しました!<ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="You already have the maximum calories you can queue here ({0} classes worth)." xml:space="preserve">
         <source xml:space="preserve">You already have the maximum calories you can queue here (<ph id="0">{0}</ph> classes worth).</source>
@@ -36109,11 +36109,11 @@
       </trans-unit>
       <trans-unit id="{0} calories applied to teaching.  Calories queued to teach {1} full classes." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> calories applied to teaching.  Calories queued to teach <ph id="1">{1}</ph> full classes.</source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> カロリーは教育に使われます。 フルクラスを教えるためにカロリーを並べてお<ph id="1">{1}</ph>。</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> カロリーが教育に使われました。<ph id="1">{1}</ph> クラス分の授業に必要なカロリーがキューに入っています。</target>
       </trans-unit>
       <trans-unit id="Teaching time queued: {0} ({1} full classes)" xml:space="preserve">
         <source xml:space="preserve">Teaching time queued: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> full classes)</source>
-        <target xml:space="preserve" state="translated">授業キュー待ち時間: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>クラス)</target>
+        <target xml:space="preserve" state="translated">授業キュー待ち時間: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> クラス)</target>
       </trans-unit>
       <trans-unit id="No teacher has yet taken the job." xml:space="preserve">
         <source xml:space="preserve">No teacher has yet taken the job.</source>
@@ -36133,7 +36133,7 @@
       </trans-unit>
       <trans-unit id="Crafting table used for teaching ({0}) for {1} is not enabled." xml:space="preserve">
         <source xml:space="preserve">Crafting table used for teaching (<ph id="0">{0}</ph>) for <ph id="1">{1}</ph> is not enabled.</source>
-        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph>の授業用クラフティングテーブル( <ph id="0">{0}</ph> )は有効になっていません。</target>
+        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph> の授業用クラフティングテーブル( <ph id="0">{0}</ph> )は有効になっていません。</target>
       </trans-unit>
       <trans-unit id="No teacher assigned." xml:space="preserve">
         <source xml:space="preserve">No teacher assigned.</source>
@@ -36145,11 +36145,11 @@
       </trans-unit>
       <trans-unit id="Need at least {0} with queued study labor to begin, currently {1}." xml:space="preserve">
         <source xml:space="preserve">Need at least <ph id="0">{0}</ph> with queued study labor to begin, currently <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="translated">現在<ph id="1">{1}</ph>、少なくとも <ph id="0">{0}</ph> の待機労働が必要です。</target>
+        <target xml:space="preserve" state="translated">現在 <ph id="1">{1}</ph>、少なくとも <ph id="0">{0}</ph> の待機労働が必要です。</target>
       </trans-unit>
       <trans-unit id="Tuition distributed from escrow: {0} paid to teacher, {1} paid to school." xml:space="preserve">
         <source xml:space="preserve">Tuition distributed from escrow: <ph id="0">{0}</ph> paid to teacher, <ph id="1">{1}</ph> paid to school.</source>
-        <target xml:space="preserve" state="translated">エスクローからの授業料は、教師に支払 <ph id="0">{0}</ph> 、学校に支払<ph id="1">{1}</ph>。</target>
+        <target xml:space="preserve" state="translated">授業料がエスクローから分配されました： <ph id="0">{0}</ph> が教師に、 <ph id="1">{1}</ph> が学校に支払われました。</target>
       </trans-unit>
       <trans-unit id="damaging {0}{1}" xml:space="preserve">
         <source xml:space="preserve">damaging <ph id="0">{0}</ph><ph id="1">{1}</ph></source>
