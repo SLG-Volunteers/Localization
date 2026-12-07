@@ -3326,14 +3326,14 @@ Pozor, záleží na typu společenství: společenství může anektovat jen spo
       </trans-unit>
       <trans-unit id="383" xml:space="preserve">
         <source xml:space="preserve">
-    The value of the dinner party can be increased by following these guidelines:
-    - More guests. The more guests involved in the party, the higher the potential bonus.
-    - Attendees from multiple settlements. Dining with citizens not in a settlement, or all from a single settlement, will generate little culture. To get a significant Dinner Party bonus, you need to have citizens from multiple settlements attending.
-    - Average Nutrition. The average nutrient value of the food will be converted to culture points via a multiplier (below).
-    - Tastier food. The value of each course is determined by the individual taste bonuses that a citizen has, the tastier they find the food the larger the bonus.
-    - Nicer venue. The property value of the deed on which the dinner party is held will determine the maximum bonus.
+    Each guest brings the nutrition of what they ate, weighted by how much they liked it.  The value of the dinner party can be increased by following these guidelines:
+    - More guests. Every guest adds to the party.
+    - Guests from many towns. Guests are grouped by the town they are a Citizen of: a town's guests count in full up to a threshold, then only the square root of what exceeds it.  A party among the Citizens of one town is held back; invite guests from many towns.  Guests without a town always count in full.
+    - Better food. The average nutrient value of each course is converted to culture via a multiplier (below).
+    - Tastier food. The tastier a guest finds a course, the more it is worth.
+    - Cultural venue. A dinner party held in a home counts half as much as one held on a 'Cultural' property.
   </source>
-        <target state="translated">
+        <target state="needs-translation">
     Hodnotu hostiny můžeš zvýšit podle těchto doporučení:
     - Více hostů. Čím víc hostů se hostiny zúčastní, tím vyšší může být bonus.
     - Účastníci z více společenství. Hostina, jíž se zúčastní občané bez společenství nebo všichni z jediného společenství, vytvoří jen málo kultury. Chceš-li získat výrazný bonus za hostinu, musí se jí zúčastnit občané z více společenství.
@@ -3349,10 +3349,9 @@ Pozor, záleží na typu společenství: společenství může anektovat jen spo
       <trans-unit id="385" xml:space="preserve">
         <source xml:space="preserve">
  - Personal Nutrition Bonus Your nutrition multiplier will be increased based on the dinner parties you've recently attended.
- - Settlement Culture Bonus The settlement will gain total culture based on the dinner parties hosted on settlement property.
- - Settlement Influence Bonus If hosted on a 'Cultural' property type, the culture value of the dinner party will be added to the overall culture value, and therefore increase its influence.
+ - Settlement Culture Dinner parties held on any property of a settlement count in the Activity of its culture.
 </source>
-        <target state="translated">
+        <target state="needs-translation">
  - Osobní bonus výživy: Tvůj násobič výživy se zvýší podle nedávných hostin s tvou účastí.
  - Bonus kultury společenství: Společenství získá celkovou kulturu podle hostin pořádaných na pozemku společenství.
  - Bonus vlivu společenství: Pokud se hostina koná na pozemku typu „Kulturní“, přičte se její hodnota kultury k celkové hodnotě kultury, a tím se zvýší i vliv společenství.
@@ -3456,19 +3455,27 @@ Hostina skončí, když hostitel klikne na „Ukončit hostinu“, po uplynutí 
       </trans-unit>
       <trans-unit id="417" xml:space="preserve">
         <source xml:space="preserve">
-    Culture is created by Citizens by creating creative works, discovering historical artifacts (coming soon), hosting events and festivals (coming soon), and founding settlements.  Culture is always assigned to a settlement, and the more Culture a settlement has, the farther its {Influence} will reach.
+    Culture is always assigned to a settlement: the more Culture a settlement has, the farther its {Influence} reaches and the more Claim Stakes and Claim Papers it provides.  A settlement's culture stands on three sources:
+    - Citizens: the culture of its Citizens, earned from the reputation other players give them.
+    - Buildings: its cultural properties, which display works of art, and its inhabited homes.
+    - Activity: players spending time and shopping in the settlement, and the dinner parties held on its properties.
+    Each source counts in full up to the balance level, the average of the two weakest sources, then only the square root of what exceeds it, so a settlement grows fastest when its three sources are even.  A country or federation adds the sources of its members to its own, source by source, and balances them again at its level.
   </source>
-        <target state="translated">
+        <target state="needs-translation">
     Kulturu vytvářejí občané: tvorbou uměleckých děl, objevováním historických artefaktů (již brzy), pořádáním akcí a festivalů (již brzy) a zakládáním společenství.  Kultura je vždy přiřazena společenství a čím víc kultury společenství má, tím dál sahá jeho {vliv|Influence}.
   </target>
       </trans-unit>
       <trans-unit id="418" xml:space="preserve">
-        <source xml:space="preserve">Culture from Settlement Foundation</source>
-        <target state="translated">Kultura základního kamene společenství</target>
+        <source xml:space="preserve">Counting Support</source>
+        <target state="needs-translation">Kultura základního kamene společenství</target>
       </trans-unit>
       <trans-unit id="419" xml:space="preserve">
-        <source xml:space="preserve">A founded settlement will generate a default amount of culture for its property, this amount is constant and gives a baseline level of influence.  To expand it further and from other properties, other sources must be used.</source>
-        <target state="translated">Založené společenství vytváří pro svůj pozemek výchozí množství kultury. Toto množství je konstantní a zajišťuje základní úroveň vlivu.  Ke zvýšení kultury a k získání kultury z dalšího pozemku je třeba využít jiné zdroje.</target>
+        <source xml:space="preserve">
+    Reputation, dinner guests and visitors are all counted the same way.  Each player counts the square root of the points they gave, so many supporters are worth more than one generous one.  Supporters are then grouped by the settlement they are a Citizen of: a settlement counts in full up to a threshold, the sum of the square roots of every settlement's support, and only the square root of what exceeds it.  Support spread over many settlements counts the most, and supporters without a settlement always count in full.
+
+    Each inhabited home brings a share of its housing value as culture.  Once a day, a player spending some time in a settlement brings it a share of their own culture, and buying something there brings another share, with or without the visit; each fades over the following days.  The Cultural Settings below give every share and duration of this server.
+  </source>
+        <target state="needs-translation">Založené společenství vytváří pro svůj pozemek výchozí množství kultury. Toto množství je konstantní a zajišťuje základní úroveň vlivu.  Ke zvýšení kultury a k získání kultury z dalšího pozemku je třeba využít jiné zdroje.</target>
       </trans-unit>
       <trans-unit id="420" xml:space="preserve">
         <source xml:space="preserve">Culture from Works of Art</source>
@@ -3476,11 +3483,13 @@ Hostina skončí, když hostitel klikne na „Ukončit hostinu“, po uplynutí 
       </trans-unit>
       <trans-unit id="421" xml:space="preserve">
         <source xml:space="preserve">
-    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on the wall to give Culture points to the property. The amount of culture depends on the reputation of both the picture and artist, and viewers will be prompted to rate the images they view to give them additional reputation. As these values go up, more culture is generated, up to a limit.  The culture bonus from Citizens in the same settlement, however, is reduced by 90%, so that the majority of value comes from other Citizens of other settlements spreading the reputation of the work. This makes it advantageous to gain reputation in a given settlement, but then sell or transfer it to another settlement, where it will have much more value due to originating from a different place.
+    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on a cultural property.  A picture is worth the support its reputation gathered, plus a share of its artist's own culture, and at most a multiple of the artist's culture.  Artists with the Master Artist talent create pictures worth more.
 
-    Within a single gallery, there is diminishing returns for displaying pictures from the same artist on the property as a whole.  To avoid this, you can show a collection from many artists instead.
+    A cultural property counts its works room by room.  The art of a room is capped by the tier of the room, decoration, seating and lighting add a bonus, painted walls add more, and ground pollution lowers it like it lowers housing value.  Each further room of the property counts half as much as the one before, and each further work by the same artist on the property counts half as much as the previous one, so show a collection from many artists.  Works displayed outside are capped by the number of plots.  The reputation of the property itself (its architecture) adds culture per point, at most half of what its rooms and outdoors make.  A cultural property without works of art gives no culture.
+
+    In a home, a picture is a furnishing worth a share of its culture.  The architecture of a home adds the same culture per point to its housing value, at most a quarter of it.
   </source>
-        <target state="translated">
+        <target state="needs-translation">
     Když občané použijí {EaselItem}, {HandheldCameraItem} nebo {TripodCameraItem} k vytvoření obrázku, lze tyto obrázky vystavit v rámu na zdi a přidat tak pozemku body kultury. Množství kultury závisí na reputaci obrázku i umělce a diváci jsou vyzváni, aby zobrazené obrázky hodnotili, čímž jim dodají další reputaci. S růstem těchto hodnot se vytváří víc kultury, až do určitého limitu.  Bonus kultury od občanů ze stejného společenství je však snížen o 90 %, takže většina hodnoty pochází od občanů jiných společenství, kteří šíří reputaci díla. Vyplatí se proto získat reputaci v jednom společenství, dílo pak prodat nebo předat do jiného společenství, kde bude mít mnohem větší hodnotu, protože pochází z jiného místa.
 
     V jedné galerii platí pro vystavování obrázků od stejného umělce na pozemku jako celku klesající výnosy.  Tomu se vyhneš, když místo toho vystavíš sbírku od mnoha umělců.
@@ -3630,20 +3639,18 @@ Hostina skončí, když hostitel klikne na „Ukončit hostinu“, po uplynutí 
       </trans-unit>
       <trans-unit id="439" xml:space="preserve">
         <source xml:space="preserve">
-    A Property Crisis occurs when the number of Citizens in a settlement reduces such that there aren't enough Citizens to support the number of Claim Stakes and Claim Papers in use.
-    
-    Because settlements spawn Claim Stakes and Papers when Citizens join, and despawn them when they leave, it is possible for Citizens to leave and generate a property crisis when there aren't any available Stakes or Papers to despawn on the Settlement Foundation object.  When this happens, a timer will start, by the end of which Citizens must return the needed number of Stakes and Papers to the Settlement Foundation, unclaiming or collecting them however they can.  When Stakes and Claims are placed into a Settlement Foundation during a property crisis, they will be immediately de-spawned, and if the defecit is met, the crisis will end immediately.
+    A Property Crisis occurs when the {Culture} of a settlement drops such that it no longer supports the number of Claim Stakes and Claim Papers in use.
+
+    Because settlements spawn Claim Stakes and Papers as their culture grows, and despawn them when it drops, a loss of culture can generate a property crisis when there aren't any available Stakes or Papers to despawn on the Settlement Foundation object.  When this happens, a timer will start, by the end of which Citizens must return the needed number of Stakes and Papers to the Settlement Foundation, unclaiming or collecting them however they can.  When Stakes and Claims are placed into a Settlement Foundation during a property crisis, they will be immediately de-spawned, and if the defecit is met, the crisis will end immediately.
 
     If Citizens are unable or unwilling to return the needed Stakes and Papers before the timer expires, the Stakes and Papers will be destroyed wherever they are. When a property crisis resolves, it will perform these repossessions:
     - First, claims/stakes that aren't being used (in a Citizen's backpack, say) will be destroyed.
     - Then stakes/claims that are in-use will be destroyed if the defecit is still not met.
     In both steps, claims owned by abandoned Citizens will be destroyed first.
 
-    Its very important for Settlements to manage their Citizen populations carefully to prevent a shortfall, and it is wise to hold some in reserve and not immediately use them, or to adjust when Citizens start to leave.
-
-    Citizens that enter the Abandoned {Demographic} will also stop contributing to the number of spawned Stakes and Papers, which can lead to a property crisis as well.
+    Its very important for Settlements to keep their culture up to prevent a shortfall, and it is wise to hold some Stakes and Papers in reserve and not immediately use them, or to adjust when culture starts to drop.
   </source>
-        <target state="translated">
+        <target state="needs-translation">
     K pozemkové krizi dojde, když počet občanů ve společenství klesne natolik, že už nestačí k udržení používaných záborových kolíků a záborových listin.
     
     Společenství vytvářejí záborové kolíky a listiny, když se připojují občané, a odstraňují je, když odcházejí. Pokud tedy občané odejdou a v základním kameni společenství nejsou žádné volné kolíky ani listiny, které by šlo odstranit, může vzniknout pozemková krize.  V takovém případě se spustí časovač a do jeho konce musí občané vrátit potřebný počet kolíků a listin do základního kamene, ať už uvolněním pozemků, nebo jejich sebráním jakkoli jinak.  Když se během pozemkové krize kolíky a listiny vloží do základního kamene, okamžitě se odstraní, a pokud je nedostatek vyrovnán, krize okamžitě skončí.
@@ -3664,13 +3671,13 @@ Hostina skončí, když hostitel klikne na „Ukončit hostinu“, po uplynutí 
       </trans-unit>
       <trans-unit id="441" xml:space="preserve">
         <source xml:space="preserve">
-    As more Citizens join a Settlement, more {Property} can be claimed, using Claim Stakes and Claim Papers associated with the settlement.
+    As the {Culture} of a Settlement grows, more {Property} can be claimed, using Claim Stakes and Claim Papers associated with the settlement.  Each point of culture provides Claim Papers and Claim Stakes (amounts below).  A country or federation counts the culture of its members too: the sources of each member rise to it and are balanced again at its level, so each level gets its own papers and stakes.
 
     The settlement will spawn these objects based on their level, with claim stakes of {TownClaimStakeItem}, {CountryClaimStakeItem}, {FederationClaimStakeItem} varieties.  These will claim property in the name of the settlement they are associated with, and can be powered-up with {ClaimPaperItem} to claim more plots, by placing them in the inventory of the claim stake.
 
-    If Citizens leave, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
+    If the culture drops, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
   </source>
-        <target state="translated">
+        <target state="needs-translation">
     Čím víc občanů se do společenství připojí, tím víc {pozemku|Property} lze zabrat pomocí záborových kolíků a záborových listin patřících ke společenství.
 
     Společenství tyto předměty vytváří podle své úrovně, přičemž záborové kolíky mají varianty {TownClaimStakeItem}, {CountryClaimStakeItem} a {FederationClaimStakeItem}.  Zabírají pozemek jménem společenství, ke kterému patří, a lze je posílit pomocí {záborových listin|ClaimPaperItem}, aby zabíraly víc parcel – stačí je vložit do inventáře záborového kolíku.
@@ -3786,8 +3793,8 @@ Polluting waste carried in a vehicle only pollutes once the vehicle has stayed t
         <target state="translated">Stavby se musí udržet samy: bloky, které se už nedotýkají země, spadnou, a bloky, které přečnívají příliš daleko nebo nesou příliš mnoho, prasknou.</target>
       </trans-unit>
       <trans-unit id="459">
-        <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Constructed blocks that fall turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...); natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
-        <target state="translated">Každý blok, který postavíš, musí být podepřen až k zemi. Každý materiál má tři hodnoty, které vidíš v popisku každého bloku: své vyložení (jak daleko sahá od sloupu), svou konstrukční váhu a únosnost, tedy kolik konstrukční váhy navršené na něm unese. Postavené bloky, které spadnou, se změní na odpad, většinou smíšený, doplněný několika bloky šrotu z materiálů, z nichž byly vyrobeny (dřevěný odpad, železný šrot...); přírodní bloky padají beze změny. Hromady předmětů položené na zem se, když pod nimi nic není, propadnou rovně dolů beze změny. Trubky nikdy nepadají a nic nenesou: to, co padá, jimi propadne, a trubka vedená skrz blok praskne spolu s ním.</target>
+        <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Most constructed blocks that fall come back as their items in garbage bags where they land, to be picked back up; the others turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...). Natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
+        <target state="needs-translation">Každý blok, který postavíš, musí být podepřen až k zemi. Každý materiál má tři hodnoty, které vidíš v popisku každého bloku: své vyložení (jak daleko sahá od sloupu), svou konstrukční váhu a únosnost, tedy kolik konstrukční váhy navršené na něm unese. Postavené bloky, které spadnou, se změní na odpad, většinou smíšený, doplněný několika bloky šrotu z materiálů, z nichž byly vyrobeny (dřevěný odpad, železný šrot...); přírodní bloky padají beze změny. Hromady předmětů položené na zem se, když pod nimi nic není, propadnou rovně dolů beze změny. Trubky nikdy nepadají a nic nenesou: to, co padá, jimi propadne, a trubka vedená skrz blok praskne spolu s ním.</target>
       </trans-unit>
       <trans-unit id="460">
         <source xml:space="preserve">The rules</source>
@@ -3833,16 +3840,16 @@ A bridge held at both ends spans twice its horizontal support. Long floors need 
         <target state="translated">Stavění do terénu</target>
       </trans-unit>
       <trans-unit id="467">
-        <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do: a field on a roof weighs on it, and it holds nothing built out of it.</source>
-        <target state="translated">Přírodní terén kotví vše, co je na něm postaveno: blok, který se z kterékoli strany dotýká horniny, drží, jako by stál na zemi, takže v místnosti vyhloubené do kopce můžeš na stěny připevnit police a trámy. Hornina vedle bloku také přebírá jeho váhu: sloup postavený u stěny jámy nenese nic dolů ke své patě a váha se znovu hromadí až z toho, co se zvedá nad horninu. Sypká zemina (hlína, písek, jíl, štěrk) takové uchycení nedává a to, co je k ní přistavěno, drží jen tam, kde stojí na hornině až úplně dolů. Odpad a šrot nedrží nic jiného než to, co je na ně položeno. Terén nikdy netíží stavby, ale přírodní bloky položené na stavbě ano: pole na střeše ji zatěžuje a samo nic nedrží, co by z něj vybíhalo.</target>
+        <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do, even where they touch the ground beside it: a field on a roof or a heap on a deck weighs on it, and holds nothing built out of it.</source>
+        <target state="needs-translation">Přírodní terén kotví vše, co je na něm postaveno: blok, který se z kterékoli strany dotýká horniny, drží, jako by stál na zemi, takže v místnosti vyhloubené do kopce můžeš na stěny připevnit police a trámy. Hornina vedle bloku také přebírá jeho váhu: sloup postavený u stěny jámy nenese nic dolů ke své patě a váha se znovu hromadí až z toho, co se zvedá nad horninu. Sypká zemina (hlína, písek, jíl, štěrk) takové uchycení nedává a to, co je k ní přistavěno, drží jen tam, kde stojí na hornině až úplně dolů. Odpad a šrot nedrží nic jiného než to, co je na ně položeno. Terén nikdy netíží stavby, ale přírodní bloky položené na stavbě ano: pole na střeše ji zatěžuje a samo nic nedrží, co by z něj vybíhalo.</target>
       </trans-unit>
       <trans-unit id="468">
         <source xml:space="preserve">Mines and cave-ins</source>
         <target state="translated">Doly a závaly</target>
       </trans-unit>
       <trans-unit id="469">
-        <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
-        <target state="translated">Jsou-li závaly zapnuté, hornina nad dutinou se řídí pravidlem vyložení: strop překlene dvojnásobek vyložení své horniny, tedy asi 10 bloků v měkkém pískovci a břidlici, 14 v běžném kameni a 18 v žule, bazaltu a rule, ať je tunel jakkoli hluboko. Kopej šířeji a nech stát pilíře, nebo strop podepři konstrukcí, která sama dosáhne až na zem, třeba sloupem stojícím na podlaze tunelu; prkno nastrčené pod strop se nepočítá. Sypká zemina nemá vyložení: sesype se, jakmile ji zespodu nic nedrží, a drží svah: volná hromada jí stojí nejvýš 2 bloky vysoko a sesouvá se z každého strmějšího sklonu, pokud nespočívá na římse z horniny nebo zdiva nebo není zaklíněna mezi dvěma pevnými bloky. Spadlá hornina zůstává horninou.</target>
+        <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. A prop carries the rock hanging from it: too much for its material and it cracks, then the ceiling caves in. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
+        <target state="needs-translation">Jsou-li závaly zapnuté, hornina nad dutinou se řídí pravidlem vyložení: strop překlene dvojnásobek vyložení své horniny, tedy asi 10 bloků v měkkém pískovci a břidlici, 14 v běžném kameni a 18 v žule, bazaltu a rule, ať je tunel jakkoli hluboko. Kopej šířeji a nech stát pilíře, nebo strop podepři konstrukcí, která sama dosáhne až na zem, třeba sloupem stojícím na podlaze tunelu; prkno nastrčené pod strop se nepočítá. Sypká zemina nemá vyložení: sesype se, jakmile ji zespodu nic nedrží, a drží svah: volná hromada jí stojí nejvýš 2 bloky vysoko a sesouvá se z každého strmějšího sklonu, pokud nespočívá na římse z horniny nebo zdiva nebo není zaklíněna mezi dvěma pevnými bloky. Spadlá hornina zůstává horninou.</target>
       </trans-unit>
       <trans-unit id="470">
         <source xml:space="preserve">Seeing the weight</source>
@@ -3861,8 +3868,8 @@ When something you build or remove overloads a block, it cracks for a while befo
         <target state="translated">Servery</target>
       </trans-unit>
       <trans-unit id="473">
-        <source xml:space="preserve">Each of these rules can be turned on or off by the server, and turned off in some claims or districts.</source>
-        <target state="translated">Každé z těchto pravidel může server zapnout nebo vypnout a v některých pozemcích nebo zónách může být vypnuté.</target>
+        <source xml:space="preserve">Each of these rules can be turned on or off by the server, set to only show what would not hold without breaking anything, given its own delay before blocks fall, and turned off in some claims or districts.</source>
+        <target state="needs-translation">Každé z těchto pravidel může server zapnout nebo vypnout a v některých pozemcích nebo zónách může být vypnuté.</target>
       </trans-unit>
       <trans-unit id="474">
         <source xml:space="preserve">Exclaves and Embassies</source>
