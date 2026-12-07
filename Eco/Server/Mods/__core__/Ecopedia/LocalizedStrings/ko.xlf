@@ -3411,8 +3411,8 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
   </target>
       </trans-unit>
       <trans-unit id="418" xml:space="preserve">
-        <source xml:space="preserve">Culture from Settlement Foundation</source>
-        <target xml:space="preserve" state="translated">정착지 설립지의 문화</target>
+        <source xml:space="preserve">Counting Support</source>
+        <target xml:space="preserve" state="needs-translation">정착지 설립지의 문화</target>
       </trans-unit>
       <trans-unit id="419" xml:space="preserve">
         <source xml:space="preserve">A founded settlement will generate a default amount of culture for its property, this amount is constant and gives a baseline level of influence.  To expand it further and from other properties, other sources must be used.</source>
@@ -3424,11 +3424,13 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
       </trans-unit>
       <trans-unit id="421" xml:space="preserve">
         <source xml:space="preserve">
-    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on the wall to give Culture points to the property. The amount of culture depends on the reputation of both the picture and artist, and viewers will be prompted to rate the images they view to give them additional reputation. As these values go up, more culture is generated, up to a limit.  The culture bonus from Citizens in the same settlement, however, is reduced by 90%, so that the majority of value comes from other Citizens of other settlements spreading the reputation of the work. This makes it advantageous to gain reputation in a given settlement, but then sell or transfer it to another settlement, where it will have much more value due to originating from a different place.
+    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on a cultural property.  A picture is worth the support its reputation gathered, plus a share of its artist's own culture, and at most a multiple of the artist's culture.  Artists with the Master Artist talent create pictures worth more.
 
-    Within a single gallery, there is diminishing returns for displaying pictures from the same artist on the property as a whole.  To avoid this, you can show a collection from many artists instead.
+    A cultural property counts its works room by room.  The art of a room is capped by the tier of the room, decoration, seating and lighting add a bonus, painted walls add more, and ground pollution lowers it like it lowers housing value.  Each further room of the property counts half as much as the one before, and each further work by the same artist on the property counts half as much as the previous one, so show a collection from many artists.  Works displayed outside are capped by the number of plots.  The reputation of the property itself (its architecture) adds culture per point, at most half of what its rooms and outdoors make.  A cultural property without works of art gives no culture.
+
+    In a home, a picture is a furnishing worth a share of its culture.  The architecture of a home adds the same culture per point to its housing value, at most a quarter of it.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     시민이 {EaselItem}, {HandheldCameraItem} 또는 {TripodCameraItem}을 사용하여 사진을 촬영하면, 이 사진들을 벽에 액자에 넣어 전시함으로써 해당 건물에 문화 점수를 부여할 수 있습니다. 문화 점수의 양은 사진과 작가의 평판에 따라 결정되며, 관람객은 본 이미지를 평가하여 추가 평판을 부여할 수 있습니다. 이러한 수치가 상승함에 따라 한도 내에서 더 많은 문화가 생성됩니다. 그러나 같은 정착지에 거주하는 시민이 제공하는 문화 보너스는 90% 감소하므로, 작품의 평판을 확산시키는 다른 정착지의 시민들로부터 대부분의 가치가 발생합니다. 따라서 특정 정착지에서 평판을 쌓은 후, 이를 다른 정착지로 판매하거나 이전하는 것이 유리합니다. 다른 곳에서 유래했다는 이유로 그곳에서는 훨씬 더 큰 가치를 가지게 되기 때문입니다.
 
     단일 갤러리 내에서, 해당 갤러리 전체에 동일한 작가의 작품을 전시할 경우 수익이 감소하는 현상이 발생합니다. 이를 피하기 위해, 대신 여러 작가의 작품으로 구성된 컬렉션을 전시할 수 있습니다.
