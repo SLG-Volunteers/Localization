@@ -3816,6 +3816,16 @@ When something you build or remove overloads a block, it cracks for a while befo
       <trans-unit id="473">
         <source xml:space="preserve">Each of these rules can be turned on or off by the server, and turned off in some claims or districts.</source>
       </trans-unit>
+      <trans-unit id="474">
+        <source xml:space="preserve">Exclaves and Embassies</source>
+      </trans-unit>
+      <trans-unit id="475">
+        <source xml:space="preserve">
+    A settlement with enough culture also spawns exclave stakes ({TownExclaveStakeItem}, {CountryExclaveStakeItem}, {FederationExclaveStakeItem}), one per hundred points of culture.  An exclave claims land for the settlement outside its influence: in the wilderness, in the land of its own country or federation outside any other settlement, or inside another settlement whose Immigration Policy allows embassies.  It cannot be placed within the settlement's own influence, where regular claim stakes are used, and never takes land from its member settlements.  An embassy already placed stays if the host stops allowing embassies, but can no longer grow.
+
+    The land of an exclave is the territory of its settlement and follows its laws, and its properties count for the settlement's culture, but an exclave never casts influence.  Exclaves grow with the settlement's {Homestead Support Claims|HomesteadSupportClaimPaperItem}, not with regular claim papers.  If the culture drops, exclave stakes are taken back like any other stake during a {Property Crisis}.
+  </source>
+      </trans-unit>
     </body>
   </file>
 </xliff>

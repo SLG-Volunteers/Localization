@@ -4668,9 +4668,10 @@
         <target xml:space="preserve" state="translated">十分なアイテムが配置されていません。</target>
         <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Click a stockpile or vehicle to pick up materials." xml:space="preserve">
+      <trans-unit id="Click a stockpile or vehicle to pick up materials." xml:space="preserve" translate="no">
         <source xml:space="preserve">Click a stockpile or vehicle to pick up materials.</source>
         <target xml:space="preserve" state="translated">素材を集めるためには、備蓄や車両をクリックしてください。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Click to begin building a wall." xml:space="preserve" translate="no">
         <source xml:space="preserve">Click to begin building a wall.</source>
@@ -22450,9 +22451,10 @@
         <source xml:space="preserve">Height of the plant</source>
         <target xml:space="preserve" state="translated">プラントの高さ</target>
       </trans-unit>
-      <trans-unit id="Maturity: {0}" xml:space="preserve">
+      <trans-unit id="Maturity: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Maturity: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">成熟度:<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Current Yield: {0}" xml:space="preserve">
         <source xml:space="preserve">Current Yield: <ph id="0">{0}</ph></source>
@@ -26129,17 +26131,20 @@
         <source xml:space="preserve">Look Down/Up</source>
         <target xml:space="preserve" state="translated">下/上を見る</target>
       </trans-unit>
-      <trans-unit id="Vehicle Boom Down/Up" xml:space="preserve">
+      <trans-unit id="Vehicle Boom Down/Up" xml:space="preserve" translate="no">
         <source xml:space="preserve">Vehicle Boom Down/Up</source>
         <target xml:space="preserve" state="translated">ビークルブームダウン/アップ</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Vehicle Boom Pull/Push" xml:space="preserve">
+      <trans-unit id="Vehicle Boom Pull/Push" xml:space="preserve" translate="no">
         <source xml:space="preserve">Vehicle Boom Pull/Push</source>
         <target xml:space="preserve" state="translated">車両ブームプル/プッシュ</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Vehicle Swing Arm Down/Up" xml:space="preserve">
+      <trans-unit id="Vehicle Swing Arm Down/Up" xml:space="preserve" translate="no">
         <source xml:space="preserve">Vehicle Swing Arm Down/Up</source>
         <target xml:space="preserve" state="translated">車両のスイングアームの上下</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="The more balanced your diet, the faster you gain specialty points." xml:space="preserve">
         <source xml:space="preserve">The more balanced your diet, the faster you gain specialty points.</source>
@@ -28387,9 +28392,10 @@
         <target xml:space="preserve" state="translated">隕石衝突時間を追加します</target>
         <note from="developer">Help text for chat command /addhours</note>
       </trans-unit>
-      <trans-unit id="Set the percent of a destroyed atmosphere to display, blended to over a given number of seconds." xml:space="preserve">
+      <trans-unit id="Set the percent of a destroyed atmosphere to display, blended to over a given number of seconds." xml:space="preserve" translate="no">
         <source xml:space="preserve">Set the percent of a destroyed atmosphere to display, blended to over a given number of seconds.</source>
         <target xml:space="preserve" state="translated">破壊された大気のパーセンテージを表示に設定し、ブレンドした時間を一定数秒以上に設定します。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Destroys the meteor in orbit." xml:space="preserve">
         <source xml:space="preserve">Destroys the meteor in orbit.</source>
@@ -32750,10 +32756,9 @@
         <source xml:space="preserve">Boom Pull/Push</source>
         <target xml:space="preserve" state="translated">ブームプル/プッシュ</target>
       </trans-unit>
-      <trans-unit id="Rotate Scoop" xml:space="preserve" translate="no">
+      <trans-unit id="Rotate Scoop" xml:space="preserve">
         <source xml:space="preserve">Rotate Scoop</source>
         <target xml:space="preserve" state="translated">回転スクープ</target>
-        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Dump Contents" xml:space="preserve">
         <source xml:space="preserve">Dump Contents</source>
@@ -36551,9 +36556,10 @@
         <source xml:space="preserve">Advanced Controls</source>
         <target xml:space="preserve" state="translated">高度な操作</target>
       </trans-unit>
-      <trans-unit id="Vehicle Alternative Controls" xml:space="preserve">
+      <trans-unit id="Vehicle Alternative Controls" xml:space="preserve" translate="no">
         <source xml:space="preserve">Vehicle Alternative Controls</source>
         <target xml:space="preserve" state="translated">車両代替制御</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Blacklisted {0} for {1}" xml:space="preserve">
         <source xml:space="preserve">Blacklisted <ph id="0">{0}</ph> for <ph id="1">{1}</ph></source>
@@ -38215,9 +38221,10 @@
         <source xml:space="preserve">Switch Chat tabs</source>
         <target xml:space="preserve" state="translated">チャットタブを切り替える</target>
       </trans-unit>
-      <trans-unit id="Vehicle Ramps Down/Up" xml:space="preserve">
+      <trans-unit id="Vehicle Ramps Down/Up" xml:space="preserve" translate="no">
         <source xml:space="preserve">Vehicle Ramps Down/Up</source>
         <target xml:space="preserve" state="translated">車両のランプの上下</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Current Constitutions" xml:space="preserve">
         <source xml:space="preserve">Current Constitutions</source>
@@ -38395,9 +38402,10 @@
         <source xml:space="preserve">Allows you to recover arrows shot into animals when harvesting them with a 50 percent chance.</source>
         <target xml:space="preserve" state="translated">動物を収穫した際に射られた矢を50%の確率で回収できます。</target>
       </trans-unit>
-      <trans-unit id="Can't dig while carrying {0}." xml:space="preserve">
+      <trans-unit id="Can't dig while carrying {0}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Can't dig while carrying <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> を運んでいる間は掘れない。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Mayor" xml:space="preserve">
         <source xml:space="preserve">Mayor</source>
@@ -39120,13 +39128,15 @@
         <source xml:space="preserve">Return <ph id="0">{0}</ph> to <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph>に戻れ。</target>
       </trans-unit>
-      <trans-unit id="Have more citizens join the settlement." xml:space="preserve">
+      <trans-unit id="Have more citizens join the settlement." xml:space="preserve" translate="no">
         <source xml:space="preserve">Have more citizens join the settlement.</source>
         <target xml:space="preserve" state="translated">より多くの市民を共同体に加わらせましょう。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Removed {0} from {1} due to lack of supporting population levels." xml:space="preserve">
+      <trans-unit id="Removed {0} from {1} due to lack of supporting population levels." xml:space="preserve" translate="no">
         <source xml:space="preserve">Removed <ph id="0">{0}</ph> from <ph id="1">{1}</ph> due to lack of supporting population levels.</source>
         <target xml:space="preserve" state="translated">支援人口レベルが不足したため<ph id="1">{1}</ph>から <ph id="0">{0}</ph> が撤去されました。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Property crisis has been resolved!" xml:space="preserve">
         <source xml:space="preserve">Property crisis has been resolved!</source>
@@ -39136,13 +39146,15 @@
         <source xml:space="preserve">Property crisis still active, still need to return <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">不動産危機はまだ続いており、 <ph id="0">{0}</ph> に戻る必要があります。</target>
       </trans-unit>
-      <trans-unit id="The population of {0} has increased to {1}." xml:space="preserve">
+      <trans-unit id="The population of {0} has increased to {1}." xml:space="preserve" translate="no">
         <source xml:space="preserve">The population of <ph id="0">{0}</ph> has increased to <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> の人口は<ph id="1">{1}</ph>人に増加しました。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="{0} have been added to {1}." xml:space="preserve">
+      <trans-unit id="{0} have been added to {1}." xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> have been added to <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> が<ph id="1">{1}</ph>に追加されました。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Property Crisis for {0} resolved." xml:space="preserve">
         <source xml:space="preserve">Property Crisis for <ph id="0">{0}</ph> resolved.</source>
@@ -39156,13 +39168,15 @@
         <source xml:space="preserve">property crisis</source>
         <target xml:space="preserve" state="translated">財産危機</target>
       </trans-unit>
-      <trans-unit id="{0} new {1} items" xml:space="preserve">
+      <trans-unit id="{0} new {1} items" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> new <ph id="1">{1}</ph> items</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 新しい<ph id="1">{1}</ph>アイテム</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Join {0}" xml:space="preserve">
+      <trans-unit id="Join {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Join <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">参加 <ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="The {0} {1}" xml:space="preserve">
         <source xml:space="preserve">The <ph id="0">{0}</ph> <ph id="1">{1}</ph></source>
@@ -45750,9 +45764,10 @@
         <source xml:space="preserve">You have applied to become a <ph id="0">{0}</ph>. <ph id="1">{1}</ph><ph id="2">{2}</ph> has been notified and may approve or reject your application.</source>
         <target xml:space="preserve" state="translated">あなたは <ph id="0">{0}</ph> になるために申請しました。<ph id="1">{1}</ph><ph id="2">{2}</ph>は通知を受けており、申請を承認または却下する場合があります。</target>
       </trans-unit>
-      <trans-unit id="Culture boost applied by admin: {0}" xml:space="preserve">
+      <trans-unit id="Culture boost applied by admin: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Culture boost applied by admin: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">管理者による文化ブースト適用:<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Destroy all towns and property stakes and unclaim all property." xml:space="preserve">
         <source xml:space="preserve">Destroy all towns and property stakes and unclaim all property.</source>
@@ -48240,9 +48255,10 @@
         <source xml:space="preserve">Culture Including Children:</source>
         <target xml:space="preserve" state="translated">子どもを含む文化:</target>
       </trans-unit>
-      <trans-unit id="Influence Sources:" xml:space="preserve">
+      <trans-unit id="Influence Sources:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Influence Sources:</source>
         <target xml:space="preserve" state="translated">影響源:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Settlement {0} Requirements" xml:space="preserve">
         <source xml:space="preserve">Settlement <ph id="0">{0}</ph> Requirements</source>
@@ -48276,13 +48292,15 @@
         <source xml:space="preserve">Rooms:</source>
         <target xml:space="preserve" state="translated">部屋:</target>
       </trans-unit>
-      <trans-unit id="As a Cultural Property, the {0} points from each room will increase the influence radius of the owning Settlement ({1})." xml:space="preserve">
+      <trans-unit id="As a Cultural Property, the {0} points from each room will increase the influence radius of the owning Settlement ({1})." xml:space="preserve" translate="no">
         <source xml:space="preserve">As a Cultural Property, the <ph id="0">{0}</ph> points from each room will increase the influence radius of the owning Settlement (<ph id="1">{1}</ph>).</source>
         <target xml:space="preserve" state="translated">文化財産として、各部屋の <ph id="0">{0}</ph> ポイントは所有する共同体(<ph id="1">{1}</ph>)の影響範囲を広げます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Applying min culture for {0} foundation: {1}" xml:space="preserve">
+      <trans-unit id="Applying min culture for {0} foundation: {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Applying min culture for <ph id="0">{0}</ph> foundation: <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated">基礎にミニカルチャーを適用する方法:<ph id="0">{0}</ph> <ph id="1">{1}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Self-Transfer Tax" xml:space="preserve">
         <source xml:space="preserve">Self-Transfer Tax</source>
@@ -48516,9 +48534,10 @@
         <source xml:space="preserve">Perspective Zoom</source>
         <target xml:space="preserve" state="translated">パースペクティブズーム</target>
       </trans-unit>
-      <trans-unit id="Boat Fishnet Down/Up" xml:space="preserve">
+      <trans-unit id="Boat Fishnet Down/Up" xml:space="preserve" translate="no">
         <source xml:space="preserve">Boat Fishnet Down/Up</source>
         <target xml:space="preserve" state="translated">ボートフィッシュネットの下・上</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="When automatic eye blinks are disabled, this sets the threshold for how closed the eyes have to be to be registered as fully closed. At 0 the eyes will never fully close." xml:space="preserve">
         <source xml:space="preserve">When automatic eye blinks are disabled, this sets the threshold for how closed the eyes have to be to be registered as fully closed. At 0 the eyes will never fully close.</source>
@@ -48600,33 +48619,39 @@
         <source xml:space="preserve">Blast</source>
         <target xml:space="preserve" state="translated">爆破</target>
       </trans-unit>
-      <trans-unit id="Culture to Influence ({0} settings)" xml:space="preserve">
+      <trans-unit id="Culture to Influence ({0} settings)" xml:space="preserve" translate="no">
         <source xml:space="preserve">Culture to Influence (<ph id="0">{0}</ph> settings)</source>
         <target xml:space="preserve" state="translated">文化から影響力( <ph id="0">{0}</ph> 設定)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Artwork Value" xml:space="preserve">
         <source xml:space="preserve">Artwork Value</source>
         <target xml:space="preserve" state="translated">アートワークの価値</target>
       </trans-unit>
-      <trans-unit id="Reputation after reducing {0} Citizen contributions by {1}: {2}" xml:space="preserve">
+      <trans-unit id="Reputation after reducing {0} Citizen contributions by {1}: {2}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Reputation after reducing <ph id="0">{0}</ph> Citizen contributions by <ph id="1">{1}</ph>: <ph id="2">{2}</ph></source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 市民の拠出を<ph id="1">{1}</ph>減らした後の評判:<ph id="2">{2}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Artist's reputation:" xml:space="preserve">
+      <trans-unit id="Artist's reputation:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Artist's reputation:</source>
         <target xml:space="preserve" state="translated">アーティストとしての評価:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Picture's reputation:" xml:space="preserve">
+      <trans-unit id="Picture's reputation:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Picture's reputation:</source>
         <target xml:space="preserve" state="translated">ピクチャーの評判:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Resulting value:" xml:space="preserve">
+      <trans-unit id="Resulting value:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Resulting value:</source>
         <target xml:space="preserve" state="translated">結果値:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="artist's" xml:space="preserve">
+      <trans-unit id="artist's" xml:space="preserve" translate="no">
         <source xml:space="preserve">artist's</source>
         <target xml:space="preserve" state="translated">アーティスト</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="picture's" xml:space="preserve">
         <source xml:space="preserve">picture's</source>
@@ -49899,9 +49924,10 @@
         <source xml:space="preserve">Annexations List</source>
         <target xml:space="preserve" state="translated">編入一覧</target>
       </trans-unit>
-      <trans-unit id="Can't use this claim stake because {0} doesn't allow foreign ownership and you are not a citizen.." xml:space="preserve">
+      <trans-unit id="Can't use this claim stake because {0} doesn't allow foreign ownership and you are not a citizen.." xml:space="preserve" translate="no">
         <source xml:space="preserve">Can't use this claim stake because <ph id="0">{0}</ph> doesn't allow foreign ownership and you are not a citizen..</source>
         <target xml:space="preserve" state="translated">この権利の持分は外国所有を認めていない <ph id="0">{0}</ph> 、そしてあなたは市民権でないため使えません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Dressers only accept apparel items." xml:space="preserve">
         <source xml:space="preserve">Dressers only accept apparel items.</source>
@@ -50216,21 +50242,25 @@
         <source xml:space="preserve">Location: <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">所在地:<ph id="0">{0}</ph>。</target>
       </trans-unit>
-      <trans-unit id="Reputation from Citizens of foreign settlements counts more than from Citizens of {0}" xml:space="preserve">
+      <trans-unit id="Reputation from Citizens of foreign settlements counts more than from Citizens of {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Reputation from Citizens of foreign settlements counts more than from Citizens of <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">外国の居住地の市民からの評判は、<ph id="0">{0}</ph>市民からの評判よりも重要だ</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting {0} less." xml:space="preserve">
+      <trans-unit id="Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting {0} less." xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting <ph id="0">{0}</ph> less.</source>
         <target xml:space="preserve" state="translated">注:現時点では入植地は適用されていません。この文化は入植地に置かれると減少し、その入植地の市民からの評判は低く <ph id="0">{0}</ph> 計りません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Artist ({0}):" xml:space="preserve">
+      <trans-unit id="Artist ({0}):" xml:space="preserve" translate="no">
         <source xml:space="preserve">Artist (<ph id="0">{0}</ph>):</source>
         <target xml:space="preserve" state="translated">アーティスト(<ph id="0">{0}</ph>):</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Picture:" xml:space="preserve">
+      <trans-unit id="Picture:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Picture:</source>
         <target xml:space="preserve" state="translated">写真:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Artwork Value in {0}" xml:space="preserve">
         <source xml:space="preserve">Artwork Value in <ph id="0">{0}</ph></source>
@@ -50708,29 +50738,34 @@
         <source xml:space="preserve">Nothing found to copy.</source>
         <target xml:space="preserve" state="translated">コピーできるものは見つかりませんでした。</target>
       </trans-unit>
-      <trans-unit id="Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting {0} less. Until then, the cultural value is {1}" xml:space="preserve">
+      <trans-unit id="Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting {0} less. Until then, the cultural value is {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: No settlement applied at the moment, keep in mind that this culture will be reduced when placed in a settlement, with reputation from Citizens of that settlement counting <ph id="0">{0}</ph> less. Until then, the cultural value is <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated">注意：現時点では定住地が適用されていませんが、この文化財が定住地に置かれると文化価値が減少し、その定住地の市民からの評判が <ph id="0">{0}</ph> だけ減ることを念頭に置いてください。それまでは、文化価値は <ph id="1">{1}</ph> です</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Culture reduced to zero because not placed in a Settlement yet." xml:space="preserve">
+      <trans-unit id="Culture reduced to zero because not placed in a Settlement yet." xml:space="preserve" translate="no">
         <source xml:space="preserve">Culture reduced to zero because not placed in a Settlement yet.</source>
         <target xml:space="preserve" state="translated">文化がゼロに減ったのは、まだ共同体に置かれていないからです。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0}'s Picture" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>'s Picture</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> の写真</target>
       </trans-unit>
-      <trans-unit id="Influence blocked!" xml:space="preserve">
+      <trans-unit id="Influence blocked!" xml:space="preserve" translate="no">
         <source xml:space="preserve">Influence blocked!</source>
         <target xml:space="preserve" state="translated">影響力がブロックされた!</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="A {0} may only have {1} properties generating influence, and this property is not selected." xml:space="preserve">
+      <trans-unit id="A {0} may only have {1} properties generating influence, and this property is not selected." xml:space="preserve" translate="no">
         <source xml:space="preserve">A <ph id="0">{0}</ph> may only have <ph id="1">{1}</ph> properties generating influence, and this property is not selected.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> は影響を与える性質が<ph id="1">{1}</ph>だけであり、その性質は選択されません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="The top producing cultural properties are chosen, unless an order is specified on an Embaassy desk by the settlement leader." xml:space="preserve">
+      <trans-unit id="The top producing cultural properties are chosen, unless an order is specified on an Embaassy desk by the settlement leader." xml:space="preserve" translate="no">
         <source xml:space="preserve">The top producing cultural properties are chosen, unless an order is specified on an Embaassy desk by the settlement leader.</source>
         <target xml:space="preserve" state="translated">生産量の多い文化財産が選ばれますが、共同体のリーダーがエンバッシーの机で注文を指定しない限り。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} from {1}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> from <ph id="1">{1}</ph>.</source>
@@ -50888,29 +50923,35 @@
         <source xml:space="preserve">You can craft a new homestead claimstake at <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">新しいホームステッドの主張権を作成することもできます <ph id="0">{0}</ph></target>
       </trans-unit>
-      <trans-unit id="Too many deeds selected, you may only select {0} influence-producing deeds for a {1}." xml:space="preserve">
+      <trans-unit id="Too many deeds selected, you may only select {0} influence-producing deeds for a {1}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Too many deeds selected, you may only select <ph id="0">{0}</ph> influence-producing deeds for a <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated">選択された権利証が多すぎると、<ph id="1">{1}</ph>で影響力を生み出す権利証 <ph id="0">{0}</ph> しか選べません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Invalid - not a part of this settlement." xml:space="preserve">
+      <trans-unit id="Invalid - not a part of this settlement." xml:space="preserve" translate="no">
         <source xml:space="preserve">Invalid - not a part of this settlement.</source>
         <target xml:space="preserve" state="translated">無効 - この和解の一部ではありません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Invalid - not a cultural property." xml:space="preserve">
+      <trans-unit id="Invalid - not a cultural property." xml:space="preserve" translate="no">
         <source xml:space="preserve">Invalid - not a cultural property.</source>
         <target xml:space="preserve" state="translated">無効 - 文化財ではありません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Cultural Properties Generating Influence in {0}" xml:space="preserve">
+      <trans-unit id="Cultural Properties Generating Influence in {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Cultural Properties Generating Influence in <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">文化財が <ph id="0">{0}</ph> に影響力を生み出す</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="{0} can have a max of {1} properties that generate culture, and those can be manually assigned here (otherwise the top ones are used)." xml:space="preserve">
+      <trans-unit id="{0} can have a max of {1} properties that generate culture, and those can be manually assigned here (otherwise the top ones are used)." xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> can have a max of <ph id="1">{1}</ph> properties that generate culture, and those can be manually assigned here (otherwise the top ones are used).</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 文化を生成するプロパティは最大<ph id="1">{1}</ph>個まで設定でき、それらはここで手動で割り当てられます(そうでなければ上位のものが使われます)。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Select Cultural Deeds to Genereate Influence (max of {0})" xml:space="preserve">
+      <trans-unit id="Select Cultural Deeds to Genereate Influence (max of {0})" xml:space="preserve" translate="no">
         <source xml:space="preserve">Select Cultural Deeds to Genereate Influence (max of <ph id="0">{0}</ph>)</source>
         <target xml:space="preserve" state="translated">影響力を生み出すための選択的な文化的業績(最大 <ph id="0">{0}</ph> )</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Properties" xml:space="preserve">
         <source xml:space="preserve">Properties</source>
@@ -51000,9 +51041,10 @@
         <source xml:space="preserve"><ph id="0">{0}</ph> has entered a <ph id="1">{1}</ph>!</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph>に入った!</target>
       </trans-unit>
-      <trans-unit id="Not enough citizens to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before {0}." xml:space="preserve">
+      <trans-unit id="Not enough citizens to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before {0}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Not enough citizens to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">領有地を維持するのに十分な市民がいなかった。関連するステークや区画は、当日またはそれ以前に解決されない場合は削除されます <ph id="0">{0}</ph> 。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="To resolve the crisis, either:" xml:space="preserve">
         <source xml:space="preserve">To resolve the crisis, either:</source>
@@ -52427,13 +52469,15 @@
         <source xml:space="preserve">Get into a vehicle before calling this command.</source>
         <target xml:space="preserve" state="translated">この指令を呼ぶ前に車に乗ってください。</target>
       </trans-unit>
-      <trans-unit id="No properties providing influence in this settlement." xml:space="preserve">
+      <trans-unit id="No properties providing influence in this settlement." xml:space="preserve" translate="no">
         <source xml:space="preserve">No properties providing influence in this settlement.</source>
         <target xml:space="preserve" state="translated">この共同体に影響力を持つ不動産は一切ありません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Base influence: +{0}" xml:space="preserve">
+      <trans-unit id="Base influence: +{0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Base influence: +<ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">基盤影響:+<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} for {1} at {2}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> for <ph id="1">{1}</ph> at <ph id="2">{2}</ph></source>
@@ -52719,17 +52763,20 @@
         <source xml:space="preserve">Other Influencing Settlements:</source>
         <target xml:space="preserve" state="translated">その他の影響を受けた共同体:</target>
       </trans-unit>
-      <trans-unit id="Base Influence Radius From Foundation:" xml:space="preserve">
+      <trans-unit id="Base Influence Radius From Foundation:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Base Influence Radius From Foundation:</source>
         <target xml:space="preserve" state="translated">基礎からの影響範囲:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Cultural Influence Radius:" xml:space="preserve">
+      <trans-unit id="Cultural Influence Radius:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Cultural Influence Radius:</source>
         <target xml:space="preserve" state="translated">文化的影響範囲:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Total Influence:" xml:space="preserve">
+      <trans-unit id="Total Influence:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Total Influence:</source>
         <target xml:space="preserve" state="translated">トータルインフルエンス:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Associated Settlement: {0}" xml:space="preserve">
         <source xml:space="preserve">Associated Settlement: <ph id="0">{0}</ph></source>
@@ -52928,9 +52975,10 @@
         <source xml:space="preserve">You are starving! Can't work anymore.</source>
         <target xml:space="preserve" state="translated">お腹が空いてる!もう働けない。</target>
       </trans-unit>
-      <trans-unit id="{0:00.#}m" xml:space="preserve">
+      <trans-unit id="{0:00.#}m" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0:00.#}</ph>m</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0:00.#}</ph>m</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Failed to initialize the external platform." xml:space="preserve">
         <source xml:space="preserve">Failed to initialize the external platform.</source>
@@ -52996,13 +53044,15 @@
         <source xml:space="preserve">Crowding Factor</source>
         <target xml:space="preserve" state="translated">クラウディングファクター</target>
       </trans-unit>
-      <trans-unit id="Positive reputation from Citizens of foreign settlements counts more than from Citizens of {0}" xml:space="preserve">
+      <trans-unit id="Positive reputation from Citizens of foreign settlements counts more than from Citizens of {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Positive reputation from Citizens of foreign settlements counts more than from Citizens of <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">外国居住地の市民からの好意的な評判は、<ph id="0">{0}</ph>市民からの評判よりも重要です</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Base Positive {0}: {1}" xml:space="preserve">
+      <trans-unit id="Base Positive {0}: {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Base Positive <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated">基礎正 <ph id="0">{0}</ph> :<ph id="1">{1}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Toll at {0}" xml:space="preserve">
         <source xml:space="preserve">Toll at <ph id="0">{0}</ph></source>
@@ -53044,13 +53094,15 @@
         <source xml:space="preserve">No remaining citizens.</source>
         <target xml:space="preserve" state="translated">残った市民はいない。</target>
       </trans-unit>
-      <trans-unit id="Official Settlement Picture" xml:space="preserve">
+      <trans-unit id="Official Settlement Picture" xml:space="preserve" translate="no">
         <source xml:space="preserve">Official Settlement Picture</source>
         <target xml:space="preserve" state="translated">公式の共同体状況</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="No Settlement picture yet." xml:space="preserve">
+      <trans-unit id="No Settlement picture yet." xml:space="preserve" translate="no">
         <source xml:space="preserve">No Settlement picture yet.</source>
         <target xml:space="preserve" state="translated">まだ入植地の写真は見つかっていません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Missing associated settlement (deleted)." xml:space="preserve">
         <source xml:space="preserve">Missing associated settlement (deleted).</source>
@@ -53084,9 +53136,10 @@
         <source xml:space="preserve">Your homestead was removed from the world.</source>
         <target xml:space="preserve" state="translated">あなたの家は世間から切り離された。</target>
       </trans-unit>
-      <trans-unit id="May only select deeds on {0} claim stakes which do not have a settlement foundation." xml:space="preserve">
+      <trans-unit id="May only select deeds on {0} claim stakes which do not have a settlement foundation." xml:space="preserve" translate="no">
         <source xml:space="preserve">May only select deeds on <ph id="0">{0}</ph> claim stakes which do not have a settlement foundation.</source>
         <target xml:space="preserve" state="translated">決済基盤を持たない <ph id="0">{0}</ph> 請求権の権利証書のみを選択できます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Border Control for {0}." xml:space="preserve">
         <source xml:space="preserve">Border Control for <ph id="0">{0}</ph>.</source>
@@ -53500,13 +53553,15 @@
         <source xml:space="preserve">You've earned <ph id="0">{0}</ph> and <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated">あなたはその価値を十分に <ph id="0">{0}</ph> と、そして <ph id="1">{1}</ph> に値します。</target>
       </trans-unit>
-      <trans-unit id="Non-abandoned citizens:" xml:space="preserve">
+      <trans-unit id="Non-abandoned citizens:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Non-abandoned citizens:</source>
         <target xml:space="preserve" state="translated">見捨てられていない市民:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Abandoned citizens:" xml:space="preserve">
+      <trans-unit id="Abandoned citizens:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Abandoned citizens:</source>
         <target xml:space="preserve" state="translated">見捨てられた市民:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} was recently annexed and cannot {1} for another {2}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> was recently annexed and cannot <ph id="1">{1}</ph> for another <ph id="2">{2}</ph>.</source>
@@ -54995,9 +55050,10 @@
         <source xml:space="preserve">number (float)</source>
         <target xml:space="preserve" state="translated">数(float)</target>
       </trans-unit>
-      <trans-unit id="Applied to {0}'s influence radius at {1}." xml:space="preserve">
+      <trans-unit id="Applied to {0}'s influence radius at {1}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Applied to <ph id="0">{0}</ph>'s influence radius at <ph id="1">{1}</ph>.</source>
         <target xml:space="preserve" state="translated"><ph id="1">{1}</ph>の影響力半径に <ph id="0">{0}</ph> に適用されます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} has met the culture requirement to annex {1}!" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> has met the culture requirement to annex <ph id="1">{1}</ph>!</source>
@@ -55176,17 +55232,20 @@
         <source xml:space="preserve">Found <ph id="0">{0}</ph> water blocks to delete. Are you sure?</source>
         <target xml:space="preserve" state="translated">削除するウォーターブロック <ph id="0">{0}</ph> 見つけました。本当ですか?</target>
       </trans-unit>
-      <trans-unit id="Influence Multiplier ({0} settings): {1} ({2})" xml:space="preserve">
+      <trans-unit id="Influence Multiplier ({0} settings): {1} ({2})" xml:space="preserve" translate="no">
         <source xml:space="preserve">Influence Multiplier (<ph id="0">{0}</ph> settings): <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
         <target xml:space="preserve" state="translated">影響力倍率( <ph id="0">{0}</ph> 設定):<ph id="1">{1}</ph>(<ph id="2">{2}</ph>)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="World Size Multiplier: {0} ({1})" xml:space="preserve">
+      <trans-unit id="World Size Multiplier: {0} ({1})" xml:space="preserve" translate="no">
         <source xml:space="preserve">World Size Multiplier: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>)</source>
         <target xml:space="preserve" state="translated">ワールドサイズマルチプライヤー:<ph id="0">{0}</ph>(<ph id="1">{1}</ph>)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Total Influence Radius: {0}" xml:space="preserve">
+      <trans-unit id="Total Influence Radius: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Total Influence Radius: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">総影響力半径:<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Positive" xml:space="preserve">
         <source xml:space="preserve">Positive</source>
@@ -55212,13 +55271,15 @@
         <source xml:space="preserve">Detected a user texture without creator. That shouldnt be happening and should be fixed properly. The texture name: <ph id="0">{0}</ph>. Re-assigning it to first admin/user.</source>
         <target xml:space="preserve" state="translated">クリエイターなしでユーザーテクスチャを検出しました。それは起こるべきではなく、適切に修正されるべきです。テクスチャ名:<ph id="0">{0}</ph>。最初の管理者/ユーザーに再割り当てすること。</target>
       </trans-unit>
-      <trans-unit id="Deed center position must be within {0}% of the influence range of a connected deed in the same settlement." xml:space="preserve">
+      <trans-unit id="Deed center position must be within {0}% of the influence range of a connected deed in the same settlement." xml:space="preserve" translate="no">
         <source xml:space="preserve">Deed center position must be within <ph id="0">{0}</ph>% of the influence range of a connected deed in the same settlement.</source>
         <target xml:space="preserve" state="translated">権利証の中心位置は、同じ共同体内の関連契約の影響範囲の <ph id="0">{0}</ph> %以内になければなりません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Adjusted Reputation" xml:space="preserve">
+      <trans-unit id="Adjusted Reputation" xml:space="preserve" translate="no">
         <source xml:space="preserve">Adjusted Reputation</source>
         <target xml:space="preserve" state="translated">調整された評判</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Note: Citizens will always be able to claim here regardless of settings. These lists are for claimers who are not citizens." xml:space="preserve">
         <source xml:space="preserve">Note: Citizens will always be able to claim here regardless of settings. These lists are for claimers who are not citizens.</source>
@@ -55320,25 +55381,30 @@
         <source xml:space="preserve">Exhaustion is disabled in this server</source>
         <target xml:space="preserve" state="translated">このサーバーでは疲労が無効になっています</target>
       </trans-unit>
-      <trans-unit id="As more citizens join {0}, more property can be claimed." xml:space="preserve">
+      <trans-unit id="As more citizens join {0}, more property can be claimed." xml:space="preserve" translate="no">
         <source xml:space="preserve">As more citizens join <ph id="0">{0}</ph>, more property can be claimed.</source>
         <target xml:space="preserve" state="translated">市民が増えれば、より多くの財産を主張できる <ph id="0">{0}</ph> 。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Non-abandoned citizens: {0}" xml:space="preserve">
+      <trans-unit id="Non-abandoned citizens: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Non-abandoned citizens: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">放棄されていない市民:<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Abandoned citizens: {0}" xml:space="preserve">
+      <trans-unit id="Abandoned citizens: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Abandoned citizens: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">見捨てられた市民:<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="{0} per Citizen ({1} spawned)" xml:space="preserve">
+      <trans-unit id="{0} per Citizen ({1} spawned)" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> per Citizen (<ph id="1">{1}</ph> spawned)</source>
         <target xml:space="preserve" state="translated">市民あたり <ph id="0">{0}</ph> (<ph id="1">{1}</ph>スポーン)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Note: When a citizen becomes {0}, they will instead generate {1}, {2} and {3}." xml:space="preserve">
+      <trans-unit id="Note: When a citizen becomes {0}, they will instead generate {1}, {2} and {3}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: When a citizen becomes <ph id="0">{0}</ph>, they will instead generate <ph id="1">{1}</ph>, <ph id="2">{2}</ph> and <ph id="3">{3}</ph>.</source>
         <target xml:space="preserve" state="translated">注:市民が <ph id="0">{0}</ph> になると、代わりに<ph id="1">{1}</ph>、<ph id="2">{2}</ph>、<ph id="3">{3}</ph>を生成します。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Check {0} to see the requirements to resolve the crisis." xml:space="preserve">
         <source xml:space="preserve">Check <ph id="0">{0}</ph> to see the requirements to resolve the crisis.</source>
@@ -55348,9 +55414,10 @@
         <source xml:space="preserve">Removed items because <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">アイテムを削除したのは <ph id="0">{0}</ph> 。</target>
       </trans-unit>
-      <trans-unit id="{0} had a property crisis (not enough citizens to support the claimed land)" xml:space="preserve">
+      <trans-unit id="{0} had a property crisis (not enough citizens to support the claimed land)" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> had a property crisis (not enough citizens to support the claimed land)</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 財産危機に陥りました(請求された土地を支える市民が足りませんでした)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="You can't move a settlement foundation more than {0}m away from its original foundation position {1}." xml:space="preserve">
         <source xml:space="preserve">You can't move a settlement foundation more than <ph id="0">{0}</ph>m away from its original foundation position <ph id="1">{1}</ph>.</source>
@@ -55484,9 +55551,10 @@
         <source xml:space="preserve">You need <ph id="0">{0}</ph> <ph id="1">{1}</ph> to work here</source>
         <target xml:space="preserve" state="translated">ここで働くには <ph id="0">{0}</ph> <ph id="1">{1}</ph> が必要だ</target>
       </trans-unit>
-      <trans-unit id="Homestead Support claim papers can only be used on a {0}." xml:space="preserve">
+      <trans-unit id="Homestead Support claim papers can only be used on a {0}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Homestead Support claim papers can only be used on a <ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">ホームステッドサポート請求書類は <ph id="0">{0}</ph> でのみ使用可能です。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Homestead Support claim papers can't be used with {0} because it is part of a settlement." xml:space="preserve">
         <source xml:space="preserve">Homestead Support claim papers can't be used with <ph id="0">{0}</ph> because it is part of a settlement.</source>
@@ -57184,9 +57252,10 @@
         <source xml:space="preserve">Architecture Reputation:</source>
         <target xml:space="preserve" state="translated">建築の評判:</target>
       </trans-unit>
-      <trans-unit id="Architecture Culture:" xml:space="preserve">
+      <trans-unit id="Architecture Culture:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Architecture Culture:</source>
         <target xml:space="preserve" state="translated">建築文化:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="This law is DISABLED because the containing settlement {0} is disabled." xml:space="preserve">
         <source xml:space="preserve">This law is DISABLED because the containing settlement <ph id="0">{0}</ph> is disabled.</source>
@@ -57413,21 +57482,25 @@
         <source xml:space="preserve">Note: when there are multiple residents, the penalty for multiple rooms of the same type is reduced.  IE, more bedrooms is more beneficial when you have roommates.</source>
         <target xml:space="preserve" state="translated">注:複数の入居者がいる場合、同じタイプの複数の部屋のペナルティは軽減されます。 つまり、ルームメイトがいる場合は寝室が多い方が有利です。</target>
       </trans-unit>
-      <trans-unit id="The {0} {1} determines the cultural value of the {2}. Only {3} reputation counts, {4} reputation is ignored." xml:space="preserve">
+      <trans-unit id="The {0} {1} determines the cultural value of the {2}. Only {3} reputation counts, {4} reputation is ignored." xml:space="preserve" translate="no">
         <source xml:space="preserve">The <ph id="0">{0}</ph> <ph id="1">{1}</ph> determines the cultural value of the <ph id="2">{2}</ph>. Only <ph id="3">{3}</ph> reputation counts, <ph id="4">{4}</ph> reputation is ignored.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> が <ph id="2">{2}</ph> の文化的価値を決定します。評判 <ph id="3">{3}</ph> だけが重要で、評判 <ph id="4">{4}</ph> 無視されます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="A work's {0} value is capped at {1}x the artist's reputation. Negative reputation is ignored." xml:space="preserve">
+      <trans-unit id="A work's {0} value is capped at {1}x the artist's reputation. Negative reputation is ignored." xml:space="preserve" translate="no">
         <source xml:space="preserve">A work's <ph id="0">{0}</ph> value is capped at <ph id="1">{1}</ph>x the artist's reputation. Negative reputation is ignored.</source>
         <target xml:space="preserve" state="translated">作品の <ph id="0">{0}</ph> 価値はアーティストの評判の<ph id="1">{1}</ph>倍で上限が設定されています。悪い評判は無視されます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Note: Culture reduced to zero because not placed in a Settlement yet." xml:space="preserve">
+      <trans-unit id="Note: Culture reduced to zero because not placed in a Settlement yet." xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: Culture reduced to zero because not placed in a Settlement yet.</source>
         <target xml:space="preserve" state="translated">注:文化がゼロに減少したのは、まだ共同体に置かれていないためです。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Note: Culture reduced to zero because the artist has no positive reputation." xml:space="preserve">
+      <trans-unit id="Note: Culture reduced to zero because the artist has no positive reputation." xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: Culture reduced to zero because the artist has no positive reputation.</source>
         <target xml:space="preserve" state="translated">注:アーティストに良い評判がないため、文化はゼロにまで減少しました。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Cultural Value in {0}" xml:space="preserve">
         <source xml:space="preserve">Cultural Value in <ph id="0">{0}</ph></source>
@@ -57669,33 +57742,40 @@
         <source xml:space="preserve">Admin Applied Property Value Boost: +<ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">管理者の適用不動産価値ブースト:+<ph id="0">{0}</ph>。</target>
       </trans-unit>
-      <trans-unit id="Architecture Multiplier:" xml:space="preserve">
+      <trans-unit id="Architecture Multiplier:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Architecture Multiplier:</source>
         <target xml:space="preserve" state="translated">アーキテクチャ・マルチプライヤー:</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="{0} yields {1}" xml:space="preserve">
+      <trans-unit id="{0} yields {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> yields <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> は<ph id="1">{1}</ph>を生み出します</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Admin Boost: +{0}." xml:space="preserve">
+      <trans-unit id="Admin Boost: +{0}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Admin Boost: +<ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="translated">管理者ブースト:+<ph id="0">{0}</ph>。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Housing Value Mulitplier" xml:space="preserve">
+      <trans-unit id="Housing Value Mulitplier" xml:space="preserve" translate="no">
         <source xml:space="preserve">Housing Value Mulitplier</source>
         <target xml:space="preserve" state="translated">住宅価値マルチプライヤー</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Architecture Cultural Value" xml:space="preserve">
+      <trans-unit id="Architecture Cultural Value" xml:space="preserve" translate="no">
         <source xml:space="preserve">Architecture Cultural Value</source>
         <target xml:space="preserve" state="translated">建築文化的価値</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Admin Boost: +{0}" xml:space="preserve">
+      <trans-unit id="Admin Boost: +{0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Admin Boost: +<ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="translated">管理者ブースト:+<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="architecture cultural value" xml:space="preserve">
+      <trans-unit id="architecture cultural value" xml:space="preserve" translate="no">
         <source xml:space="preserve">architecture cultural value</source>
         <target xml:space="preserve" state="translated">建築文化的価値</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="The bank account {0} was closed and all contained funds were sent to you." xml:space="preserve">
         <source xml:space="preserve">The bank account <ph id="0">{0}</ph> was closed and all contained funds were sent to you.</source>
@@ -57993,9 +58073,10 @@
         <source xml:space="preserve">You only have enough blueprints to make <ph id="0">{0}</ph> more.</source>
         <target xml:space="preserve" state="translated">設計図はもっと作るのに十分な量しか <ph id="0">{0}</ph> ありません。</target>
       </trans-unit>
-      <trans-unit id="{0} per Citizen and ({1} spawned)" xml:space="preserve">
+      <trans-unit id="{0} per Citizen and ({1} spawned)" xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> per Citizen and (<ph id="1">{1}</ph> spawned)</source>
         <target xml:space="preserve" state="translated">市民あたり <ph id="0">{0}</ph> 、(<ph id="1">{1}</ph>スポーン)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Potential Parent {0}" xml:space="preserve">
         <source xml:space="preserve">Potential Parent <ph id="0">{0}</ph></source>
@@ -58294,9 +58375,10 @@
         <source xml:space="preserve"><ph id="0">{0}</ph> Removed Claim Stake</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> クレームステークの撤去</target>
       </trans-unit>
-      <trans-unit id="Can't interact with vehicle while steering." xml:space="preserve">
+      <trans-unit id="Can't interact with vehicle while steering." xml:space="preserve" translate="no">
         <source xml:space="preserve">Can't interact with vehicle while steering.</source>
         <target xml:space="preserve" state="translated">操縦中に車両とインタラクトできません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Orphaned crafting component." xml:space="preserve">
         <source xml:space="preserve">Orphaned crafting component.</source>
@@ -59318,9 +59400,10 @@
         <source xml:space="preserve"><ph id="0">{0}</ph> residents: -<ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 住民:-<ph id="1">{1}</ph></target>
       </trans-unit>
-      <trans-unit id="Final value ({0} value, limited to {1}x of artist's value ({2})):" xml:space="preserve">
+      <trans-unit id="Final value ({0} value, limited to {1}x of artist's value ({2})):" xml:space="preserve" translate="no">
         <source xml:space="preserve">Final value (<ph id="0">{0}</ph> value, limited to <ph id="1">{1}</ph>x of artist's value (<ph id="2">{2}</ph>)):</source>
         <target xml:space="preserve" state="translated">最終価値( <ph id="0">{0}</ph> 価値、アーティストの価値(<ph id="2">{2}</ph>)の<ph id="1">{1}</ph>xに制限):</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Paint" xml:space="preserve">
         <source xml:space="preserve">Paint</source>
@@ -60306,9 +60389,10 @@
         <source xml:space="preserve">You have no linked fuses.</source>
         <target xml:space="preserve" state="translated">ヒューズが繋がっていません。</target>
       </trans-unit>
-      <trans-unit id="Reputation from the settlement that the work is currently placed in is reduced by {0}.  Thus, foreign opinion matters more for culture value (some works, like paintings, can be traded and yield net positive culture to two settlements)." xml:space="preserve">
+      <trans-unit id="Reputation from the settlement that the work is currently placed in is reduced by {0}.  Thus, foreign opinion matters more for culture value (some works, like paintings, can be traded and yield net positive culture to two settlements)." xml:space="preserve" translate="no">
         <source xml:space="preserve">Reputation from the settlement that the work is currently placed in is reduced by <ph id="0">{0}</ph>.  Thus, foreign opinion matters more for culture value (some works, like paintings, can be traded and yield net positive culture to two settlements).</source>
         <target xml:space="preserve" state="translated">現在仕事が置かれた共同体からの評判は <ph id="0">{0}</ph> 減少します。 したがって、文化的価値においては外国の意見の方が重要になります(絵画のように一部の作品は取引され、2つの入植地に純粋にプラスの文化をもたらすことがあります)。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} started a new stream '{1}' of this world on Twitch." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> started a new stream '<ph id="1">{1}</ph>' of this world on Twitch.</source>
@@ -60342,17 +60426,20 @@
         <source xml:space="preserve">Eco Credit Distribution Details</source>
         <target xml:space="preserve" state="translated">エコクレジット分配の詳細</target>
       </trans-unit>
-      <trans-unit id="If not resolved by {0}, influence will be disabled." xml:space="preserve">
+      <trans-unit id="If not resolved by {0}, influence will be disabled." xml:space="preserve" translate="no">
         <source xml:space="preserve">If not resolved by <ph id="0">{0}</ph>, influence will be disabled.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> までに解決されなければ、影響力は無効化されます。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Warning: {0} is not attached to the settlement foundation." xml:space="preserve">
+      <trans-unit id="Warning: {0} is not attached to the settlement foundation." xml:space="preserve" translate="no">
         <source xml:space="preserve">Warning: <ph id="0">{0}</ph> is not attached to the settlement foundation.</source>
         <target xml:space="preserve" state="translated">警告: <ph id="0">{0}</ph> は共同体の基礎には関係ありません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="The deed {0} has been removed from the list of cultural properties generating influence for {1} as it is no longer valid." xml:space="preserve">
+      <trans-unit id="The deed {0} has been removed from the list of cultural properties generating influence for {1} as it is no longer valid." xml:space="preserve" translate="no">
         <source xml:space="preserve">The deed <ph id="0">{0}</ph> has been removed from the list of cultural properties generating influence for <ph id="1">{1}</ph> as it is no longer valid.</source>
         <target xml:space="preserve" state="translated">権利書 <ph id="0">{0}</ph> はもはや無効となり、<ph id="1">{1}</ph>に影響力をもたらす文化財産のリストから除外されています。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Inventory lock was released, but current thread is missing from locks collection." xml:space="preserve">
         <source xml:space="preserve">Inventory lock was released, but current thread is missing from locks collection.</source>
@@ -60563,9 +60650,10 @@
         <source xml:space="preserve">You are about to drop your <ph id="0">{0}</ph> which is needed in the tutorial. Are you sure you want to do this?</source>
         <target xml:space="preserve" state="translated">チュートリアルで必要な <ph id="0">{0}</ph> を落とそうとしています。本当にこれをやりたいのか?</target>
       </trans-unit>
-      <trans-unit id="ObjectExplosion.ActionLocation" xml:space="preserve">
+      <trans-unit id="ObjectExplosion.ActionLocation" xml:space="preserve" translate="no">
         <source xml:space="preserve">ObjectExplosion.ActionLocation</source>
         <target xml:space="preserve" state="translated">オブジェクト爆発。アクションロケーション</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Meteor was destroyed!" xml:space="preserve">
         <source xml:space="preserve">Meteor was destroyed!</source>
@@ -60699,13 +60787,15 @@
         <source xml:space="preserve">double calories/fuel</source>
         <target xml:space="preserve" state="translated">カロリー/燃料が2倍</target>
       </trans-unit>
-      <trans-unit id="You need to be an owner of this object." xml:space="preserve">
+      <trans-unit id="You need to be an owner of this object." xml:space="preserve" translate="no">
         <source xml:space="preserve">You need to be an owner of this object.</source>
         <target xml:space="preserve" state="translated">この物の所有者である必要があります。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Already linked to another citizen. Unlink first." xml:space="preserve">
+      <trans-unit id="Already linked to another citizen. Unlink first." xml:space="preserve" translate="no">
         <source xml:space="preserve">Already linked to another citizen. Unlink first.</source>
         <target xml:space="preserve" state="translated">すでに別の市民と繋がっている。まずリンクを解除してください。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Already linked to you." xml:space="preserve">
         <source xml:space="preserve">Already linked to you.</source>
@@ -63516,13 +63606,15 @@
         <source xml:space="preserve">Test and draw path graph grid of given type</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">指定されたタイプのパスグラフグリッドをテストし、描画する</target>
       </trans-unit>
-      <trans-unit id="Properties Generating Influence:" xml:space="preserve">
+      <trans-unit id="Properties Generating Influence:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Properties Generating Influence:</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">影響力を生み出す要素：</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="+{0} for {1} at {2}" xml:space="preserve">
+      <trans-unit id="+{0} for {1} at {2}" xml:space="preserve" translate="no">
         <source xml:space="preserve">+<ph id="0">{0}</ph> for <ph id="1">{1}</ph> at <ph id="2">{2}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">+<ph id="0">{0}</ph> for <ph id="1">{1}</ph> at <ph id="2">{2}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0}: transfers {1} from {2} to {3}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>: transfers <ph id="1">{1}</ph> from <ph id="2">{2}</ph> to <ph id="3">{3}</ph></source>
@@ -64964,9 +65056,10 @@
         <source xml:space="preserve">another citizen</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">別の市民</target>
       </trans-unit>
-      <trans-unit id="Warning: {0} influence was disabled because its deed center position isn't within {1} of the influence range of a connected deed in the same settlement." xml:space="preserve">
+      <trans-unit id="Warning: {0} influence was disabled because its deed center position isn't within {1} of the influence range of a connected deed in the same settlement." xml:space="preserve" translate="no">
         <source xml:space="preserve">Warning: <ph id="0">{0}</ph> influence was disabled because its deed center position isn't within <ph id="1">{1}</ph> of the influence range of a connected deed in the same settlement.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">警告：<ph id="0">{0}</ph> の影響力は無効化された。そのディードの中心位置が、<ph id="1">{1}</ph> にある、同じ共同体の接続されたディードの影響範囲内ではないためだ。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Only the host of the dinner party can finish it (the owner of the deed)." xml:space="preserve">
         <source xml:space="preserve">Only the host of the dinner party can finish it (the owner of the deed).</source>
@@ -65056,29 +65149,34 @@
         <source xml:space="preserve">Dinner Party Bonus</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ディナーパーティーボーナス</target>
       </trans-unit>
-      <trans-unit id="When citizens come together from different settlements to dine, more culture is generated." xml:space="preserve">
+      <trans-unit id="When citizens come together from different settlements to dine, more culture is generated." xml:space="preserve" translate="no">
         <source xml:space="preserve">When citizens come together from different settlements to dine, more culture is generated.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">異なる共同体から市民が集まって食事をすると、より多くの文化が生まれる。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Guests from {0}: {1}" xml:space="preserve">
+      <trans-unit id="Guests from {0}: {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Guests from <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated"><ph id="0">からのゲスト{0}</ph>: <ph id="1">{1}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="More: {0}" xml:space="preserve">
+      <trans-unit id="More: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">More: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">詳細：<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Dinner Party Settlement Bonuses" xml:space="preserve">
+      <trans-unit id="Dinner Party Settlement Bonuses" xml:space="preserve" translate="no">
         <source xml:space="preserve">Dinner Party Settlement Bonuses</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ディナーパーティーによる共同体ボーナス</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id=" - {0}: {1}" xml:space="preserve">
         <source xml:space="preserve"> - <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"> - <ph id="0">{0}</ph>: <ph id="1">{1}</ph></target>
       </trans-unit>
-      <trans-unit id="Multiplier Table" xml:space="preserve">
+      <trans-unit id="Multiplier Table" xml:space="preserve" translate="no">
         <source xml:space="preserve">Multiplier Table</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">乗数表</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Dinner Party at {0}" xml:space="preserve">
         <source xml:space="preserve">Dinner Party at <ph id="0">{0}</ph></source>
@@ -65096,13 +65194,15 @@
         <source xml:space="preserve">Dinner Party Guests</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ディナーパーティーのゲスト</target>
       </trans-unit>
-      <trans-unit id="Deed not found." xml:space="preserve">
+      <trans-unit id="Deed not found." xml:space="preserve" translate="no">
         <source xml:space="preserve">Deed not found.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Deedが見つかりません。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Recent Dinner Parties hosted on {0}" xml:space="preserve">
+      <trans-unit id="Recent Dinner Parties hosted on {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Recent Dinner Parties hosted on <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph>で開催された最近のディナーパーティー</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="If another citizen dines at the table, a dinner party will be started." xml:space="preserve">
         <source xml:space="preserve">If another citizen dines at the table, a dinner party will be started.</source>
@@ -65149,37 +65249,45 @@
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ディナーパーティーは <ph id="0">{0}</ph> であり、<ph id="1">{1}</ph> に終了する。</target>
         <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="{0} in attendance." xml:space="preserve">
+      <trans-unit id="{0} in attendance." xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> in attendance.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> が参加している。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id=" - {0} ate:" xml:space="preserve">
+      <trans-unit id=" - {0} ate:" xml:space="preserve" translate="no">
         <source xml:space="preserve"> - <ph id="0">{0}</ph> ate:</source>
         <target xml:space="preserve" state="translated"> - <ph id="0">{0}</ph> が食べた：</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Culture Subtotal: {0}" xml:space="preserve">
+      <trans-unit id="Culture Subtotal: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Culture Subtotal: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">文化の小計：<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Guests from {0} attended, yielding a {1} ({2})" xml:space="preserve">
+      <trans-unit id="Guests from {0} attended, yielding a {1} ({2})" xml:space="preserve" translate="no">
         <source xml:space="preserve">Guests from <ph id="0">{0}</ph> attended, yielding a <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> からのゲストが参加し、<ph id="1">{1}</ph> (<ph id="2">{2}</ph>) が公開された</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Total is capped at the property value of {0}: {1}" xml:space="preserve">
+      <trans-unit id="Total is capped at the property value of {0}: {1}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Total is capped at the property value of <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
         <target xml:space="preserve" state="translated">総額は、<ph id="0">{0}の資産価値を上限とする</ph>: <ph id="1">{1}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Dinner party happened {0} ago, {1} reduction applied." xml:space="preserve">
+      <trans-unit id="Dinner party happened {0} ago, {1} reduction applied." xml:space="preserve" translate="no">
         <source xml:space="preserve">Dinner party happened <ph id="0">{0}</ph> ago, <ph id="1">{1}</ph> reduction applied.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ディナーパーティーが開催されたのは <ph id="0">{0}</ph> 前であり、<ph id="1">{1}</ph> の割引が適用された。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Total culture generated for each guest: {0}" xml:space="preserve">
+      <trans-unit id="Total culture generated for each guest: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Total culture generated for each guest: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">各ゲスト向けに生成された文化の総量：<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Note: Dinner Parties only generate significant culture when they have citizens from multiple settlements dining together.  Dinner Party bonus is capped at the property value of the deed: {0}" xml:space="preserve">
+      <trans-unit id="Note: Dinner Parties only generate significant culture when they have citizens from multiple settlements dining together.  Dinner Party bonus is capped at the property value of the deed: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Note: Dinner Parties only generate significant culture when they have citizens from multiple settlements dining together.  Dinner Party bonus is capped at the property value of the deed: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">注：ディナーパーティーは、複数の共同体の市民が一緒に食事をした場合にのみ、大きな文化ポイントを獲得できる。ディナーパーティーのボーナスは、権利証の資産価値を上限とする：<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="finished" xml:space="preserve">
         <source xml:space="preserve">finished</source>
@@ -65193,9 +65301,10 @@
         <source xml:space="preserve">Totals:</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">合計：</target>
       </trans-unit>
-      <trans-unit id="(tasted '{0}')" xml:space="preserve">
+      <trans-unit id="(tasted '{0}')" xml:space="preserve" translate="no">
         <source xml:space="preserve">(tasted '<ph id="0">{0}</ph>')</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">(「<ph id="0">{0}</ph>」を試した)</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="{0} Culture" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> Culture</source>
@@ -65414,21 +65523,25 @@
         <source xml:space="preserve">picking up tree debris</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">木の残骸を拾う</target>
       </trans-unit>
-      <trans-unit id="Total Culture:" xml:space="preserve">
+      <trans-unit id="Total Culture:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Total Culture:</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">トータル・カルチャー：</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Architectural Value:" xml:space="preserve">
+      <trans-unit id="Architectural Value:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Architectural Value:</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">建築的価値：</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Hosted Dinner Parties:" xml:space="preserve">
+      <trans-unit id="Hosted Dinner Parties:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Hosted Dinner Parties:</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">主催したディナーパーティー：</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
-      <trans-unit id="Admin Boost: {0}" xml:space="preserve">
+      <trans-unit id="Admin Boost: {0}" xml:space="preserve" translate="no">
         <source xml:space="preserve">Admin Boost: <ph id="0">{0}</ph></source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">管理者ブースト：<ph id="0">{0}</ph></target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="You cannot leave this work party after having contributed." xml:space="preserve">
         <source xml:space="preserve">You cannot leave this work party after having contributed.</source>
@@ -66333,9 +66446,10 @@
         <source xml:space="preserve"> (normally <ph id="0">{0}</ph>)</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"> (通常 <ph id="0">{0}</ph>)</target>
       </trans-unit>
-      <trans-unit id="{0} is not counted because they were recently a member of {1}, which is currently in a property crisis." xml:space="preserve">
+      <trans-unit id="{0} is not counted because they were recently a member of {1}, which is currently in a property crisis." xml:space="preserve" translate="no">
         <source xml:space="preserve"><ph id="0">{0}</ph> is not counted because they were recently a member of <ph id="1">{1}</ph>, which is currently in a property crisis.</source>
         <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> は、最近<ph id="1">{1}</ph>のメンバーであったため、対象外となる。同団体は現在、資産危機に直面している。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="Cannot claim {0} because it contains a vehicle and the deed is not owned by a citizen of {1}." xml:space="preserve">
         <source xml:space="preserve">Cannot claim <ph id="0">{0}</ph> because it contains a vehicle and the deed is not owned by a citizen of <ph id="1">{1}</ph>.</source>
@@ -66851,9 +66965,10 @@
         <source xml:space="preserve"><ph id="0">{0}</ph>.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph>.</target>
       </trans-unit>
-      <trans-unit id="This {0} carcass is pollutted and unusable." xml:space="preserve">
+      <trans-unit id="This {0} carcass is pollutted and unusable." xml:space="preserve" translate="no">
         <source xml:space="preserve">This <ph id="0">{0}</ph> carcass is pollutted and unusable.</source>
         <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">この <ph id="0">{0}</ph> の死骸は汚染されており、使用できない。</target>
+        <note from="developer">Obsolete string</note>
       </trans-unit>
       <trans-unit id="You cannot carry this {0} carcass — {1}" xml:space="preserve">
         <source xml:space="preserve">You cannot carry this <ph id="0">{0}</ph> carcass — <ph id="1">{1}</ph></source>
@@ -77190,6 +77305,1321 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Remains from Biowaste sorting">
         <source xml:space="preserve">Remains from Biowaste sorting</source>
+      </trans-unit>
+      <trans-unit id="Tool Mode (Digging, Crane, Fishing)">
+        <source xml:space="preserve">Tool Mode (Digging, Crane, Fishing)</source>
+      </trans-unit>
+      <trans-unit id="Control Scheme / Secondary (Simple/Advanced, Plow Width, Dump)">
+        <source xml:space="preserve">Control Scheme / Secondary (Simple/Advanced, Plow Width, Dump)</source>
+      </trans-unit>
+      <trans-unit id="Boom Down/Up (Excavator, Scorpion)">
+        <source xml:space="preserve">Boom Down/Up (Excavator, Scorpion)</source>
+      </trans-unit>
+      <trans-unit id="Second Joint (Excavator/Scorpion Stick, Skid Steer/Tractor Scoop Tilt)">
+        <source xml:space="preserve">Second Joint (Excavator/Scorpion Stick, Skid Steer/Tractor Scoop Tilt)</source>
+      </trans-unit>
+      <trans-unit id="Main Arm (Excavator Bucket, Skid Steer/Tractor Arm, Crane Rope)">
+        <source xml:space="preserve">Main Arm (Excavator Bucket, Skid Steer/Tractor Arm, Crane Rope)</source>
+      </trans-unit>
+      <trans-unit id="Retired Vehicle Swing Arm Down Up">
+        <source xml:space="preserve">Retired Vehicle Swing Arm Down Up</source>
+      </trans-unit>
+      <trans-unit id="Retired Vehicle Ramps Down Up">
+        <source xml:space="preserve">Retired Vehicle Ramps Down Up</source>
+      </trans-unit>
+      <trans-unit id="Retired Vehicle Fishing">
+        <source xml:space="preserve">Retired Vehicle Fishing</source>
+      </trans-unit>
+      <trans-unit id="Retired Skid Steer Scoop Rotate">
+        <source xml:space="preserve">Retired Skid Steer Scoop Rotate</source>
+      </trans-unit>
+      <trans-unit id="Retired Crane Rope Length">
+        <source xml:space="preserve">Retired Crane Rope Length</source>
+      </trans-unit>
+      <trans-unit id="Retired Boat Net Down Up">
+        <source xml:space="preserve">Retired Boat Net Down Up</source>
+      </trans-unit>
+      <trans-unit id="Overlay Settings (Hold)">
+        <source xml:space="preserve">Overlay Settings (Hold)</source>
+      </trans-unit>
+      <trans-unit id="Vehicle Special Action (Flip Bucket, Crane Target Camera, Barge Ramps)">
+        <source xml:space="preserve">Vehicle Special Action (Flip Bucket, Crane Target Camera, Barge Ramps)</source>
+      </trans-unit>
+      <trans-unit id="Overlay Settings">
+        <source xml:space="preserve">Overlay Settings</source>
+      </trans-unit>
+      <trans-unit id="Vehicle Special Action">
+        <source xml:space="preserve">Vehicle Special Action</source>
+      </trans-unit>
+      <trans-unit id="Vehicle Keys Regrouped">
+        <source xml:space="preserve">Vehicle Keys Regrouped</source>
+      </trans-unit>
+      <trans-unit id="Can't drive this vehicle while it's secured on the {0}.">
+        <source xml:space="preserve">Can't drive this vehicle while it's secured on the <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Spawns every tree at 5 growths from sapling to grown, all at one height, each on the dirt its roots take there, held up by one granite column under the trunk">
+        <source xml:space="preserve">Spawns every tree at 5 growths from sapling to grown, all at one height, each on the dirt its roots take there, held up by one granite column under the trunk</source>
+      </trans-unit>
+      <trans-unit id="Raw Total:">
+        <source xml:space="preserve">Raw Total:</source>
+      </trans-unit>
+      <trans-unit id="Its own sources only: its influence grows from this.">
+        <source xml:space="preserve">Its own sources only: its influence grows from this.</source>
+      </trans-unit>
+      <trans-unit id="Guests">
+        <source xml:space="preserve">Guests</source>
+      </trans-unit>
+      <trans-unit id="Culture of Citizens of {0}">
+        <source xml:space="preserve">Culture of Citizens of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Citizen Residencies of {0}">
+        <source xml:space="preserve">Citizen Residencies of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="+{0}">
+        <source xml:space="preserve">+<ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="= {0} of its Housing Value, while someone lives in it.">
+        <source xml:space="preserve">= <ph id="0">{0}</ph> of its Housing Value, while someone lives in it.</source>
+      </trans-unit>
+      <trans-unit id="{0} Housing Value × {1} + {2} admin boost = {3}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> Housing Value × <ph id="1">{1}</ph> + <ph id="2">{2}</ph> admin boost = <ph id="3">{3}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} Housing Value × {1} = {2}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> Housing Value × <ph id="1">{1}</ph> = <ph id="2">{2}</ph></source>
+      </trans-unit>
+      <trans-unit id="No dinner parties held on the properties of {0} lately.">
+        <source xml:space="preserve">No dinner parties held on the properties of <ph id="0">{0}</ph> lately.</source>
+      </trans-unit>
+      <trans-unit id="Culture of Citizens">
+        <source xml:space="preserve">Culture of Citizens</source>
+      </trans-unit>
+      <trans-unit id="Citizen Residencies">
+        <source xml:space="preserve">Citizen Residencies</source>
+      </trans-unit>
+      <trans-unit id="Admin boosts and minimum culture">
+        <source xml:space="preserve">Admin boosts and minimum culture</source>
+      </trans-unit>
+      <trans-unit id="Own culture">
+        <source xml:space="preserve">Own culture</source>
+      </trans-unit>
+      <trans-unit id="No inhabited residencies.">
+        <source xml:space="preserve">No inhabited residencies.</source>
+      </trans-unit>
+      <trans-unit id="Culture of a residency">
+        <source xml:space="preserve">Culture of a residency</source>
+      </trans-unit>
+      <trans-unit id="Wooden Crate">
+        <source xml:space="preserve">Wooden Crate</source>
+      </trans-unit>
+      <trans-unit id="Settlement Wall Flag">
+        <source xml:space="preserve">Settlement Wall Flag</source>
+      </trans-unit>
+      <trans-unit id="Settlement Vertical Banner">
+        <source xml:space="preserve">Settlement Vertical Banner</source>
+      </trans-unit>
+      <trans-unit id="Settlement Table Flag">
+        <source xml:space="preserve">Settlement Table Flag</source>
+      </trans-unit>
+      <trans-unit id="Settlement Streamer">
+        <source xml:space="preserve">Settlement Streamer</source>
+      </trans-unit>
+      <trans-unit id="Settlement Straight Streamer">
+        <source xml:space="preserve">Settlement Straight Streamer</source>
+      </trans-unit>
+      <trans-unit id="Settlement Shield Banner">
+        <source xml:space="preserve">Settlement Shield Banner</source>
+      </trans-unit>
+      <trans-unit id="Settlement Large Wall Banner">
+        <source xml:space="preserve">Settlement Large Wall Banner</source>
+      </trans-unit>
+      <trans-unit id="Settlement Flagpole">
+        <source xml:space="preserve">Settlement Flagpole</source>
+      </trans-unit>
+      <trans-unit id="Settlement Flag">
+        <source xml:space="preserve">Settlement Flag</source>
+      </trans-unit>
+      <trans-unit id="Settlement Banner">
+        <source xml:space="preserve">Settlement Banner</source>
+      </trans-unit>
+      <trans-unit id="Boundary Marker">
+        <source xml:space="preserve">Boundary Marker</source>
+      </trans-unit>
+      <trans-unit id="Settlement Hand Flag">
+        <source xml:space="preserve">Settlement Hand Flag</source>
+      </trans-unit>
+      <trans-unit id="Vertical Pipe">
+        <source xml:space="preserve">Vertical Pipe</source>
+      </trans-unit>
+      <trans-unit id="Tee With Up And Down Outlets">
+        <source xml:space="preserve">Tee With Up And Down Outlets</source>
+      </trans-unit>
+      <trans-unit id="Tee With Upward Outlet">
+        <source xml:space="preserve">Tee With Upward Outlet</source>
+      </trans-unit>
+      <trans-unit id="Tee With Downward Outlet">
+        <source xml:space="preserve">Tee With Downward Outlet</source>
+      </trans-unit>
+      <trans-unit id="Pipe Tee">
+        <source xml:space="preserve">Pipe Tee</source>
+      </trans-unit>
+      <trans-unit id="Vertical Cross">
+        <source xml:space="preserve">Vertical Cross</source>
+      </trans-unit>
+      <trans-unit id="Upward Tee">
+        <source xml:space="preserve">Upward Tee</source>
+      </trans-unit>
+      <trans-unit id="Downward Tee">
+        <source xml:space="preserve">Downward Tee</source>
+      </trans-unit>
+      <trans-unit id="Straight Pipe">
+        <source xml:space="preserve">Straight Pipe</source>
+      </trans-unit>
+      <trans-unit id="Vertical Tee">
+        <source xml:space="preserve">Vertical Tee</source>
+      </trans-unit>
+      <trans-unit id="Upward Bend">
+        <source xml:space="preserve">Upward Bend</source>
+      </trans-unit>
+      <trans-unit id="Downward Bend">
+        <source xml:space="preserve">Downward Bend</source>
+      </trans-unit>
+      <trans-unit id="Six-Way Cross">
+        <source xml:space="preserve">Six-Way Cross</source>
+      </trans-unit>
+      <trans-unit id="Cross With Upward Outlet">
+        <source xml:space="preserve">Cross With Upward Outlet</source>
+      </trans-unit>
+      <trans-unit id="Vertical Crossover">
+        <source xml:space="preserve">Vertical Crossover</source>
+      </trans-unit>
+      <trans-unit id="Triple Crossover">
+        <source xml:space="preserve">Triple Crossover</source>
+      </trans-unit>
+      <trans-unit id="Pipe Crossover">
+        <source xml:space="preserve">Pipe Crossover</source>
+      </trans-unit>
+      <trans-unit id="Cross With Downward Outlet">
+        <source xml:space="preserve">Cross With Downward Outlet</source>
+      </trans-unit>
+      <trans-unit id="Pipe Cross">
+        <source xml:space="preserve">Pipe Cross</source>
+      </trans-unit>
+      <trans-unit id="Bend With Up And Down Outlets">
+        <source xml:space="preserve">Bend With Up And Down Outlets</source>
+      </trans-unit>
+      <trans-unit id="Upward Corner">
+        <source xml:space="preserve">Upward Corner</source>
+      </trans-unit>
+      <trans-unit id="Downward Corner">
+        <source xml:space="preserve">Downward Corner</source>
+      </trans-unit>
+      <trans-unit id="Pipe Bend">
+        <source xml:space="preserve">Pipe Bend</source>
+      </trans-unit>
+      <trans-unit id="Auto-Connecting Pipe">
+        <source xml:space="preserve">Auto-Connecting Pipe</source>
+      </trans-unit>
+      <trans-unit id="Tees">
+        <source xml:space="preserve">Tees</source>
+      </trans-unit>
+      <trans-unit id="Automatic">
+        <source xml:space="preserve">Automatic</source>
+      </trans-unit>
+      <trans-unit id="Manifolds">
+        <source xml:space="preserve">Manifolds</source>
+      </trans-unit>
+      <trans-unit id="Crossovers">
+        <source xml:space="preserve">Crossovers</source>
+      </trans-unit>
+      <trans-unit id="Crosses">
+        <source xml:space="preserve">Crosses</source>
+      </trans-unit>
+      <trans-unit id="Straights And Bends">
+        <source xml:space="preserve">Straights And Bends</source>
+      </trans-unit>
+      <trans-unit id="Culture of {0}">
+        <source xml:space="preserve">Culture of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} blocks out from a column, up to {1} stepped out as a corbel">
+        <source xml:space="preserve"><ph id="0">{0}</ph> blocks out from a column, up to <ph id="1">{1}</ph> stepped out as a corbel</source>
+      </trans-unit>
+      <trans-unit id="Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.">
+        <source xml:space="preserve">Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.</source>
+      </trans-unit>
+      <trans-unit id="When built with a hammer. Placed by hand, it doesn't support anything to the side.">
+        <source xml:space="preserve">When built with a hammer. Placed by hand, it doesn't support anything to the side.</source>
+      </trans-unit>
+      <trans-unit id="For a full block. The hammer's form picker shows the values for each form.">
+        <source xml:space="preserve">For a full block. The hammer's form picker shows the values for each form.</source>
+      </trans-unit>
+      <trans-unit id="Jurisdiction: {0}">
+        <source xml:space="preserve">Jurisdiction: <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Influence Shape:">
+        <source xml:space="preserve">Influence Shape:</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] forms {0}">
+        <source xml:space="preserve">[StructuralIntegrity] forms <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="({0}, same artist)">
+        <source xml:space="preserve">(<ph id="0">{0}</ph>, same artist)</source>
+      </trans-unit>
+      <trans-unit id="{0} is disabled or rotten, ignored.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> is disabled or rotten, ignored.</source>
+      </trans-unit>
+      <trans-unit id="Bonus:">
+        <source xml:space="preserve">Bonus:</source>
+      </trans-unit>
+      <trans-unit id="Works displayed outside count at most {0} per plot of the property ({1} plots).">
+        <source xml:space="preserve">Works displayed outside count at most <ph id="0">{0}</ph> per plot of the property (<ph id="1">{1}</ph> plots).</source>
+      </trans-unit>
+      <trans-unit id="The art of a room diminishes past {0} and stops at {1}, from the tier of its walls ({2}). Better materials raise it.">
+        <source xml:space="preserve">The art of a room diminishes past <ph id="0">{0}</ph> and stops at <ph id="1">{1}</ph>, from the tier of its walls (<ph id="2">{2}</ph>). Better materials raise it.</source>
+      </trans-unit>
+      <trans-unit id="{0} of the walls are painted ({1}/{2}). A fully painted room adds {3}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> of the walls are painted (<ph id="1">{1}</ph>/<ph id="2">{2}</ph>). A fully painted room adds <ph id="3">{3}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="No decoration, lighting or seating here. Each point of them adds {0} to the art.">
+        <source xml:space="preserve">No decoration, lighting or seating here. Each point of them adds <ph id="0">{0}</ph> to the art.</source>
+      </trans-unit>
+      <trans-unit id="Art">
+        <source xml:space="preserve">Art</source>
+      </trans-unit>
+      <trans-unit id="Works of art">
+        <source xml:space="preserve">Works of art</source>
+      </trans-unit>
+      <trans-unit id="Capped by the plots">
+        <source xml:space="preserve">Capped by the plots</source>
+      </trans-unit>
+      <trans-unit id="Capped by the room tier">
+        <source xml:space="preserve">Capped by the room tier</source>
+      </trans-unit>
+      <trans-unit id="Art cap">
+        <source xml:space="preserve">Art cap</source>
+      </trans-unit>
+      <trans-unit id="Painted walls">
+        <source xml:space="preserve">Painted walls</source>
+      </trans-unit>
+      <trans-unit id="Ground pollution">
+        <source xml:space="preserve">Ground pollution</source>
+      </trans-unit>
+      <trans-unit id="After the best room">
+        <source xml:space="preserve">After the best room</source>
+      </trans-unit>
+      <trans-unit id="Each further room of the property counts less than the one before, so one great room beats many small ones.">
+        <source xml:space="preserve">Each further room of the property counts less than the one before, so one great room beats many small ones.</source>
+      </trans-unit>
+      <trans-unit id="unknown">
+        <source xml:space="preserve">unknown</source>
+      </trans-unit>
+      <trans-unit id="At most, from the plots">
+        <source xml:space="preserve">At most, from the plots</source>
+      </trans-unit>
+      <trans-unit id="At most, from the room tier">
+        <source xml:space="preserve">At most, from the room tier</source>
+      </trans-unit>
+      <trans-unit id="Each point adds">
+        <source xml:space="preserve">Each point adds</source>
+      </trans-unit>
+      <trans-unit id="A {0} room is worth the art of the works it displays, capped by the tier of its walls. Furnishings alone give nothing.">
+        <source xml:space="preserve">A <ph id="0">{0}</ph> room is worth the art of the works it displays, capped by the tier of its walls. Furnishings alone give nothing.</source>
+      </trans-unit>
+      <trans-unit id=" - {0} furniture adds {1} to the art per point, with the usual reductions for several of the same type, up to the room tier's cap.">
+        <source xml:space="preserve"> - <ph id="0">{0}</ph> furniture adds <ph id="1">{1}</ph> to the art per point, with the usual reductions for several of the same type, up to the room tier's cap.</source>
+      </trans-unit>
+      <trans-unit id=" - Painted walls add up to {0}.">
+        <source xml:space="preserve"> - Painted walls add up to <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id=" - A further work of the same artist, and each room after the best one, count less.">
+        <source xml:space="preserve"> - A further work of the same artist, and each room after the best one, count less.</source>
+      </trans-unit>
+      <trans-unit id="{0} is in an industrial or invalid room: it counts nothing.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> is in an industrial or invalid room: it counts nothing.</source>
+      </trans-unit>
+      <trans-unit id="No art in this room.">
+        <source xml:space="preserve">No art in this room.</source>
+      </trans-unit>
+      <trans-unit id="This room is not closed: its works of art count nothing.">
+        <source xml:space="preserve">This room is not closed: its works of art count nothing.</source>
+      </trans-unit>
+      <trans-unit id="This room is disabled by a broken block: its works of art count nothing until it is fixed.">
+        <source xml:space="preserve">This room is disabled by a broken block: its works of art count nothing until it is fixed.</source>
+      </trans-unit>
+      <trans-unit id="No art in this claim.">
+        <source xml:space="preserve">No art in this claim.</source>
+      </trans-unit>
+      <trans-unit id="Outdoors">
+        <source xml:space="preserve">Outdoors</source>
+      </trans-unit>
+      <trans-unit id="Architecture">
+        <source xml:space="preserve">Architecture</source>
+      </trans-unit>
+      <trans-unit id="its rooms and outdoors">
+        <source xml:space="preserve">its rooms and outdoors</source>
+      </trans-unit>
+      <trans-unit id="Discounts only apply to positive prices.">
+        <source xml:space="preserve">Discounts only apply to positive prices.</source>
+      </trans-unit>
+      <trans-unit id="Place Boundary Marker">
+        <source xml:space="preserve">Place Boundary Marker</source>
+      </trans-unit>
+      <trans-unit id="Start an Exclave for {0}">
+        <source xml:space="preserve">Start an Exclave for <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="An exclave can grow anywhere but into a child settlement or a settlement that doesn't allow embassies.">
+        <source xml:space="preserve">An exclave can grow anywhere but into a child settlement or a settlement that doesn't allow embassies.</source>
+      </trans-unit>
+      <trans-unit id="No image. Click to upload one.">
+        <source xml:space="preserve">No image. Click to upload one.</source>
+      </trans-unit>
+      <trans-unit id="Approved. Click to upload another one.">
+        <source xml:space="preserve">Approved. Click to upload another one.</source>
+      </trans-unit>
+      <trans-unit id="Blocked by a reviewer. Click to upload another one.">
+        <source xml:space="preserve">Blocked by a reviewer. Click to upload another one.</source>
+      </trans-unit>
+      <trans-unit id="Waiting for a reviewer's approval.">
+        <source xml:space="preserve">Waiting for a reviewer's approval.</source>
+      </trans-unit>
+      <trans-unit id="Pick up rubble">
+        <source xml:space="preserve">Pick up rubble</source>
+      </trans-unit>
+      <trans-unit id="Click a stockpile, vehicle, rubble or diggable ground to pick up materials.">
+        <source xml:space="preserve">Click a stockpile, vehicle, rubble or diggable ground to pick up materials.</source>
+      </trans-unit>
+      <trans-unit id="With a pipe in hand">
+        <source xml:space="preserve">With a pipe in hand</source>
+      </trans-unit>
+      <trans-unit id="Always">
+        <source xml:space="preserve">Always</source>
+      </trans-unit>
+      <trans-unit id="No overlay settings for the {0} here">
+        <source xml:space="preserve">No overlay settings for the <ph id="0">{0}</ph> here</source>
+      </trans-unit>
+      <trans-unit id="{0} overlays">
+        <source xml:space="preserve"><ph id="0">{0}</ph> overlays</source>
+      </trans-unit>
+      <trans-unit id="No overlay settings for what you hold">
+        <source xml:space="preserve">No overlay settings for what you hold</source>
+      </trans-unit>
+      <trans-unit id="Overlays">
+        <source xml:space="preserve">Overlays</source>
+      </trans-unit>
+      <trans-unit id="Anything">
+        <source xml:space="preserve">Anything</source>
+      </trans-unit>
+      <trans-unit id="{0:00.##}m">
+        <source xml:space="preserve"><ph id="0">{0:00.##}</ph>m</source>
+      </trans-unit>
+      <trans-unit id="Build {0}, ending inside the aimed block">
+        <source xml:space="preserve">Build <ph id="0">{0}</ph>, ending inside the aimed block</source>
+      </trans-unit>
+      <trans-unit id="Can't build here">
+        <source xml:space="preserve">Can't build here</source>
+      </trans-unit>
+      <trans-unit id="pipe">
+        <source xml:space="preserve">pipe</source>
+      </trans-unit>
+      <trans-unit id="This marker will bound {0} once activated, which takes Diplomatic Privileges there. Place it at most {1} plots from another one to link them.">
+        <source xml:space="preserve">This marker will bound <ph id="0">{0}</ph> once activated, which takes Diplomatic Privileges there. Place it at most <ph id="1">{1}</ph> plots from another one to link them.</source>
+      </trans-unit>
+      <trans-unit id="claim stake of {0}">
+        <source xml:space="preserve">claim stake of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="No settlement's influence covers this plot yet: the marker can be activated once one does.">
+        <source xml:space="preserve">No settlement's influence covers this plot yet: the marker can be activated once one does.</source>
+      </trans-unit>
+      <trans-unit id="The settlement of this exclave is missing.">
+        <source xml:space="preserve">The settlement of this exclave is missing.</source>
+      </trans-unit>
+      <trans-unit id="No room in your hands for {0}.">
+        <source xml:space="preserve">No room in your hands for <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Now waves the flag of {0}.">
+        <source xml:space="preserve">Now waves the flag of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="You are not a citizen of any settlement: the flag stays bare.">
+        <source xml:space="preserve">You are not a citizen of any settlement: the flag stays bare.</source>
+      </trans-unit>
+      <trans-unit id="Minimum ({0} settings): {1}">
+        <source xml:space="preserve">Minimum (<ph id="0">{0}</ph> settings): <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} × {1} per point: +{2}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> × <ph id="1">{1}</ph> per point: +<ph id="2">{2}</ph></source>
+      </trans-unit>
+      <trans-unit id="Capped at {0} ({1} settings)">
+        <source xml:space="preserve">Capped at <ph id="0">{0}</ph> (<ph id="1">{1}</ph> settings)</source>
+      </trans-unit>
+      <trans-unit id="Total: {0} influence, one plot each">
+        <source xml:space="preserve">Total: <ph id="0">{0}</ph> influence, one plot each</source>
+      </trans-unit>
+      <trans-unit id="Not placed in a settlement: worth nothing.">
+        <source xml:space="preserve">Not placed in a settlement: worth nothing.</source>
+      </trans-unit>
+      <trans-unit id="Its author has no culture yet: worth nothing.">
+        <source xml:space="preserve">Its author has no culture yet: worth nothing.</source>
+      </trans-unit>
+      <trans-unit id="{0} of the culture of {1}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> of the culture of <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="At most {0}× the culture of {1}">
+        <source xml:space="preserve">At most <ph id="0">{0}</ph>× the culture of <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="Settlement of voters">
+        <source xml:space="preserve">Settlement of voters</source>
+      </trans-unit>
+      <trans-unit id="No votes yet.">
+        <source xml:space="preserve">No votes yet.</source>
+      </trans-unit>
+      <trans-unit id="Symbols">
+        <source xml:space="preserve">Symbols</source>
+      </trans-unit>
+      <trans-unit id="Crescent">
+        <source xml:space="preserve">Crescent</source>
+      </trans-unit>
+      <trans-unit id="A crescent.">
+        <source xml:space="preserve">A crescent.</source>
+      </trans-unit>
+      <trans-unit id="Crescent and Star">
+        <source xml:space="preserve">Crescent and Star</source>
+      </trans-unit>
+      <trans-unit id="A crescent with a star.">
+        <source xml:space="preserve">A crescent with a star.</source>
+      </trans-unit>
+      <trans-unit id="Six-Pointed Star">
+        <source xml:space="preserve">Six-Pointed Star</source>
+      </trans-unit>
+      <trans-unit id="A six-pointed star made of two interlaced triangles.">
+        <source xml:space="preserve">A six-pointed star made of two interlaced triangles.</source>
+      </trans-unit>
+      <trans-unit id="Maple Leaf">
+        <source xml:space="preserve">Maple Leaf</source>
+      </trans-unit>
+      <trans-unit id="An eleven-pointed maple leaf.">
+        <source xml:space="preserve">An eleven-pointed maple leaf.</source>
+      </trans-unit>
+      <trans-unit id="Wheel">
+        <source xml:space="preserve">Wheel</source>
+      </trans-unit>
+      <trans-unit id="A wheel with twenty-four spokes.">
+        <source xml:space="preserve">A wheel with twenty-four spokes.</source>
+      </trans-unit>
+      <trans-unit id="Growth blocked: something is in the way above it.">
+        <source xml:space="preserve">Growth blocked: something is in the way above it.</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] slow: {0} took {1}ms">
+        <source xml:space="preserve">[StructuralIntegrity] slow: <ph id="0">{0}</ph> took <ph id="1">{1}</ph>ms</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] bake {0}: {1} cells">
+        <source xml:space="preserve">[StructuralIntegrity] bake <ph id="0">{0}</ph>: <ph id="1">{1}</ph> cells</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] enqueue {0} {1} {2}→{3} (pending={4}){5}">
+        <source xml:space="preserve">[StructuralIntegrity] enqueue <ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph>→<ph id="3">{3}</ph> (pending=<ph id="4">{4}</ph>)<ph id="5">{5}</ph></source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] saving cracks failed: {0}">
+        <source xml:space="preserve">[StructuralIntegrity] saving cracks failed: <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] measuring {0} cell(s) beside placed blocks failed: {1}">
+        <source xml:space="preserve">[StructuralIntegrity] measuring <ph id="0">{0}</ph> cell(s) beside placed blocks failed: <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="Your structure at {0} in {1} no longer holds: {2}. Fix the red blocks in the hammer view to save it.">
+        <source xml:space="preserve">Your structure at <ph id="0">{0}</ph> in <ph id="1">{1}</ph> no longer holds: <ph id="2">{2}</ph>. Fix the red blocks in the hammer view to save it.</source>
+      </trans-unit>
+      <trans-unit id="it collapses in {0}">
+        <source xml:space="preserve">it collapses in <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} h">
+        <source xml:space="preserve"><ph id="0">{0}</ph> h</source>
+      </trans-unit>
+      <trans-unit id="{0} min">
+        <source xml:space="preserve"><ph id="0">{0}</ph> min</source>
+      </trans-unit>
+      <trans-unit id="{0} s">
+        <source xml:space="preserve"><ph id="0">{0}</ph> s</source>
+      </trans-unit>
+      <trans-unit id="it stays cracked until fixed">
+        <source xml:space="preserve">it stays cracked until fixed</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] {0} block(s) cracking">
+        <source xml:space="preserve">[StructuralIntegrity] <ph id="0">{0}</ph> block(s) cracking</source>
+      </trans-unit>
+      <trans-unit id="{0} newly placed blocks will be destroyed">
+        <source xml:space="preserve"><ph id="0">{0}</ph> newly placed blocks will be destroyed</source>
+      </trans-unit>
+      <trans-unit id="Will bring down {0} blocks">
+        <source xml:space="preserve">Will bring down <ph id="0">{0}</ph> blocks</source>
+      </trans-unit>
+      <trans-unit id="Will break 1 block ({0} to repair)">
+        <source xml:space="preserve">Will break 1 block (<ph id="0">{0}</ph> to repair)</source>
+      </trans-unit>
+      <trans-unit id="Will break {0} blocks ({1} to repair)">
+        <source xml:space="preserve">Will break <ph id="0">{0}</ph> blocks (<ph id="1">{1}</ph> to repair)</source>
+      </trans-unit>
+      <trans-unit id="Would crack {0} blocks">
+        <source xml:space="preserve">Would crack <ph id="0">{0}</ph> blocks</source>
+      </trans-unit>
+      <trans-unit id="1 newly placed block will be destroyed">
+        <source xml:space="preserve">1 newly placed block will be destroyed</source>
+      </trans-unit>
+      <trans-unit id="Will bring down 1 block">
+        <source xml:space="preserve">Will bring down 1 block</source>
+      </trans-unit>
+      <trans-unit id="Would crack 1 block">
+        <source xml:space="preserve">Would crack 1 block</source>
+      </trans-unit>
+      <trans-unit id="Each record is worth {0} of the culture of {1} ({2}), fading to nothing over {3}.">
+        <source xml:space="preserve">Each record is worth <ph id="0">{0}</ph> of the culture of <ph id="1">{1}</ph> (<ph id="2">{2}</ph>), fading to nothing over <ph id="3">{3}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Fading">
+        <source xml:space="preserve">Fading</source>
+      </trans-unit>
+      <trans-unit id="No presences in the last {0}.">
+        <source xml:space="preserve">No presences in the last <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="No purchases in the last {0}.">
+        <source xml:space="preserve">No purchases in the last <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Presences">
+        <source xml:space="preserve">Presences</source>
+      </trans-unit>
+      <trans-unit id="Purchases">
+        <source xml:space="preserve">Purchases</source>
+      </trans-unit>
+      <trans-unit id="Players without a settlement">
+        <source xml:space="preserve">Players without a settlement</source>
+      </trans-unit>
+      <trans-unit id="Held at {0} ({1}) on Day {2} · {3}">
+        <source xml:space="preserve">Held at <ph id="0">{0}</ph> (<ph id="1">{1}</ph>) on Day <ph id="2">{2}</ph> · <ph id="3">{3}</ph></source>
+      </trans-unit>
+      <trans-unit id="Brought to the {0} of {1}.">
+        <source xml:space="preserve">Brought to the <ph id="0">{0}</ph> of <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Each meal is worth its average nutrition × {0}, times how much the guest liked it.">
+        <source xml:space="preserve">Each meal is worth its average nutrition × <ph id="0">{0}</ph>, times how much the guest liked it.</source>
+      </trans-unit>
+      <trans-unit id="Settlement of guests">
+        <source xml:space="preserve">Settlement of guests</source>
+      </trans-unit>
+      <trans-unit id="Meals">
+        <source xml:space="preserve">Meals</source>
+      </trans-unit>
+      <trans-unit id="Taste">
+        <source xml:space="preserve">Taste</source>
+      </trans-unit>
+      <trans-unit id="Meals of {0}">
+        <source xml:space="preserve">Meals of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Guests from {0}">
+        <source xml:space="preserve">Guests from <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} ago">
+        <source xml:space="preserve"><ph id="0">{0}</ph> ago</source>
+      </trans-unit>
+      <trans-unit id="{0} ×{1}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> ×<ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="Held in a home">
+        <source xml:space="preserve">Held in a home</source>
+      </trans-unit>
+      <trans-unit id="The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds {0}, at most {1} of {2}.">
+        <source xml:space="preserve">The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds <ph id="0">{0}</ph>, at most <ph id="1">{1}</ph> of <ph id="2">{2}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="× {0} per point">
+        <source xml:space="preserve">× <ph id="0">{0}</ph> per point</source>
+      </trans-unit>
+      <trans-unit id="At most {0} of {1} ({2})">
+        <source xml:space="preserve">At most <ph id="0">{0}</ph> of <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
+      </trans-unit>
+      <trans-unit id="Architecture points">
+        <source xml:space="preserve">Architecture points</source>
+      </trans-unit>
+      <trans-unit id="{0}:">
+        <source xml:space="preserve"><ph id="0">{0}</ph>:</source>
+      </trans-unit>
+      <trans-unit id="The average of the two weakest sources. A source counts in full up to this value, then only the square root of what exceeds it, so the strongest source can't raise its own limit.">
+        <source xml:space="preserve">The average of the two weakest sources. A source counts in full up to this value, then only the square root of what exceeds it, so the strongest source can't raise its own limit.</source>
+      </trans-unit>
+      <trans-unit id="Each source counts in full up to the average of the two weakest sources. Above it, only the square root of the excess counts.">
+        <source xml:space="preserve">Each source counts in full up to the average of the two weakest sources. Above it, only the square root of the excess counts.</source>
+      </trans-unit>
+      <trans-unit id="Average:">
+        <source xml:space="preserve">Average:</source>
+      </trans-unit>
+      <trans-unit id="(not reached: it counts in full)">
+        <source xml:space="preserve">(not reached: it counts in full)</source>
+      </trans-unit>
+      <trans-unit id="Sources count in full up to:">
+        <source xml:space="preserve">Sources count in full up to:</source>
+      </trans-unit>
+      <trans-unit id="Buildings">
+        <source xml:space="preserve">Buildings</source>
+      </trans-unit>
+      <trans-unit id="Activity">
+        <source xml:space="preserve">Activity</source>
+      </trans-unit>
+      <trans-unit id="Raw">
+        <source xml:space="preserve">Raw</source>
+      </trans-unit>
+      <trans-unit id="Counts in full up to">
+        <source xml:space="preserve">Counts in full up to</source>
+      </trans-unit>
+      <trans-unit id="Above it">
+        <source xml:space="preserve">Above it</source>
+      </trans-unit>
+      <trans-unit id="Square root of it">
+        <source xml:space="preserve">Square root of it</source>
+      </trans-unit>
+      <trans-unit id="Sources count in full up to">
+        <source xml:space="preserve">Sources count in full up to</source>
+      </trans-unit>
+      <trans-unit id="A settlement counts in full up to a limit, then only the square root of what exceeds it, so support spread over many settlements counts more. The limit is the sum of the square roots of every settlement's total.">
+        <source xml:space="preserve">A settlement counts in full up to a limit, then only the square root of what exceeds it, so support spread over many settlements counts more. The limit is the sum of the square roots of every settlement's total.</source>
+      </trans-unit>
+      <trans-unit id="Citizen of {0} · Reputation {1}">
+        <source xml:space="preserve">Citizen of <ph id="0">{0}</ph> · Reputation <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="Reputation given by the game itself counts for a share of its points: {0} × {1} = {2}.">
+        <source xml:space="preserve">Reputation given by the game itself counts for a share of its points: <ph id="0">{0}</ph> × <ph id="1">{1}</ph> = <ph id="2">{2}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="-{0}">
+        <source xml:space="preserve">-<ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Each giver counts the square root of the reputation they gave, but below 1 it counts as it is: {0}.">
+        <source xml:space="preserve">Each giver counts the square root of the reputation they gave, but below 1 it counts as it is: <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Each giver counts the square root of the reputation they gave, so many givers count more than one: √{0} = {1}.">
+        <source xml:space="preserve">Each giver counts the square root of the reputation they gave, so many givers count more than one: √<ph id="0">{0}</ph> = <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="No settlement">
+        <source xml:space="preserve">No settlement</source>
+      </trans-unit>
+      <trans-unit id="Speaking well of others">
+        <source xml:space="preserve">Speaking well of others</source>
+      </trans-unit>
+      <trans-unit id="Spread across settlements">
+        <source xml:space="preserve">Spread across settlements</source>
+      </trans-unit>
+      <trans-unit id="Giver">
+        <source xml:space="preserve">Giver</source>
+      </trans-unit>
+      <trans-unit id="Settlement of givers">
+        <source xml:space="preserve">Settlement of givers</source>
+      </trans-unit>
+      <trans-unit id="No positive reputation yet.">
+        <source xml:space="preserve">No positive reputation yet.</source>
+      </trans-unit>
+      <trans-unit id="+{0} citizens at zero">
+        <source xml:space="preserve">+<ph id="0">{0}</ph> citizens at zero</source>
+      </trans-unit>
+      <trans-unit id="No citizens.">
+        <source xml:space="preserve">No citizens.</source>
+      </trans-unit>
+      <trans-unit id="Citizens at zero">
+        <source xml:space="preserve">Citizens at zero</source>
+      </trans-unit>
+      <trans-unit id="The image should not exceed {0} KB.">
+        <source xml:space="preserve">The image should not exceed <ph id="0">{0}</ph> KB.</source>
+      </trans-unit>
+      <trans-unit id="The image will show on the flag once a reviewer approves it.">
+        <source xml:space="preserve">The image will show on the flag once a reviewer approves it.</source>
+      </trans-unit>
+      <trans-unit id="Select an image to upload.">
+        <source xml:space="preserve">Select an image to upload.</source>
+      </trans-unit>
+      <trans-unit id="Flag Emblem 1">
+        <source xml:space="preserve">Flag Emblem 1</source>
+      </trans-unit>
+      <trans-unit id="Flag Emblem 2">
+        <source xml:space="preserve">Flag Emblem 2</source>
+      </trans-unit>
+      <trans-unit id="Flag Emblem 3">
+        <source xml:space="preserve">Flag Emblem 3</source>
+      </trans-unit>
+      <trans-unit id="This exclave is territory of {0}, under its laws. It counts for its culture but casts no influence, and takes support claim papers.">
+        <source xml:space="preserve">This exclave is territory of <ph id="0">{0}</ph>, under its laws. It counts for its culture but casts no influence, and takes support claim papers.</source>
+      </trans-unit>
+      <trans-unit id="Flagpole">
+        <source xml:space="preserve">Flagpole</source>
+      </trans-unit>
+      <trans-unit id="Flag">
+        <source xml:space="preserve">Flag</source>
+      </trans-unit>
+      <trans-unit id="Banner">
+        <source xml:space="preserve">Banner</source>
+      </trans-unit>
+      <trans-unit id="Flies the flag of {0}.">
+        <source xml:space="preserve">Flies the flag of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Not under the influence of any settlement: the flag is bare.">
+        <source xml:space="preserve">Not under the influence of any settlement: the flag is bare.</source>
+      </trans-unit>
+      <trans-unit id="This boundary marker of {0} can't leave its plot: moving it further takes an elected title there with Diplomatic Privileges.">
+        <source xml:space="preserve">This boundary marker of <ph id="0">{0}</ph> can't leave its plot: moving it further takes an elected title there with Diplomatic Privileges.</source>
+      </trans-unit>
+      <trans-unit id="Picking up a boundary marker of {0} takes an elected title there with Diplomatic Privileges.">
+        <source xml:space="preserve">Picking up a boundary marker of <ph id="0">{0}</ph> takes an elected title there with Diplomatic Privileges.</source>
+      </trans-unit>
+      <trans-unit id="This boundary marker is not activated: that takes an elected title with Diplomatic Privileges in a settlement whose influence covers it.">
+        <source xml:space="preserve">This boundary marker is not activated: that takes an elected title with Diplomatic Privileges in a settlement whose influence covers it.</source>
+      </trans-unit>
+      <trans-unit id="This marker is now a boundary marker of {0}.">
+        <source xml:space="preserve">This marker is now a boundary marker of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="This marker is no longer a boundary marker of {0}.">
+        <source xml:space="preserve">This marker is no longer a boundary marker of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Only a settlement whose influence covers this marker can own it.">
+        <source xml:space="preserve">Only a settlement whose influence covers this marker can own it.</source>
+      </trans-unit>
+      <trans-unit id="Inactive boundary marker of {0}: its plot is outside the influence of {1}.">
+        <source xml:space="preserve">Inactive boundary marker of <ph id="0">{0}</ph>: its plot is outside the influence of <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Boundary marker of {0}, linked into its boundary.">
+        <source xml:space="preserve">Boundary marker of <ph id="0">{0}</ph>, linked into its boundary.</source>
+      </trans-unit>
+      <trans-unit id="Boundary marker of {0}. Place another one at most {1} plots away to link them.">
+        <source xml:space="preserve">Boundary marker of <ph id="0">{0}</ph>. Place another one at most <ph id="1">{1}</ph> plots away to link them.</source>
+      </trans-unit>
+      <trans-unit id="Not activated. Someone holding an elected title with Diplomatic Privileges in a settlement covering it can pick that settlement as its jurisdiction.">
+        <source xml:space="preserve">Not activated. Someone holding an elected title with Diplomatic Privileges in a settlement covering it can pick that settlement as its jurisdiction.</source>
+      </trans-unit>
+      <trans-unit id="Can't claim here, settlement connected to this exclave stake is missing.">
+        <source xml:space="preserve">Can't claim here, settlement connected to this exclave stake is missing.</source>
+      </trans-unit>
+      <trans-unit id="{0} Exclave">
+        <source xml:space="preserve"><ph id="0">{0}</ph> Exclave</source>
+      </trans-unit>
+      <trans-unit id="Exclave Stake">
+        <source xml:space="preserve">Exclave Stake</source>
+      </trans-unit>
+      <trans-unit id="Can't use this claim stake because {0} doesn't allow foreign ownership and you are not a citizen.">
+        <source xml:space="preserve">Can't use this claim stake because <ph id="0">{0}</ph> doesn't allow foreign ownership and you are not a citizen.</source>
+      </trans-unit>
+      <trans-unit id="Chimney pipe must have an open end, with nothing blocking it.">
+        <source xml:space="preserve">Chimney pipe must have an open end, with nothing blocking it.</source>
+      </trans-unit>
+      <trans-unit id="Quick Takeable">
+        <source xml:space="preserve">Quick Takeable</source>
+      </trans-unit>
+      <trans-unit id="Architecture Bonus:">
+        <source xml:space="preserve">Architecture Bonus:</source>
+      </trans-unit>
+      <trans-unit id="Culture Generated:">
+        <source xml:space="preserve">Culture Generated:</source>
+      </trans-unit>
+      <trans-unit id="Nobody lives here, so its housing value brings no culture.">
+        <source xml:space="preserve">Nobody lives here, so its housing value brings no culture.</source>
+      </trans-unit>
+      <trans-unit id="{0} ({1} of the housing value){2}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> of the housing value)<ph id="2">{2}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Admin culture boost: +{0}, so {1}{2}.">
+        <source xml:space="preserve">Admin culture boost: +<ph id="0">{0}</ph>, so <ph id="1">{1}</ph><ph id="2">{2}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="In housing value (× {0})">
+        <source xml:space="preserve">In housing value (× <ph id="0">{0}</ph>)</source>
+      </trans-unit>
+      <trans-unit id="{0}: +{1}">
+        <source xml:space="preserve"><ph id="0">{0}</ph>: +<ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id=", added to {0}">
+        <source xml:space="preserve">, added to <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="the housing value converted to culture">
+        <source xml:space="preserve">the housing value converted to culture</source>
+      </trans-unit>
+      <trans-unit id="No votes on this property yet.">
+        <source xml:space="preserve">No votes on this property yet.</source>
+      </trans-unit>
+      <trans-unit id="As a Cultural Property, the {0} points from each room add to the culture of the owning Settlement ({1}), which grows its influence.">
+        <source xml:space="preserve">As a Cultural Property, the <ph id="0">{0}</ph> points from each room add to the culture of the owning Settlement (<ph id="1">{1}</ph>), which grows its influence.</source>
+      </trans-unit>
+      <trans-unit id="Admin culture boost">
+        <source xml:space="preserve">Admin culture boost</source>
+      </trans-unit>
+      <trans-unit id="Admin property boost">
+        <source xml:space="preserve">Admin property boost</source>
+      </trans-unit>
+      <trans-unit id="{0} It {1}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> It <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="{0}: can pay for {1} of {2}">
+        <source xml:space="preserve"><ph id="0">{0}</ph>: can pay for <ph id="1">{1}</ph> of <ph id="2">{2}</ph></source>
+      </trans-unit>
+      <trans-unit id="low funds">
+        <source xml:space="preserve">low funds</source>
+      </trans-unit>
+      <trans-unit id="very low funds">
+        <source xml:space="preserve">very low funds</source>
+      </trans-unit>
+      <trans-unit id="no funds">
+        <source xml:space="preserve">no funds</source>
+      </trans-unit>
+      <trans-unit id="can pay for half or more of what it wants">
+        <source xml:space="preserve">can pay for half or more of what it wants</source>
+      </trans-unit>
+      <trans-unit id="can pay for less than half of what it wants">
+        <source xml:space="preserve">can pay for less than half of what it wants</source>
+      </trans-unit>
+      <trans-unit id="can pay for less than a tenth of what it wants">
+        <source xml:space="preserve">can pay for less than a tenth of what it wants</source>
+      </trans-unit>
+      <trans-unit id="can't pay for a single one">
+        <source xml:space="preserve">can't pay for a single one</source>
+      </trans-unit>
+      <trans-unit id="The bank account of {0} wasn't copied because {1}. {2}">
+        <source xml:space="preserve">The bank account of <ph id="0">{0}</ph> wasn't copied because <ph id="1">{1}</ph>. <ph id="2">{2}</ph></source>
+      </trans-unit>
+      <trans-unit id="Copied pickup bounty settings.">
+        <source xml:space="preserve">Copied pickup bounty settings.</source>
+      </trans-unit>
+      <trans-unit id="This will replace the pickup bounty of {0} and all its item prices.">
+        <source xml:space="preserve">This will replace the pickup bounty of <ph id="0">{0}</ph> and all its item prices.</source>
+      </trans-unit>
+      <trans-unit id="This will replace the pickup bounty of {0}.">
+        <source xml:space="preserve">This will replace the pickup bounty of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="you can't use it">
+        <source xml:space="preserve">you can't use it</source>
+      </trans-unit>
+      <trans-unit id="the owners of {0} can't use it">
+        <source xml:space="preserve">the owners of <ph id="0">{0}</ph> can't use it</source>
+      </trans-unit>
+      <trans-unit id="{0} keeps its own.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> keeps its own.</source>
+      </trans-unit>
+      <trans-unit id="{0} has no bank account set.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> has no bank account set.</source>
+      </trans-unit>
+      <trans-unit id="Load paths">
+        <source xml:space="preserve">Load paths</source>
+      </trans-unit>
+      <trans-unit id="Vertical and horizontal">
+        <source xml:space="preserve">Vertical and horizontal</source>
+      </trans-unit>
+      <trans-unit id="Integrity numbers">
+        <source xml:space="preserve">Integrity numbers</source>
+      </trans-unit>
+      <trans-unit id="Collapse warnings">
+        <source xml:space="preserve">Collapse warnings</source>
+      </trans-unit>
+      <trans-unit id="Message and overlay">
+        <source xml:space="preserve">Message and overlay</source>
+      </trans-unit>
+      <trans-unit id="Cracking block signs">
+        <source xml:space="preserve">Cracking block signs</source>
+      </trans-unit>
+      <trans-unit id="Deconstruct {0}">
+        <source xml:space="preserve">Deconstruct <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Deconstruct {0} and {1}">
+        <source xml:space="preserve">Deconstruct <ph id="0">{0}</ph> and <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="block">
+        <source xml:space="preserve">block</source>
+      </trans-unit>
+      <trans-unit id="Saving terrain images">
+        <source xml:space="preserve">Saving terrain images</source>
+      </trans-unit>
+      <trans-unit id="Roots: needs {0} blocks of natural ground once grown, finds {1}.">
+        <source xml:space="preserve">Roots: needs <ph id="0">{0}</ph> blocks of natural ground once grown, finds <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Roots: hold {0} blocks of natural ground.">
+        <source xml:space="preserve">Roots: hold <ph id="0">{0}</ph> blocks of natural ground.</source>
+      </trans-unit>
+      <trans-unit id="Growth blocked: not enough natural ground for its roots ({0}/{1}).">
+        <source xml:space="preserve">Growth blocked: not enough natural ground for its roots (<ph id="0">{0}</ph>/<ph id="1">{1}</ph>).</source>
+      </trans-unit>
+      <trans-unit id="Without more natural ground under it, it won't grow past {0}.">
+        <source xml:space="preserve">Without more natural ground under it, it won't grow past <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Maturity:{0}">
+        <source xml:space="preserve">Maturity:<ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Can't claim here, {0} doesn't allow embassies.">
+        <source xml:space="preserve">Can't claim here, <ph id="0">{0}</ph> doesn't allow embassies.</source>
+      </trans-unit>
+      <trans-unit id="Can't claim here, it's the land of {0}: an exclave can't take land from a child settlement.">
+        <source xml:space="preserve">Can't claim here, it's the land of <ph id="0">{0}</ph>: an exclave can't take land from a child settlement.</source>
+      </trans-unit>
+      <trans-unit id="Can't place an exclave within the influence of {0}, use a {1} instead.">
+        <source xml:space="preserve">Can't place an exclave within the influence of <ph id="0">{0}</ph>, use a <ph id="1">{1}</ph> instead.</source>
+      </trans-unit>
+      <trans-unit id="This plot is not influenced by any settlement, an exclave of {0} can claim it.">
+        <source xml:space="preserve">This plot is not influenced by any settlement, an exclave of <ph id="0">{0}</ph> can claim it.</source>
+      </trans-unit>
+      <trans-unit id="This plot is influenced by {0} itself, its exclave can grow here.">
+        <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph> itself, its exclave can grow here.</source>
+      </trans-unit>
+      <trans-unit id="This plot is influenced by {0}, a parent of {1}: its exclave can claim here.">
+        <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph>, a parent of <ph id="1">{1}</ph>: its exclave can claim here.</source>
+      </trans-unit>
+      <trans-unit id="{0} allows embassies, an exclave of {1} can claim here.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> allows embassies, an exclave of <ph id="1">{1}</ph> can claim here.</source>
+      </trans-unit>
+      <trans-unit id="Paint Patterns">
+        <source xml:space="preserve">Paint Patterns</source>
+      </trans-unit>
+      <trans-unit id="Paint Textures">
+        <source xml:space="preserve">Paint Textures</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] active ({0}{1}, seconds before collapse: disconnected {2}, constructed {3}, natural {4}; blocks break: disconnected {5}, constructed {6}; SecondsBetweenCollapseLayers={7}, MaxBlocksPerCheck={8}, TickMs={9}).">
+        <source xml:space="preserve">[StructuralIntegrity] active (<ph id="0">{0}</ph><ph id="1">{1}</ph>, seconds before collapse: disconnected <ph id="2">{2}</ph>, constructed <ph id="3">{3}</ph>, natural <ph id="4">{4}</ph>; blocks break: disconnected <ph id="5">{5}</ph>, constructed <ph id="6">{6}</ph>; SecondsBetweenCollapseLayers=<ph id="7">{7}</ph>, MaxBlocksPerCheck=<ph id="8">{8}</ph>, TickMs=<ph id="9">{9}</ph>).</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] previewing a change failed: {0}">
+        <source xml:space="preserve">[StructuralIntegrity] previewing a change failed: <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Form gallery taken down (the stone pad stays).">
+        <source xml:space="preserve">Form gallery taken down (the stone pad stays).</source>
+      </trans-unit>
+      <trans-unit id="Write what every construction in a cube around you carries to Logs/StructuralDump.csv, to study a building.">
+        <source xml:space="preserve">Write what every construction in a cube around you carries to Logs/StructuralDump.csv, to study a building.</source>
+      </trans-unit>
+      <trans-unit id="Build the reference buildings in front of you (toward +x and +z) on a stone pad, each with the best materials of the tier (1 to 5): every material at its limits (Limits), and the shapes those materials hold. Nothing that should fall and no area with the rules off, so anything falling is a bug. Filter by group or name; #number builds that one whatever it does, the cases one past the limit included.">
+        <source xml:space="preserve">Build the reference buildings in front of you (toward +x and +z) on a stone pad, each with the best materials of the tier (1 to 5): every material at its limits (Limits), and the shapes those materials hold. Nothing that should fall and no area with the rules off, so anything falling is a bug. Filter by group or name; #number builds that one whatever it does, the cases one past the limit included.</source>
+      </trans-unit>
+      <trans-unit id="Lay the block forms in front of you (toward +x and +z), each with its four turns and cubes joined through every face it leaves open, every rule on, and report what fell: a face closed by mistake. No filter: the forms closing a face; 'all': every form; else part of a form's name.">
+        <source xml:space="preserve">Lay the block forms in front of you (toward +x and +z), each with its four turns and cubes joined through every face it leaves open, every rule on, and report what fell: a face closed by mistake. No filter: the forms closing a face; 'all': every form; else part of a form's name.</source>
+      </trans-unit>
+      <trans-unit id="Take down the form gallery (the stone pad stays).">
+        <source xml:space="preserve">Take down the form gallery (the stone pad stays).</source>
+      </trans-unit>
+      <trans-unit id="[StructuralIntegrity] no rules set on this world: Informational preset applied.">
+        <source xml:space="preserve">[StructuralIntegrity] no rules set on this world: Informational preset applied.</source>
+      </trans-unit>
+      <trans-unit id="Does not rest on the {0} under it, which would not hold: its weight goes by the {1} beside it.">
+        <source xml:space="preserve">Does not rest on the <ph id="0">{0}</ph> under it, which would not hold: its weight goes by the <ph id="1">{1}</ph> beside it.</source>
+      </trans-unit>
+      <trans-unit id="Does not rest on the weaker {0} under it: its weight goes by the {1} beside it.">
+        <source xml:space="preserve">Does not rest on the weaker <ph id="0">{0}</ph> under it: its weight goes by the <ph id="1">{1}</ph> beside it.</source>
+      </trans-unit>
+      <trans-unit id="Carries nothing of the {0} over it: it would not hold it.">
+        <source xml:space="preserve">Carries nothing of the <ph id="0">{0}</ph> over it: it would not hold it.</source>
+      </trans-unit>
+      <trans-unit id="Carries nothing of the {0} over it, which goes by its own material.">
+        <source xml:space="preserve">Carries nothing of the <ph id="0">{0}</ph> over it, which goes by its own material.</source>
+      </trans-unit>
+      <trans-unit id="{0}. Falls in {1}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph>. Falls in <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="{0} sides">
+        <source xml:space="preserve"><ph id="0">{0}</ph> sides</source>
+      </trans-unit>
+      <trans-unit id="Holds nothing through its {0}">
+        <source xml:space="preserve">Holds nothing through its <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0}: {1} / {2} = {3}">
+        <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> / <ph id="2">{2}</ph> = <ph id="3">{3}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} {1} {2}{3}, {4}: {5} x {6} = {7}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph><ph id="3">{3}</ph>, <ph id="4">{4}</ph>: <ph id="5">{5}</ph> x <ph id="6">{6}</ph> = <ph id="7">{7}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} {1} {2}{3}: {4} x {5} = {6}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph><ph id="3">{3}</ph>: <ph id="4">{4}</ph> x <ph id="5">{5}</ph> = <ph id="6">{6}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} {1}: {2} x {3} = {4}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph>: <ph id="2">{2}</ph> x <ph id="3">{3}</ph> = <ph id="4">{4}</ph></source>
+      </trans-unit>
+      <trans-unit id="Structural weight">
+        <source xml:space="preserve">Structural weight</source>
+      </trans-unit>
+      <trans-unit id="Nothing holds it up.">
+        <source xml:space="preserve">Nothing holds it up.</source>
+      </trans-unit>
+      <trans-unit id="Disabled: held by broken blocks">
+        <source xml:space="preserve">Disabled: held by broken blocks</source>
+      </trans-unit>
+      <trans-unit id="Broken: cut off from the ground">
+        <source xml:space="preserve">Broken: cut off from the ground</source>
+      </trans-unit>
+      <trans-unit id="Broken: too much weight">
+        <source xml:space="preserve">Broken: too much weight</source>
+      </trans-unit>
+      <trans-unit id="Broken: too much rock on it">
+        <source xml:space="preserve">Broken: too much rock on it</source>
+      </trans-unit>
+      <trans-unit id="Broken: the ground gave way">
+        <source xml:space="preserve">Broken: the ground gave way</source>
+      </trans-unit>
+      <trans-unit id="Broken: too far from a support">
+        <source xml:space="preserve">Broken: too far from a support</source>
+      </trans-unit>
+      <trans-unit id="Would not hold.">
+        <source xml:space="preserve">Would not hold.</source>
+      </trans-unit>
+      <trans-unit id="Own weight">
+        <source xml:space="preserve">Own weight</source>
+      </trans-unit>
+      <trans-unit id="floats in water">
+        <source xml:space="preserve">floats in water</source>
+      </trans-unit>
+      <trans-unit id="No form bonus">
+        <source xml:space="preserve">No form bonus</source>
+      </trans-unit>
+      <trans-unit id="top">
+        <source xml:space="preserve">top</source>
+      </trans-unit>
+      <trans-unit id="bottom">
+        <source xml:space="preserve">bottom</source>
+      </trans-unit>
+      <trans-unit id="one side">
+        <source xml:space="preserve">one side</source>
+      </trans-unit>
+      <trans-unit id="Structural integrity">
+        <source xml:space="preserve">Structural integrity</source>
+      </trans-unit>
+      <trans-unit id="Vertical load">
+        <source xml:space="preserve">Vertical load</source>
+      </trans-unit>
+      <trans-unit id="Horizontal load">
+        <source xml:space="preserve">Horizontal load</source>
+      </trans-unit>
+      <trans-unit id="Weight on it">
+        <source xml:space="preserve">Weight on it</source>
+      </trans-unit>
+      <trans-unit id="Including the rock it holds up">
+        <source xml:space="preserve">Including the rock it holds up</source>
+      </trans-unit>
+      <trans-unit id="Including stored items">
+        <source xml:space="preserve">Including stored items</source>
+      </trans-unit>
+      <trans-unit id="A full block of its material weighs">
+        <source xml:space="preserve">A full block of its material weighs</source>
+      </trans-unit>
+      <trans-unit id="It supports">
+        <source xml:space="preserve">It supports</source>
+      </trans-unit>
+      <trans-unit id="of them">
+        <source xml:space="preserve">of them</source>
+      </trans-unit>
+      <trans-unit id="and itself">
+        <source xml:space="preserve">and itself</source>
+      </trans-unit>
+      <trans-unit id="Weight it holds out">
+        <source xml:space="preserve">Weight it holds out</source>
+      </trans-unit>
+      <trans-unit id="It holds out">
+        <source xml:space="preserve">It holds out</source>
+      </trans-unit>
+      <trans-unit id="blocks stacked">
+        <source xml:space="preserve">blocks stacked</source>
+      </trans-unit>
+      <trans-unit id="Can't reset {0} for {1}, it can't be abandoned.">
+        <source xml:space="preserve">Can't reset <ph id="0">{0}</ph> for <ph id="1">{1}</ph>, it can't be abandoned.</source>
+      </trans-unit>
+      <trans-unit id="{0} has removed your specialty {1}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> has removed your specialty <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="Can't remove {0} from {1}, it can't be abandoned.">
+        <source xml:space="preserve">Can't remove <ph id="0">{0}</ph> from <ph id="1">{1}</ph>, it can't be abandoned.</source>
+      </trans-unit>
+      <trans-unit id="As the culture of {0} grows, more property can be claimed.">
+        <source xml:space="preserve">As the culture of <ph id="0">{0}</ph> grows, more property can be claimed.</source>
+      </trans-unit>
+      <trans-unit id="Culture: {0}">
+        <source xml:space="preserve">Culture: <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Culture dropped: stakes and papers follow on {0} if it has not risen back.">
+        <source xml:space="preserve">Culture dropped: stakes and papers follow on <ph id="0">{0}</ph> if it has not risen back.</source>
+      </trans-unit>
+      <trans-unit id="Citizens: {0}">
+        <source xml:space="preserve">Citizens: <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="{0} per point of culture and {1} per citizen: {2} ({3} spawned)">
+        <source xml:space="preserve"><ph id="0">{0}</ph> per point of culture and <ph id="1">{1}</ph> per citizen: <ph id="2">{2}</ph> (<ph id="3">{3}</ph> spawned)</source>
+      </trans-unit>
+      <trans-unit id="{0} per point of culture: {1} ({2} spawned)">
+        <source xml:space="preserve"><ph id="0">{0}</ph> per point of culture: <ph id="1">{1}</ph> (<ph id="2">{2}</ph> spawned)</source>
+      </trans-unit>
+      <trans-unit id="Exclave stakes claim land outside the influence of {0}, in the wilderness or in settlements that allow embassies. They grow with support claim papers, which also support homesteads outside any settlement.">
+        <source xml:space="preserve">Exclave stakes claim land outside the influence of <ph id="0">{0}</ph>, in the wilderness or in settlements that allow embassies. They grow with support claim papers, which also support homesteads outside any settlement.</source>
+      </trans-unit>
+      <trans-unit id="Can't claim plot, the settlement of this exclave is missing.">
+        <source xml:space="preserve">Can't claim plot, the settlement of this exclave is missing.</source>
+      </trans-unit>
+      <trans-unit id="Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before {0}.">
+        <source xml:space="preserve">Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Raise the culture of the settlement.">
+        <source xml:space="preserve">Raise the culture of the settlement.</source>
+      </trans-unit>
+      <trans-unit id="Welcome more citizens in the settlement.">
+        <source xml:space="preserve">Welcome more citizens in the settlement.</source>
+      </trans-unit>
+      <trans-unit id="Removed {0} from {1} because {2} now has a culture of {3} and {4} citizens.">
+        <source xml:space="preserve">Removed <ph id="0">{0}</ph> from <ph id="1">{1}</ph> because <ph id="2">{2}</ph> now has a culture of <ph id="3">{3}</ph> and <ph id="4">{4}</ph> citizens.</source>
+      </trans-unit>
+      <trans-unit id="Removed {0} from {1} because the culture of {2} dropped to {3}.">
+        <source xml:space="preserve">Removed <ph id="0">{0}</ph> from <ph id="1">{1}</ph> because the culture of <ph id="2">{2}</ph> dropped to <ph id="3">{3}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="{0} now has a culture of {1} and {2} citizens: {3} have been added to {4}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> now has a culture of <ph id="1">{1}</ph> and <ph id="2">{2}</ph> citizens: <ph id="3">{3}</ph> have been added to <ph id="4">{4}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="The culture of {0} rose to {1}: {2} have been added to {3}.">
+        <source xml:space="preserve">The culture of <ph id="0">{0}</ph> rose to <ph id="1">{1}</ph>: <ph id="2">{2}</ph> have been added to <ph id="3">{3}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="To keep them, return {0} to {1}, or raise the culture of the settlement.">
+        <source xml:space="preserve">To keep them, return <ph id="0">{0}</ph> to <ph id="1">{1}</ph>, or raise the culture of the settlement.</source>
+      </trans-unit>
+      <trans-unit id="{0} had a property crisis (not enough culture to support the claimed land)">
+        <source xml:space="preserve"><ph id="0">{0}</ph> had a property crisis (not enough culture to support the claimed land)</source>
+      </trans-unit>
+      <trans-unit id="Exclave Stakes">
+        <source xml:space="preserve">Exclave Stakes</source>
+      </trans-unit>
+      <trans-unit id="{0} of influence, reaching {1}m from the center.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> of influence, reaching <ph id="1">{1}</ph>m from the center.</source>
+      </trans-unit>
+      <trans-unit id="It also stops at the boundary of {0}.">
+        <source xml:space="preserve">It also stops at the boundary of <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="The boundary hides {0}, so the influence reaches further elsewhere, up to {1}m from the center.">
+        <source xml:space="preserve">The boundary hides <ph id="0">{0}</ph>, so the influence reaches further elsewhere, up to <ph id="1">{1}</ph>m from the center.</source>
+      </trans-unit>
+      <trans-unit id="In total, {0} of influence are lost, as the influence cannot reach beyond {1}m.">
+        <source xml:space="preserve">In total, <ph id="0">{0}</ph> of influence are lost, as the influence cannot reach beyond <ph id="1">{1}</ph>m.</source>
+      </trans-unit>
+      <trans-unit id="{0} influence, plus {1} per point of culture{2}.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> influence, plus <ph id="1">{1}</ph> per point of culture<ph id="2">{2}</ph>.</source>
+      </trans-unit>
+      <trans-unit id=", up to {0}">
+        <source xml:space="preserve">, up to <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Room disabled: at least one of its blocks is broken, at {0}.">
+        <source xml:space="preserve">Room disabled: at least one of its blocks is broken, at <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="{0} Room disabled: at least one of its blocks is broken, at {1}">
+        <source xml:space="preserve"><ph id="0">{0}</ph> Room disabled: at least one of its blocks is broken, at <ph id="1">{1}</ph></source>
+      </trans-unit>
+      <trans-unit id="No deed at current location.">
+        <source xml:space="preserve">No deed at current location.</source>
+      </trans-unit>
+      <trans-unit id="Unclaimed this plot from {0}.">
+        <source xml:space="preserve">Unclaimed this plot from <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Fluid network raised: {0} shaped pipes, {1} ports left unconnected, {2} ingredients no storage had room for.">
+        <source xml:space="preserve">Fluid network raised: <ph id="0">{0}</ph> shaped pipes, <ph id="1">{1}</ph> ports left unconnected, <ph id="2">{2}</ph> ingredients no storage had room for.</source>
+      </trans-unit>
+      <trans-unit id="No open water deep and wide enough for the fluid network around here.">
+        <source xml:space="preserve">No open water deep and wide enough for the fluid network around here.</source>
+      </trans-unit>
+      <trans-unit id="Raises an island on the open water nearest to you, with a working fluid network laid in shaped pipes: pumps, water filter, desalinator, blast furnace, laboratory and waste filters. Takes you there.">
+        <source xml:space="preserve">Raises an island on the open water nearest to you, with a working fluid network laid in shaped pipes: pumps, water filter, desalinator, blast furnace, laboratory and waste filters. Takes you there.</source>
+      </trans-unit>
+      <trans-unit id="Solid">
+        <source xml:space="preserve">Solid</source>
+      </trans-unit>
+      <trans-unit id="Can't interact with this vehicle while it's secured on the {0}.">
+        <source xml:space="preserve">Can't interact with this vehicle while it's secured on the <ph id="0">{0}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Not everything in this bag fits your inventory: open it to take part of it.">
+        <source xml:space="preserve">Not everything in this bag fits your inventory: open it to take part of it.</source>
+      </trans-unit>
+      <trans-unit id="Only support claim papers of {0} can be used on {1}.">
+        <source xml:space="preserve">Only support claim papers of <ph id="0">{0}</ph> can be used on <ph id="1">{1}</ph>.</source>
+      </trans-unit>
+      <trans-unit id="Homestead Support claim papers can only be used on a {0} or an exclave stake.">
+        <source xml:space="preserve">Homestead Support claim papers can only be used on a <ph id="0">{0}</ph> or an exclave stake.</source>
+      </trans-unit>
+      <trans-unit id="Exclaves grow with {0} items, not regular claim papers.">
+        <source xml:space="preserve">Exclaves grow with <ph id="0">{0}</ph> items, not regular claim papers.</source>
+      </trans-unit>
+      <trans-unit id="Carry a building material and select a shape to replace this block with.">
+        <source xml:space="preserve">Carry a building material and select a shape to replace this block with.</source>
+      </trans-unit>
+      <trans-unit id="The block is already made of this material. Use Change Shape with empty hands to reshape it.">
+        <source xml:space="preserve">The block is already made of this material. Use Change Shape with empty hands to reshape it.</source>
+      </trans-unit>
+      <trans-unit id="Remove the routed pipe before replacing this block.">
+        <source xml:space="preserve">Remove the routed pipe before replacing this block.</source>
+      </trans-unit>
+      <trans-unit id="Can't replace a block within another world object.">
+        <source xml:space="preserve">Can't replace a block within another world object.</source>
+      </trans-unit>
+      <trans-unit id="The carried material is missing.">
+        <source xml:space="preserve">The carried material is missing.</source>
+      </trans-unit>
+      <trans-unit id="any shade of {0}">
+        <source xml:space="preserve">any shade of <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="ObjectExplosion.WorldObjectItem">
+        <source xml:space="preserve">ObjectExplosion.WorldObjectItem</source>
+      </trans-unit>
+      <trans-unit id="ObjectExplosion.IsVehicle">
+        <source xml:space="preserve">ObjectExplosion.IsVehicle</source>
+      </trans-unit>
+      <trans-unit id="ExplodeObject.WorldObjectItem">
+        <source xml:space="preserve">ExplodeObject.WorldObjectItem</source>
+      </trans-unit>
+      <trans-unit id="Triggers laws on settlements influencing the location of the block.">
+        <source xml:space="preserve">Triggers laws on settlements influencing the location of the block.</source>
+      </trans-unit>
+      <trans-unit id="Triggers laws on settlements influencing the location of the object.">
+        <source xml:space="preserve">Triggers laws on settlements influencing the location of the object.</source>
+      </trans-unit>
+      <trans-unit id="Triggers laws on settlements influencing the flagpole.">
+        <source xml:space="preserve">Triggers laws on settlements influencing the flagpole.</source>
+      </trans-unit>
+      <trans-unit id="Triggers laws on settlements influencing the marker.">
+        <source xml:space="preserve">Triggers laws on settlements influencing the marker.</source>
+      </trans-unit>
+      <trans-unit id="{0} rests on this block and would fall. Pick it up first, or allow it in your gameplay settings.">
+        <source xml:space="preserve"><ph id="0">{0}</ph> rests on this block and would fall. Pick it up first, or allow it in your gameplay settings.</source>
+      </trans-unit>
+      <trans-unit id="Set the percent of a destroyed atmosphere.">
+        <source xml:space="preserve">Set the percent of a destroyed atmosphere.</source>
+      </trans-unit>
+      <trans-unit id="Not enough space to drop the block here.">
+        <source xml:space="preserve">Not enough space to drop the block here.</source>
+      </trans-unit>
+      <trans-unit id="This {0} carcass is polluted and unusable.">
+        <source xml:space="preserve">This <ph id="0">{0}</ph> carcass is polluted and unusable.</source>
+      </trans-unit>
+      <trans-unit id="Server is ready, accepting player connections on {0}">
+        <source xml:space="preserve">Server is ready, accepting player connections on <ph id="0">{0}</ph></source>
+      </trans-unit>
+      <trans-unit id="Tilt Scoop">
+        <source xml:space="preserve">Tilt Scoop</source>
+      </trans-unit>
+      <trans-unit id="Dig On/Off">
+        <source xml:space="preserve">Dig On/Off</source>
+      </trans-unit>
+      <trans-unit id="Allow removing blocks that hold an object">
+        <source xml:space="preserve">Allow removing blocks that hold an object</source>
+      </trans-unit>
+      <trans-unit id="Blocks holding up a chest, a table or any other object can be removed; the object then falls into a garbage bag. When off, removing such a block is refused.">
+        <source xml:space="preserve">Blocks holding up a chest, a table or any other object can be removed; the object then falls into a garbage bag. When off, removing such a block is refused.</source>
+      </trans-unit>
+      <trans-unit id="Build Fill&#10;">
+        <source xml:space="preserve">Build Fill
+</source>
+      </trans-unit>
+      <trans-unit id="- Whole block">
+        <source xml:space="preserve">- Whole block</source>
+      </trans-unit>
+      <trans-unit id="- Face">
+        <source xml:space="preserve">- Face</source>
+      </trans-unit>
+      <trans-unit id="Structural Integrity Preset:">
+        <source xml:space="preserve">Structural Integrity Preset:</source>
+      </trans-unit>
+      <trans-unit id="Structural Integrity Preset">
+        <source xml:space="preserve">Structural Integrity Preset</source>
+      </trans-unit>
+      <trans-unit id="How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.">
+        <source xml:space="preserve">How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.</source>
+      </trans-unit>
+      <trans-unit id="Dig / Take / Deconstruct">
+        <source xml:space="preserve">Dig / Take / Deconstruct</source>
+      </trans-unit>
+      <trans-unit id="Build / Put / Dump">
+        <source xml:space="preserve">Build / Put / Dump</source>
+      </trans-unit>
+      <trans-unit id="Boom Up/Down">
+        <source xml:space="preserve">Boom Up/Down</source>
+      </trans-unit>
+      <trans-unit id="Tool Controls">
+        <source xml:space="preserve">Tool Controls</source>
       </trans-unit>
     </body>
   </file>
