@@ -2875,14 +2875,14 @@ Note that the type of settlement matters: a settlement can only annex other sett
       </trans-unit>
       <trans-unit id="383" xml:space="preserve">
         <source xml:space="preserve">
-    The value of the dinner party can be increased by following these guidelines:
-    - More guests. The more guests involved in the party, the higher the potential bonus.
-    - Attendees from multiple settlements. Dining with citizens not in a settlement, or all from a single settlement, will generate little culture. To get a significant Dinner Party bonus, you need to have citizens from multiple settlements attending.
-    - Average Nutrition. The average nutrient value of the food will be converted to culture points via a multiplier (below).
-    - Tastier food. The value of each course is determined by the individual taste bonuses that a citizen has, the tastier they find the food the larger the bonus.
-    - Nicer venue. The property value of the deed on which the dinner party is held will determine the maximum bonus.
+    Each guest brings the nutrition of what they ate, weighted by how much they liked it.  The value of the dinner party can be increased by following these guidelines:
+    - More guests. Every guest adds to the party.
+    - Guests from many towns. Guests are grouped by the town they are a Citizen of: a town's guests count in full up to a threshold, then only the square root of what exceeds it.  A party among the Citizens of one town is held back; invite guests from many towns.  Guests without a town always count in full.
+    - Better food. The average nutrient value of each course is converted to culture via a multiplier (below).
+    - Tastier food. The tastier a guest finds a course, the more it is worth.
+    - Cultural venue. A dinner party held in a home counts half as much as one held on a 'Cultural' property.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     遵循以下指南，可提升晚宴的价值：
     - 宾客越多。参与聚会的宾客越多，潜在的奖励就越高。
     - 来自多个定居点的参与者。与非定居点的市民或来自同一定居点的所有市民一起用餐，产生的文化值很少。要想获得显著的晚宴派对加成，你需要有来自多个定居点的市民参加。
@@ -2898,10 +2898,9 @@ Note that the type of settlement matters: a settlement can only annex other sett
       <trans-unit id="385" xml:space="preserve">
         <source xml:space="preserve">
  - Personal Nutrition Bonus Your nutrition multiplier will be increased based on the dinner parties you've recently attended.
- - Settlement Culture Bonus The settlement will gain total culture based on the dinner parties hosted on settlement property.
- - Settlement Influence Bonus If hosted on a 'Cultural' property type, the culture value of the dinner party will be added to the overall culture value, and therefore increase its influence.
+ - Settlement Culture Dinner parties held on any property of a settlement count in the Activity of its culture.
 </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
  - 个人营养加成 根据你最近参加的晚宴次数，你的营养加成将会增加。
  - 聚落文化加成 聚落将根据在聚落建筑上举办的晚宴获得总文化值。
  - 聚落影响力加成 如果在“文化”类型的建筑上举办，晚宴的文化值将计入整体文化值，从而提升其影响力。
@@ -3005,19 +3004,27 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
       </trans-unit>
       <trans-unit id="417" xml:space="preserve">
         <source xml:space="preserve">
-    Culture is created by Citizens by creating creative works, discovering historical artifacts (coming soon), hosting events and festivals (coming soon), and founding settlements.  Culture is always assigned to a settlement, and the more Culture a settlement has, the farther its {Influence} will reach.
+    Culture is always assigned to a settlement: the more Culture a settlement has, the farther its {Influence} reaches and the more Claim Stakes and Claim Papers it provides.  A settlement's culture stands on three sources:
+    - Citizens: the culture of its Citizens, earned from the reputation other players give them.
+    - Buildings: its cultural properties, which display works of art, and its inhabited homes.
+    - Activity: players spending time and shopping in the settlement, and the dinner parties held on its properties.
+    Each source counts in full up to the balance level, the average of the two weakest sources, then only the square root of what exceeds it, so a settlement grows fastest when its three sources are even.  A country or federation adds the sources of its members to its own, source by source, and balances them again at its level.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     文化由市民通过创作创意作品、发现历史文物（即将推出）、举办活动和节日（即将推出）以及建立定居点来创造。  文化始终与定居点相关联，定居点的文化越丰富，其{影响力}的范围就越广。
   </target>
       </trans-unit>
       <trans-unit id="418" xml:space="preserve">
-        <source xml:space="preserve">Culture from Settlement Foundation</source>
-        <target xml:space="preserve" state="translated">聚落基础文化</target>
+        <source xml:space="preserve">Counting Support</source>
+        <target xml:space="preserve" state="needs-translation">聚落基础文化</target>
       </trans-unit>
       <trans-unit id="419" xml:space="preserve">
-        <source xml:space="preserve">A founded settlement will generate a default amount of culture for its property, this amount is constant and gives a baseline level of influence.  To expand it further and from other properties, other sources must be used.</source>
-        <target xml:space="preserve" state="translated">一个已建立的聚落会为其领地生成一个默认的文化值，该值是固定的，并提供了一个基础的影响力水平。  若要进一步扩展该聚落，并从其他领地扩展，则必须使用其他来源。</target>
+        <source xml:space="preserve">
+    Reputation, dinner guests and visitors are all counted the same way.  Each player counts the square root of the points they gave, so many supporters are worth more than one generous one.  Supporters are then grouped by the settlement they are a Citizen of: a settlement counts in full up to a threshold, the sum of the square roots of every settlement's support, and only the square root of what exceeds it.  Support spread over many settlements counts the most, and supporters without a settlement always count in full.
+
+    Each inhabited home brings a share of its housing value as culture.  Once a day, a player spending some time in a settlement brings it a share of their own culture, and buying something there brings another share, with or without the visit; each fades over the following days.  The Cultural Settings below give every share and duration of this server.
+  </source>
+        <target xml:space="preserve" state="needs-translation">一个已建立的聚落会为其领地生成一个默认的文化值，该值是固定的，并提供了一个基础的影响力水平。  若要进一步扩展该聚落，并从其他领地扩展，则必须使用其他来源。</target>
       </trans-unit>
       <trans-unit id="420" xml:space="preserve">
         <source xml:space="preserve">Culture from Works of Art</source>
@@ -3025,11 +3032,13 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
       </trans-unit>
       <trans-unit id="421" xml:space="preserve">
         <source xml:space="preserve">
-    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on the wall to give Culture points to the property. The amount of culture depends on the reputation of both the picture and artist, and viewers will be prompted to rate the images they view to give them additional reputation. As these values go up, more culture is generated, up to a limit.  The culture bonus from Citizens in the same settlement, however, is reduced by 90%, so that the majority of value comes from other Citizens of other settlements spreading the reputation of the work. This makes it advantageous to gain reputation in a given settlement, but then sell or transfer it to another settlement, where it will have much more value due to originating from a different place.
+    When Citizens use an {EaselItem} a {HandheldCameraItem} or {TripodCameraItem} to create a picture, these pictures can be displayed in a frame on a cultural property.  A picture is worth the support its reputation gathered, plus a share of its artist's own culture, and at most a multiple of the artist's culture.  Artists with the Master Artist talent create pictures worth more.
 
-    Within a single gallery, there is diminishing returns for displaying pictures from the same artist on the property as a whole.  To avoid this, you can show a collection from many artists instead.
+    A cultural property counts its works room by room.  The art of a room is capped by the tier of the room, decoration, seating and lighting add a bonus, painted walls add more, and ground pollution lowers it like it lowers housing value.  Each further room of the property counts half as much as the one before, and each further work by the same artist on the property counts half as much as the previous one, so show a collection from many artists.  Works displayed outside are capped by the number of plots.  The reputation of the property itself (its architecture) adds culture per point, at most half of what its rooms and outdoors make.  A cultural property without works of art gives no culture.
+
+    In a home, a picture is a furnishing worth a share of its culture.  The architecture of a home adds the same culture per point to its housing value, at most a quarter of it.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     当市民使用{画架物品}、{手持相机物品}或{三脚架相机物品}创作图片时，这些图片可以装在画框中挂在墙上，为该物业增加文化点数。文化点数的多少取决于图片和艺术家的声誉，系统会提示观众对他们所查看的图片进行评分，以增加图片的声誉。随着这些数值的上升，会产生更多的文化点数，但有一个上限。  然而，来自同一聚落市民的文化点数加成会减少90%，因此，大部分价值来自其他聚落市民传播作品的声誉。这使得在特定聚落中获得声誉变得有利可图，但随后可以将其出售或转移到另一个聚落，由于来源不同，其价值会大幅增加。
 
     在单个画廊内，若将同一艺术家的作品整体展出，收益会逐渐递减。  为避免这种情况，你可以选择展出多位艺术家的作品集。
@@ -3179,20 +3188,18 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
       </trans-unit>
       <trans-unit id="439" xml:space="preserve">
         <source xml:space="preserve">
-    A Property Crisis occurs when the number of Citizens in a settlement reduces such that there aren't enough Citizens to support the number of Claim Stakes and Claim Papers in use.
-    
-    Because settlements spawn Claim Stakes and Papers when Citizens join, and despawn them when they leave, it is possible for Citizens to leave and generate a property crisis when there aren't any available Stakes or Papers to despawn on the Settlement Foundation object.  When this happens, a timer will start, by the end of which Citizens must return the needed number of Stakes and Papers to the Settlement Foundation, unclaiming or collecting them however they can.  When Stakes and Claims are placed into a Settlement Foundation during a property crisis, they will be immediately de-spawned, and if the defecit is met, the crisis will end immediately.
+    A Property Crisis occurs when the {Culture} of a settlement drops such that it no longer supports the number of Claim Stakes and Claim Papers in use.
+
+    Because settlements spawn Claim Stakes and Papers as their culture grows, and despawn them when it drops, a loss of culture can generate a property crisis when there aren't any available Stakes or Papers to despawn on the Settlement Foundation object.  When this happens, a timer will start, by the end of which Citizens must return the needed number of Stakes and Papers to the Settlement Foundation, unclaiming or collecting them however they can.  When Stakes and Claims are placed into a Settlement Foundation during a property crisis, they will be immediately de-spawned, and if the defecit is met, the crisis will end immediately.
 
     If Citizens are unable or unwilling to return the needed Stakes and Papers before the timer expires, the Stakes and Papers will be destroyed wherever they are. When a property crisis resolves, it will perform these repossessions:
     - First, claims/stakes that aren't being used (in a Citizen's backpack, say) will be destroyed.
     - Then stakes/claims that are in-use will be destroyed if the defecit is still not met.
     In both steps, claims owned by abandoned Citizens will be destroyed first.
 
-    Its very important for Settlements to manage their Citizen populations carefully to prevent a shortfall, and it is wise to hold some in reserve and not immediately use them, or to adjust when Citizens start to leave.
-
-    Citizens that enter the Abandoned {Demographic} will also stop contributing to the number of spawned Stakes and Papers, which can lead to a property crisis as well.
+    Its very important for Settlements to keep their culture up to prevent a shortfall, and it is wise to hold some Stakes and Papers in reserve and not immediately use them, or to adjust when culture starts to drop.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     当定居点中的居民数量减少到不足以支持正在使用的土地认领桩和土地认领文件数量时，就会发生地产危机。
     
     由于定居点会在市民加入时生成地权桩和地契，并在他们离开时移除这些地权桩和地契，因此当定居点基础对象上没有可移除的地权桩或地契时，市民离开可能会引发地产危机。  当这种情况发生时，会启动一个计时器，计时结束时，市民必须以任何方式归还定居点基础所需数量的地权桩和地契，无论是放弃还是收集。  在地产危机期间，如果将地权桩和地契放置在定居点基础中，它们将立即被移除，如果满足了短缺数量，危机将立即结束。
@@ -3213,13 +3220,13 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
       </trans-unit>
       <trans-unit id="441" xml:space="preserve">
         <source xml:space="preserve">
-    As more Citizens join a Settlement, more {Property} can be claimed, using Claim Stakes and Claim Papers associated with the settlement.
+    As the {Culture} of a Settlement grows, more {Property} can be claimed, using Claim Stakes and Claim Papers associated with the settlement.  Each point of culture provides Claim Papers and Claim Stakes (amounts below).  A country or federation counts the culture of its members too: the sources of each member rise to it and are balanced again at its level, so each level gets its own papers and stakes.
 
     The settlement will spawn these objects based on their level, with claim stakes of {TownClaimStakeItem}, {CountryClaimStakeItem}, {FederationClaimStakeItem} varieties.  These will claim property in the name of the settlement they are associated with, and can be powered-up with {ClaimPaperItem} to claim more plots, by placing them in the inventory of the claim stake.
 
-    If Citizens leave, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
+    If the culture drops, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
   </source>
-        <target xml:space="preserve" state="translated">
+        <target xml:space="preserve" state="needs-translation">
     随着越来越多的居民加入定居点，可以使用与定居点相关的申领权和申领文件来申领更多的{地产}。
 
     该定居点将根据这些物品的等级生成，并附带{城镇认领桩物品}、{国家认领桩物品}、{联邦认领桩物品}等类型的所有权凭证。  这些凭证将以与其关联的定居点的名义主张地产，并且可以通过将它们放入所有权凭证的库存中，使用{认领文件物品}来升级，从而主张更多的地块。
