@@ -59743,7 +59743,7 @@
       </trans-unit>
       <trans-unit id="Mining Charge" xml:space="preserve">
         <source xml:space="preserve">Mining Charge</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Frais d'exploitation minière</target>
+        <target xml:space="preserve" state="translated">Charge d'extraction minière</target>
       </trans-unit>
       <trans-unit id="A remote that is linked to Mining Charges for detonation in a safe distance." xml:space="preserve">
         <source xml:space="preserve">A remote that is linked to Mining Charges for detonation in a safe distance.</source>
@@ -71174,7 +71174,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="decon" xml:space="preserve">
         <source xml:space="preserve">decon</source>
-        <target state="needs-translation">decon</target>
+        <target state="translated">decon</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Queues decontamination of a buffer layer (soil/heavymineral/chemical) around you.">
@@ -71275,15 +71275,19 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Leftover residue from garbage sorting — compost, inert garbage and pollutants mixed together. Run it through a Residuals Sorter to separate it.">
         <source xml:space="preserve">Leftover residue from garbage sorting — compost, inert garbage and pollutants mixed together. Run it through a Residuals Sorter to separate it.</source>
+        <target state="translated">Résidus issus du tri des déchets - un mélange de compost, de matériaux inertes et de polluants. Faites-les passer dans un Trieur de Résidus pour les séparer.</target>
       </trans-unit>
       <trans-unit id="Mixed Residuals">
         <source xml:space="preserve">Mixed Residuals</source>
+        <target state="needs-translation">Résidus mélangés</target>
       </trans-unit>
       <trans-unit id="Increase your inventory size by 10kg.">
         <source xml:space="preserve">Increase your inventory size by 10kg.</source>
+        <target state="needs-translation">Augmente de 10kg le poids de votre inventaire.</target>
       </trans-unit>
       <trans-unit id="Increase your stomach capacity count by 2000 calories.">
         <source xml:space="preserve">Increase your stomach capacity count by 2000 calories.</source>
+        <target state="needs-translation">Augmente la capacité de votre estomac de 2000 calories.</target>
       </trans-unit>
       <trans-unit id="Recovered electronic scrap, requires further processing through liquid acids in order to recover minerals.">
         <source xml:space="preserve">Recovered electronic scrap, requires further processing through liquid acids in order to recover minerals.</source>
@@ -71305,6 +71309,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="This is a deprecated item that will be removed in a future update.">
         <source xml:space="preserve">This is a deprecated item that will be removed in a future update.</source>
+        <target state="translated">Cet un objet déprécié qui sera retiré dans une future mise à jour.</target>
       </trans-unit>
       <trans-unit id="Advanced Upgrade Lvl1">
         <source xml:space="preserve">Advanced Upgrade Lvl1</source>
@@ -71344,66 +71349,86 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A specialized sorting unit that processes biological waste materials, including food matter and fabrics. By analyzing material composition, it separates organic material for composting from reusable textile fibers for recovery and recycling.">
         <source xml:space="preserve">A specialized sorting unit that processes biological waste materials, including food matter and fabrics. By analyzing material composition, it separates organic material for composting from reusable textile fibers for recovery and recycling.</source>
+        <target state="needs-translation">Une unité de tri spécialisée qui traite les déchets biologiques, nourriture et tissus inclus. En analysant la composition des matériaux, il sépare les éléments organiques compostables des fibres de textile réutilisables pour récupération et recyclage.</target>
       </trans-unit>
       <trans-unit id="A bulk material sorting system designed for construction and demolition waste. Through a series of graded mesh screens, it separates mixed debris into glass fragments, ceramic waste, and stone rubble for specialized recycling.">
         <source xml:space="preserve">A bulk material sorting system designed for construction and demolition waste. Through a series of graded mesh screens, it separates mixed debris into glass fragments, ceramic waste, and stone rubble for specialized recycling.</source>
+        <target state="needs-translation">Un système de tri des matériaux volumineux provenant des débris de construction et démolition. A travers une série de différents types de filtres, il sépare les débris mélangés en morceaux de verre, débris de céramique et gravas pour un recyclage spécialisé.</target>
       </trans-unit>
       <trans-unit id="A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractioanl composition of the incoming waste, producing Mixed blocks of varies types, Bio Residue, Metal Scrap, Construction Scrap and Industrial Waste.">
         <source xml:space="preserve">A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractioanl composition of the incoming waste, producing Mixed blocks of varies types, Bio Residue, Metal Scrap, Construction Scrap and Industrial Waste.</source>
       </trans-unit>
       <trans-unit id="A multi-stage recycling system that handles complex industrial waste streams. Combining electricity separation, carbon processing, and mesh filtration, it extracts electronic waste, plastics, and hazardous pollutants into distinct categories for treatment and recovery.">
         <source xml:space="preserve">A multi-stage recycling system that handles complex industrial waste streams. Combining electricity separation, carbon processing, and mesh filtration, it extracts electronic waste, plastics, and hazardous pollutants into distinct categories for treatment and recovery.</source>
+        <target state="needs-translation">Un système de recyclage multi-niveau qui gère des flux complexes de déchets industriels. Combinant une séparation électrique, un traitement au carbone et une filtration au tamis, il extrait les déchets électroniques, les plastiques et les polluants dangereux en catégories distincts pour le traitement et la récupération.</target>
       </trans-unit>
       <trans-unit id="An advanced metal recovery system that processes mixed metallic scrap. Using a combination of magnetic separation and chemical extraction, it isolates iron, copper, and gold into individual blocks for recycling.">
         <source xml:space="preserve">An advanced metal recovery system that processes mixed metallic scrap. Using a combination of magnetic separation and chemical extraction, it isolates iron, copper, and gold into individual blocks for recycling.</source>
+        <target state="needs-translation">Un système avancé de récupération des métaux qui traite les mélanges de fragment métalliques. Utilisant une combinaison de séparation magnétique et d'extraction chimique, il isole le fer, le cuivre et l'or en blocs individuel pour les recycler.</target>
       </trans-unit>
       <trans-unit id="A plastic garbage bin.">
         <source xml:space="preserve">A plastic garbage bin.</source>
+        <target state="translated">Une poubelle en plastique.</target>
       </trans-unit>
       <trans-unit id="A basic container to put garbage into, should probably replace it when you can. Better than a stockpile but still contaminates surroundings.">
         <source xml:space="preserve">A basic container to put garbage into, should probably replace it when you can. Better than a stockpile but still contaminates surroundings.</source>
+        <target state="needs-translation">Un container à poubelle basique, devrait probablement être remplacé lorsque vous le pourrez. Meilleur qu'une réserve mais contamine toujours autour de lui.</target>
       </trans-unit>
       <trans-unit id="A specialized machine that separates mixed residuals into compost, garbage and concentrated pollutants for disposal or decontamination.">
         <source xml:space="preserve">A specialized machine that separates mixed residuals into compost, garbage and concentrated pollutants for disposal or decontamination.</source>
+        <target state="needs-translation">Une machine spécialisée qui sépare les résidus mélangés en composte, ordure et polluants concentrés pour élimination ou décontamination.</target>
       </trans-unit>
       <trans-unit id="Residual Waste Sorter">
         <source xml:space="preserve">Residual Waste Sorter</source>
+        <target state="translated">Trieur de déchets résiduels</target>
       </trans-unit>
       <trans-unit id="A classic bin for all your disposal needs.">
         <source xml:space="preserve">A classic bin for all your disposal needs.</source>
+        <target state="translated">Une poubelle classique pour tous vos besoins en matière d’élimination des déchets.</target>
       </trans-unit>
       <trans-unit id="A storage tank for liquids allowing for a more reliable buffer.">
         <source xml:space="preserve">A storage tank for liquids allowing for a more reliable buffer.</source>
+        <target state="translated">Un réservoir de stockage pour liquides permettant de constituer un tampon plus fiable.</target>
       </trans-unit>
       <trans-unit id="Steel Liquid Tank">
         <source xml:space="preserve">Steel Liquid Tank</source>
+        <target state="translated">Réservoir de liquide en acier</target>
       </trans-unit>
       <trans-unit id="Uses a carbon filter to scrub pollutants (fresh or salt), returning clean water to the output pipe and dropping the captured organic residue into a linked inventory as compost / bio-residue blocks.">
         <source xml:space="preserve">Uses a carbon filter to scrub pollutants (fresh or salt), returning clean water to the output pipe and dropping the captured organic residue into a linked inventory as compost / bio-residue blocks.</source>
+        <target state="needs-translation">Utilise un filtre à charbon pour éliminer les polluants (d'eau douce ou salée), renvoie de l'eau propre vers le tuyau de sortie et dépose les résidus organiques capturés dans un inventaire associé, sous forme de blocs de compost / de bio-résidus.</target>
       </trans-unit>
       <trans-unit id="Water Filter">
         <source xml:space="preserve">Water Filter</source>
+        <target state="translated">Filtre à eau</target>
       </trans-unit>
       <trans-unit id="A larger storage for garbage but is not entirely secure.">
         <source xml:space="preserve">A larger storage for garbage but is not entirely secure.</source>
+        <target state="needs-translation">Un plus grand stockage pour détritus mais pas complétement sécurisé.</target>
       </trans-unit>
       <trans-unit id="Wooden Liquid Tank">
         <source xml:space="preserve">Wooden Liquid Tank</source>
+        <target state="needs-translation">Réservoir de liquide en bois</target>
       </trans-unit>
       <trans-unit id="Maximum number of dinner parties that can be started on a single claim (deed) per day. Set to 0 or less for no limit.">
         <source xml:space="preserve">Maximum number of dinner parties that can be started on a single claim (deed) per day. Set to 0 or less for no limit.</source>
+        <target state="needs-translation">Nombre maximum de dîners pouvant débuter sur une propriété unique. Ajustez à 0 ou moins pour illimité.</target>
       </trans-unit>
       <trans-unit id="Maximum number of dinner parties that can be started within a single settlement per day. Set to 0 or less for no limit.">
         <source xml:space="preserve">Maximum number of dinner parties that can be started within a single settlement per day. Set to 0 or less for no limit.</source>
+        <target state="needs-translation">Nombre maximum de dîners pouvant débuter dans une colonie chaque jour. Ajustez à 0 ou moins pour illimité.</target>
       </trans-unit>
       <trans-unit id="Maximum number of dinner parties a single player can participate in per day. Set to 0 or less for no limit.">
         <source xml:space="preserve">Maximum number of dinner parties a single player can participate in per day. Set to 0 or less for no limit.</source>
+        <target state="needs-translation">Nombre maximum de dîners auxquels un joueur peut participer chaque jour. Ajustez à 0 ou moins pour illimité.</target>
       </trans-unit>
       <trans-unit id="Average ground pollution value at which the penalty reaches its maximum. Pollution above this value does not increase the penalty further. GroundPollution is capped at 1, so the penalty maxes out at full pollution.">
         <source xml:space="preserve">Average ground pollution value at which the penalty reaches its maximum. Pollution above this value does not increase the penalty further. GroundPollution is capped at 1, so the penalty maxes out at full pollution.</source>
+        <target state="needs-translation">Valeur moyenne de pollution du sol à laquelle la pénalité atteint son maximum. La pollution au-delà de cette valeur n'augmente pas plus la pénalité. La pollution du sol est limitée à 1, la pénalité atteint donc son maximum lorsque la pollution est totale.</target>
       </trans-unit>
       <trans-unit id="Pass fluid through when out of catalyst">
         <source xml:space="preserve">Pass fluid through when out of catalyst</source>
+        <target state="needs-translation">Laisse passer le liquide lorsque à court de filtre.</target>
       </trans-unit>
       <trans-unit id="What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.">
         <source xml:space="preserve">What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.</source>
