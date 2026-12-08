@@ -9066,7 +9066,7 @@
       </trans-unit>
       <trans-unit id="Washing" xml:space="preserve">
         <source xml:space="preserve">Washing</source>
-        <target xml:space="preserve" state="translated">Nettoyage</target>
+        <target xml:space="preserve" state="translated">Lavage</target>
       </trans-unit>
       <trans-unit id="Bed" xml:space="preserve">
         <source xml:space="preserve">Bed</source>
@@ -71428,46 +71428,59 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Pass fluid through when out of catalyst">
         <source xml:space="preserve">Pass fluid through when out of catalyst</source>
-        <target state="needs-translation">Laisse passer le liquide lorsque à court de filtre.</target>
+        <target state="translated">Laisse passer le liquide lorsque à court de filtre</target>
       </trans-unit>
       <trans-unit id="What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.">
         <source xml:space="preserve">What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.</source>
+        <target state="needs-translation">Quoi faire lorsque ce filtre n'a plus de consommables à disposition. ON : laisse le fluide entrant passer sans être filtré (laisse couler, mais sans nettoyage). OFF : arrête l'écoulement et maintient le fluide jusqu'à ce qu'un consommable soit remis en stock.</target>
       </trans-unit>
       <trans-unit id="Allow Output">
         <source xml:space="preserve">Allow Output</source>
+        <target state="translated">Autorise la sortie</target>
       </trans-unit>
       <trans-unit id="Allow stored fluid to drain out the output. Off (default): the tank holds everything. On: it drains at the full rate — out the connected pipe, or spilled onto the ground (which may pollute) if the output isn't piped to anything.">
         <source xml:space="preserve">Allow stored fluid to drain out the output. Off (default): the tank holds everything. On: it drains at the full rate — out the connected pipe, or spilled onto the ground (which may pollute) if the output isn't piped to anything.</source>
+        <target state="needs-translation">Autorise le fluide stocké à couler par la sortie. Off (par défaut) : le réservoir garde tout. On : il vidange au débit maximal - à travers le tuyau connecté, ou renverse sur le sol (ce qui peut polluer) si la sortie n'est reliée à rien.</target>
       </trans-unit>
       <trans-unit id="Produced Garbage">
         <source xml:space="preserve">Produced Garbage</source>
+        <target state="needs-translation">Ordures produites</target>
       </trans-unit>
       <trans-unit id="The garbage material produced.">
         <source xml:space="preserve">The garbage material produced.</source>
+        <target state="translated">Les ordures produites.</target>
       </trans-unit>
       <trans-unit id="The amount of garbage produced.">
         <source xml:space="preserve">The amount of garbage produced.</source>
+        <target state="translated">La quantité d'ordures produites.</target>
       </trans-unit>
       <trans-unit id="A citizen produced garbage as a byproduct of crafting.">
         <source xml:space="preserve">A citizen produced garbage as a byproduct of crafting.</source>
+        <target state="needs-translation">Un citoyen a produit des ordures comme sous-produit d'une fabrication.</target>
       </trans-unit>
       <trans-unit id="The profession this building's bonuses apply to.">
         <source xml:space="preserve">The profession this building's bonuses apply to.</source>
+        <target state="needs-translation">La profession à laquelle s'appliquent ces bonus de bâtiment.</target>
       </trans-unit>
       <trans-unit id="Invest a star to help activate this building's benefits.">
         <source xml:space="preserve">Invest a star to help activate this building's benefits.</source>
+        <target state="needs-translation">Investissez une étoile pour aider à activer les avantages de ce bâtiment.</target>
       </trans-unit>
       <trans-unit id="Total Soil Pollution">
         <source xml:space="preserve">Total Soil Pollution</source>
+        <target state="needs-translation">Pollution totale des sols</target>
       </trans-unit>
       <trans-unit id="Total Heavy Mineral Pollution">
         <source xml:space="preserve">Total Heavy Mineral Pollution</source>
+        <target state="needs-translation">Pollution totale par les minerais lourds</target>
       </trans-unit>
       <trans-unit id="Total Chemical Pollution">
         <source xml:space="preserve">Total Chemical Pollution</source>
+        <target state="translated">Pollution chimique totale</target>
       </trans-unit>
       <trans-unit id="Total Acid Rain Pollution">
         <source xml:space="preserve">Total Acid Rain Pollution</source>
+        <target state="translated">Pollution totale par les pluies acides</target>
       </trans-unit>
       <trans-unit id="The ground pollution density (0-1) at or above which the plant cannot reproduce and has zero yield. Between PollutionDensityTolerance and this value, yield falls off linearly.">
         <source xml:space="preserve">The ground pollution density (0-1) at or above which the plant cannot reproduce and has zero yield. Between PollutionDensityTolerance and this value, yield falls off linearly.</source>
@@ -71480,6 +71493,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Ground Pollution Grace Days">
         <source xml:space="preserve">Ground Pollution Grace Days</source>
+        <target state="translated">Jours de grâce avant pollution des sols</target>
       </trans-unit>
       <trans-unit id="Heavy Mineral Natural Decay Ceiling">
         <source xml:space="preserve">Heavy Mineral Natural Decay Ceiling</source>
@@ -71487,21 +71501,27 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Chemical Natural Decay Ceiling">
         <source xml:space="preserve">Chemical Natural Decay Ceiling</source>
+        <target state="translated">Plafond de dégradation naturelle chimique</target>
       </trans-unit>
       <trans-unit id="Ground Pollution Soil Ratio">
         <source xml:space="preserve">Ground Pollution Soil Ratio</source>
+        <target state="translated">Rapport de pollution des sols</target>
       </trans-unit>
       <trans-unit id="Ground Pollution Heavy Mineral Ratio">
         <source xml:space="preserve">Ground Pollution Heavy Mineral Ratio</source>
+        <target state="translated">Taux de minéraux lourds dans la pollution des sols</target>
       </trans-unit>
       <trans-unit id="Ground Pollution Chemical Ratio">
         <source xml:space="preserve">Ground Pollution Chemical Ratio</source>
+        <target state="translated">Proportion de produits chimiques dans la pollution des sols</target>
       </trans-unit>
       <trans-unit id="Ground Pollution Acid Rain Ratio">
         <source xml:space="preserve">Ground Pollution Acid Rain Ratio</source>
+        <target state="needs-translation">Part des pluies acides dans la pollution des sols</target>
       </trans-unit>
       <trans-unit id="Number of in-game days the buffer pollution layers take to converge toward their target value (and to decay back down).">
         <source xml:space="preserve">Number of in-game days the buffer pollution layers take to converge toward their target value (and to decay back down).</source>
+        <target state="needs-translation">Nombre de jours "en jeu" nécessaires pour que les couches de pollution tampon converge vers leur valeur cible (et pour que les effets se dissipent ensuite).</target>
       </trans-unit>
       <trans-unit id="In-game days that freshly produced waste is held pollution-free before it starts polluting the ground once stored. Waste that wasn't produced (dumped blocks, etc.) pollutes immediately.">
         <source xml:space="preserve">In-game days that freshly produced waste is held pollution-free before it starts polluting the ground once stored. Waste that wasn't produced (dumped blocks, etc.) pollutes immediately.</source>
@@ -71534,6 +71554,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Chemical Pollution">
         <source xml:space="preserve">Chemical Pollution</source>
+        <target state="translated">Pollution chimique</target>
       </trans-unit>
       <trans-unit id="Acid Rain Pollution">
         <source xml:space="preserve">Acid Rain Pollution</source>
@@ -71554,12 +71575,15 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Spread Scale">
         <source xml:space="preserve">Spread Scale</source>
+        <target state="needs-translation">Echelle de propagation</target>
       </trans-unit>
       <trans-unit id="Min Spread Value">
         <source xml:space="preserve">Min Spread Value</source>
+        <target state="needs-translation">Valeur minimale de propagation</target>
       </trans-unit>
       <trans-unit id="Max Spread Radius">
         <source xml:space="preserve">Max Spread Radius</source>
+        <target state="needs-translation">Rayon maximal de propagation</target>
       </trans-unit>
       <trans-unit id="Water Spread Multiplier">
         <source xml:space="preserve">Water Spread Multiplier</source>
@@ -71605,66 +71629,83 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Butcher Wolf">
         <source xml:space="preserve">Butcher Wolf</source>
+        <target state="translated">Dépecer un loup</target>
       </trans-unit>
       <trans-unit id="Running at {0} — not enough supply">
         <source xml:space="preserve">Running at <ph id="0">{0}</ph> — not enough supply</source>
+        <target state="needs-translation">Arrivée à <ph id="0">{0}</ph> — approvisionnement insuffisant</target>
       </trans-unit>
       <trans-unit id="{0} ({1} base at {2} operating efficiency)">
         <source xml:space="preserve"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> base at <ph id="2">{2}</ph> operating efficiency)</source>
       </trans-unit>
       <trans-unit id="customized">
         <source xml:space="preserve">customized</source>
+        <target state="needs-translation">personnalisé</target>
       </trans-unit>
       <trans-unit id="Allowed Items">
         <source xml:space="preserve">Allowed Items</source>
       </trans-unit>
       <trans-unit id="Benefits:">
         <source xml:space="preserve">Benefits:</source>
+        <target state="translated">Avantages :</target>
       </trans-unit>
       <trans-unit id="{0}: {1} per craft">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> per craft</source>
+        <target state="needs-translation"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> par fabrication</target>
       </trans-unit>
       <trans-unit id="{0}: {1} of a block">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> of a block</source>
       </trans-unit>
       <trans-unit id="When Recycled">
         <source xml:space="preserve">When Recycled</source>
+        <target state="needs-translation">Après recyclage</target>
       </trans-unit>
       <trans-unit id="Produced When Crafting">
         <source xml:space="preserve">Produced When Crafting</source>
+        <target state="needs-translation">Produit lors de la fabrication</target>
       </trans-unit>
       <trans-unit id="Recycled From">
         <source xml:space="preserve">Recycled From</source>
+        <target state="needs-translation">Recyclé à partir de</target>
       </trans-unit>
       <trans-unit id="Stock Value">
         <source xml:space="preserve">Stock Value</source>
+        <target state="needs-translation">Quantité en stock</target>
       </trans-unit>
       <trans-unit id="Contents">
         <source xml:space="preserve">Contents</source>
+        <target state="translated">Contenus</target>
       </trans-unit>
       <trans-unit id="Dedicated to: {0}">
         <source xml:space="preserve">Dedicated to: <ph id="0">{0}</ph></source>
+        <target state="needs-translation">Dédié à : <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Invest a star">
         <source xml:space="preserve">Invest a star</source>
+        <target state="translated">Investir une étoile</target>
       </trans-unit>
       <trans-unit id="Recycles a full garbage block every {0} seconds, with {1} efficiency. Accepts only items with a {2}.">
         <source xml:space="preserve">Recycles a full garbage block every <ph id="0">{0}</ph> seconds, with <ph id="1">{1}</ph> efficiency. Accepts only items with a <ph id="2">{2}</ph>.</source>
       </trans-unit>
       <trans-unit id="salvage cost">
         <source xml:space="preserve">salvage cost</source>
+        <target state="needs-translation">coût de sauvetage</target>
       </trans-unit>
       <trans-unit id="Recyclable Items">
         <source xml:space="preserve">Recyclable Items</source>
+        <target state="needs-translation">Objets recyclables</target>
       </trans-unit>
       <trans-unit id="Empty">
         <source xml:space="preserve">Empty</source>
+        <target state="translated">Vide</target>
       </trans-unit>
       <trans-unit id="Accumulating Garbage">
         <source xml:space="preserve">Accumulating Garbage</source>
+        <target state="needs-translation">Ordures accumulés</target>
       </trans-unit>
       <trans-unit id="Cleaning">
         <source xml:space="preserve">Cleaning</source>
+        <target state="translated">Nettoyage</target>
       </trans-unit>
       <trans-unit id="&#10;&#10;This server runs an unstable development build, it likely contains bugs and technical issues.">
         <source xml:space="preserve">
@@ -71855,18 +71896,22 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="no access">
         <source xml:space="preserve">no access</source>
+        <target state="translated">pas d'accès</target>
       </trans-unit>
       <trans-unit id="This amendment would remove every article from the constitution, leaving the settlement with no authority. Add a replacement article before removing the last one.">
         <source xml:space="preserve">This amendment would remove every article from the constitution, leaving the settlement with no authority. Add a replacement article before removing the last one.</source>
       </trans-unit>
       <trans-unit id="for {0} recipes">
         <source xml:space="preserve">for <ph id="0">{0}</ph> recipes</source>
+        <target state="translated">pour <ph id="0">{0}</ph> recettes</target>
       </trans-unit>
       <trans-unit id="for the selected profession (none selected yet)">
         <source xml:space="preserve">for the selected profession (none selected yet)</source>
+        <target state="translated">pour le métier sélectionné (pas encore sélectionné)</target>
       </trans-unit>
       <trans-unit id="Ground Pollution: {0}">
         <source xml:space="preserve">Ground Pollution: <ph id="0">{0}</ph></source>
+        <target state="needs-translation">Pollution des sols : <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Soil Pollution: {0}">
         <source xml:space="preserve">Soil Pollution: <ph id="0">{0}</ph></source>
@@ -71878,9 +71923,11 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Chemical Pollution: {0}">
         <source xml:space="preserve">Chemical Pollution: <ph id="0">{0}</ph></source>
+        <target state="translated">Pollution chimique : <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Acid Rain: {0}">
         <source xml:space="preserve">Acid Rain: <ph id="0">{0}</ph></source>
+        <target state="translated">Pluie acide : <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Decontamination pending — Soil: {0}, Heavy: {1}, Chemical: {2}">
         <source xml:space="preserve">Decontamination pending — Soil: <ph id="0">{0}</ph>, Heavy: <ph id="1">{1}</ph>, Chemical: <ph id="2">{2}</ph></source>
@@ -71890,15 +71937,18 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="(inactive)">
         <source xml:space="preserve">(inactive)</source>
+        <target state="translated">(inactif)</target>
       </trans-unit>
       <trans-unit id="within {0} blocks">
         <source xml:space="preserve">within <ph id="0">{0}</ph> blocks</source>
+        <target state="translated">à l'intérieur de <ph id="0">{0}</ph> blocs</target>
       </trans-unit>
       <trans-unit id="Benefits in {0}">
         <source xml:space="preserve">Benefits in <ph id="0">{0}</ph></source>
       </trans-unit>
       <trans-unit id="throughout the settlement">
         <source xml:space="preserve">throughout the settlement</source>
+        <target state="translated">à travers toute la colonie</target>
       </trans-unit>
       <trans-unit id="{0} pipe segment(s), {1} node(s), {2} conflicted. {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> pipe segment(s), <ph id="1">{1}</ph> node(s), <ph id="2">{2}</ph> conflicted. <ph id="3">{3}</ph></source>
@@ -71999,6 +72049,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Benefits are active.">
         <source xml:space="preserve">Benefits are active.</source>
+        <target state="translated">Les avantages sont actifs.</target>
       </trans-unit>
       <trans-unit id="Benefits are inactive until all requirements are met.">
         <source xml:space="preserve">Benefits are inactive until all requirements are met.</source>
@@ -72044,106 +72095,132 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="spawndebris">
         <source xml:space="preserve">spawndebris</source>
+        <target state="translated">spawndebris</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Spawns debris in an area.">
         <source xml:space="preserve">Spawns debris in an area.</source>
+        <target state="translated">Fait apparaître des débris dans une zone.</target>
         <note>Help text for chat command /spawndebris</note>
       </trans-unit>
       <trans-unit id="freeze">
         <source xml:space="preserve">freeze</source>
+        <target state="translated">freeze</target>
         <note>Name for multiple chat commands</note>
       </trans-unit>
       <trans-unit id="Stop the sun where it currently is, for every player.">
         <source xml:space="preserve">Stop the sun where it currently is, for every player.</source>
+        <target state="needs-translation">Arrête le soleil à sa position, pour tous les joueurs.</target>
         <note>Help text for chat command /freeze</note>
       </trans-unit>
       <trans-unit id="resume">
         <source xml:space="preserve">resume</source>
+        <target state="translated">resume</target>
         <note>Name for multiple chat commands</note>
       </trans-unit>
       <trans-unit id="Start the sun moving again from where it was stopped, for every player.">
         <source xml:space="preserve">Start the sun moving again from where it was stopped, for every player.</source>
+        <target state="needs-translation">Fait bouger le soleil à partir de sa position d'arrêt, pour tous les joueurs.</target>
         <note>Help text for chat command /resume</note>
       </trans-unit>
       <trans-unit id="Put the sky back on the world clock, for every player.">
         <source xml:space="preserve">Put the sky back on the world clock, for every player.</source>
+        <target state="needs-translation">Remettre le ciel dans l’horloge mondiale, pour chaque joueur.</target>
         <note>Help text for chat command /reset</note>
       </trans-unit>
       <trans-unit id="Move the sun to noon for every player.">
         <source xml:space="preserve">Move the sun to noon for every player.</source>
+        <target state="translated">Déplace le soleil à midi pour tous les joueurs.</target>
         <note>Help text for chat command /noon</note>
       </trans-unit>
       <trans-unit id="Move the sun to midnight for every player.">
         <source xml:space="preserve">Move the sun to midnight for every player.</source>
+        <target state="translated">Déplace le soleil à minuit pour tous les joueurs.</target>
         <note>Help text for chat command /midnight</note>
       </trans-unit>
       <trans-unit id="Move the sun to the specified hour for every player.">
         <source xml:space="preserve">Move the sun to the specified hour for every player.</source>
+        <target state="needs-translation">Déplace le soleil à l'heure spécifiée pour tous les joueurs.</target>
         <note>Help text for chat command /set</note>
       </trans-unit>
       <trans-unit id="mytime">
         <source xml:space="preserve">mytime</source>
+        <target state="translated">mytime</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="List of commands to change the time of day for yourself only.">
         <source xml:space="preserve">List of commands to change the time of day for yourself only.</source>
+        <target state="needs-translation">Liste des commandes permettant de changer l'heure du jour pour vous-même uniquement.</target>
         <note>Help text for chat command /mytime</note>
       </trans-unit>
       <trans-unit id="Stop the sun where it currently is, for you only.">
         <source xml:space="preserve">Stop the sun where it currently is, for you only.</source>
+        <target state="needs-translation">Arrête le soleil à sa position actuelle, pour vous uniquement.</target>
         <note>Help text for chat command /freeze</note>
       </trans-unit>
       <trans-unit id="Start your sun moving again from where you stopped it.">
         <source xml:space="preserve">Start your sun moving again from where you stopped it.</source>
+        <target state="needs-translation">Redémarre le déplacement du soleil à partir de là où vous l'avez arrêtez.</target>
         <note>Help text for chat command /resume</note>
       </trans-unit>
       <trans-unit id="Put your sky back on the shared world time.">
         <source xml:space="preserve">Put your sky back on the shared world time.</source>
+        <target state="needs-translation">Resynchronise votre horloge avec celle du monde.</target>
         <note>Help text for chat command /reset</note>
       </trans-unit>
       <trans-unit id="Move the sun to noon, for you only.">
         <source xml:space="preserve">Move the sun to noon, for you only.</source>
+        <target state="translated">Déplace le soleil à midi, pour vous uniquement.</target>
         <note>Help text for chat command /noon</note>
       </trans-unit>
       <trans-unit id="Move the sun to midnight, for you only.">
         <source xml:space="preserve">Move the sun to midnight, for you only.</source>
+        <target state="translated">Déplace le soleil à minuit, pour vous uniquement.</target>
         <note>Help text for chat command /midnight</note>
       </trans-unit>
       <trans-unit id="Move the sun to the specified hour, for you only.">
         <source xml:space="preserve">Move the sun to the specified hour, for you only.</source>
+        <target state="translated">Déplace le soleil à l'heure spécifiée, pour vous uniquement.</target>
         <note>Help text for chat command /set</note>
       </trans-unit>
       <trans-unit id="myweather">
         <source xml:space="preserve">myweather</source>
+        <target state="translated">myweather</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="List of commands to change the weather for yourself only.">
         <source xml:space="preserve">List of commands to change the weather for yourself only.</source>
+        <target state="needs-translation">Liste de commandes permettant le changement de la météo pour vous uniquement.</target>
         <note>Help text for chat command /myweather</note>
       </trans-unit>
       <trans-unit id="Clear the weather, for you only.">
         <source xml:space="preserve">Clear the weather, for you only.</source>
+        <target state="translated">Beau temps, pour vous uniquement.</target>
         <note>Help text for chat command /clear</note>
       </trans-unit>
       <trans-unit id="Create a light rain, for you only.">
         <source xml:space="preserve">Create a light rain, for you only.</source>
+        <target state="translated">Pluie fine, pour vous uniquement.</target>
         <note>Help text for chat command /rain</note>
       </trans-unit>
       <trans-unit id="Create a heavy rain storm, for you only.">
         <source xml:space="preserve">Create a heavy rain storm, for you only.</source>
+        <target state="translated">Tempête importante, pour vous uniquement.</target>
         <note>Help text for chat command /heavyrain</note>
       </trans-unit>
       <trans-unit id="Create some clouds, for you only.">
         <source xml:space="preserve">Create some clouds, for you only.</source>
+        <target state="needs-translation">Apparition de nuages, pour vous uniquement.</target>
         <note>Help text for chat command /cloudy</note>
       </trans-unit>
       <trans-unit id="Create some fog, for you only.">
         <source xml:space="preserve">Create some fog, for you only.</source>
+        <target state="translated">Apparition de brouillard, pour vous uniquement.</target>
         <note>Help text for chat command /foggy</note>
       </trans-unit>
       <trans-unit id="Put your weather back on the shared server weather.">
         <source xml:space="preserve">Put your weather back on the shared server weather.</source>
+        <target state="translated">Resynchronise votre météo avec celle du monde.</target>
         <note>Help text for chat command /reset</note>
       </trans-unit>
       <trans-unit id="The catalyst this filter consumes: how many are stocked in the linked inventories, and the charge left on the loaded one.">
@@ -72151,6 +72228,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Catalyst">
         <source xml:space="preserve">Catalyst</source>
+        <target state="needs-translation">Catalyseur</target>
       </trans-unit>
       <trans-unit id="Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.">
         <source xml:space="preserve">Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.</source>
@@ -72315,6 +72393,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="A mix of electronic scrap, requires further processing through a recycler to retrieve precious minerals.">
         <source xml:space="preserve">A mix of electronic scrap, requires further processing through a recycler to retrieve precious minerals.</source>
+        <target state="needs-translation">Un mélange de déchets électroniques, nécessite un traitement supplémentaire à travers un recycleur pour récupérer de précieux minerais.</target>
       </trans-unit>
       <trans-unit id="Can you carry as much as a bear! Not really, but it helps you carry more.">
         <source xml:space="preserve">Can you carry as much as a bear! Not really, but it helps you carry more.</source>
@@ -72354,7 +72433,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Heavy duty steel-toed boots.">
         <source xml:space="preserve">Heavy duty steel-toed boots.</source>
-        <target state="translated">Bottes de sécurité à coque en acier</target>
+        <target state="translated">Bottes de sécurité à coque en acier.</target>
       </trans-unit>
       <trans-unit id="Two-toned suede shoes.">
         <source xml:space="preserve">Two-toned suede shoes.</source>
@@ -72394,12 +72473,15 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone.">
         <source xml:space="preserve">Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone.</source>
+        <target state="needs-translation">Le soleil s'est arrêté pour vous uniquement. Utilisez /mytime resume pour le faire bouger à nouveau, ou /mytime reset pour vous resynchroniser avec le monde partagé.</target>
       </trans-unit>
       <trans-unit id="Your sun is moving again.">
         <source xml:space="preserve">Your sun is moving again.</source>
+        <target state="translated">Votre soleil bouge à nouveau.</target>
       </trans-unit>
       <trans-unit id="Your sky is back on the shared world time.">
         <source xml:space="preserve">Your sky is back on the shared world time.</source>
+        <target state="translated">Votre horloge est à nouveau celle du monde partagé.</target>
       </trans-unit>
       <trans-unit id="Sun moved to {0:0.#}h for you only, and keeps moving from there. Use /mytime reset to rejoin everyone.">
         <source xml:space="preserve">Sun moved to <ph id="0">{0:0.#}</ph>h for you only, and keeps moving from there. Use /mytime reset to rejoin everyone.</source>
@@ -72506,21 +72588,27 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="machine">
         <source xml:space="preserve">machine</source>
+        <target state="translated">machine</target>
       </trans-unit>
       <trans-unit id="Used as Catalyst in">
         <source xml:space="preserve">Used as Catalyst in</source>
+        <target state="translated">Utilisé comme catalyseur dans</target>
       </trans-unit>
       <trans-unit id="Pumping {0}   {1}   {2}">
         <source xml:space="preserve">Pumping <ph id="0">{0}</ph>   <ph id="1">{1}</ph>   <ph id="2">{2}</ph></source>
+        <target state="needs-translation">Pompe <ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} {1} {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="(at {0}%)">
         <source xml:space="preserve">(at <ph id="0">{0}</ph>%)</source>
+        <target state="translated">(à <ph id="0">{0}</ph>%)</target>
       </trans-unit>
       <trans-unit id="Salinity">
         <source xml:space="preserve">Salinity</source>
+        <target state="translated">Salinité</target>
       </trans-unit>
       <trans-unit id="The container's load wouldn't fit back in and is still on the loader.">
         <source xml:space="preserve">The container's load wouldn't fit back in and is still on the loader.</source>
@@ -72750,15 +72838,18 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="This project is already cancelled, collect its items.">
         <source xml:space="preserve">This project is already cancelled, collect its items.</source>
+        <target state="needs-translation">Ce projet est déjà annulé, récupérez ses objets.</target>
       </trans-unit>
       <trans-unit id="Project cancelled. Collect the remaining items from the table.">
         <source xml:space="preserve">Project cancelled. Collect the remaining items from the table.</source>
+        <target state="translated">Projet annulé. Collectez les objets restants depuis la table.</target>
       </trans-unit>
       <trans-unit id="Pending garbage: {0} =&gt; would form {1} with current content.">
         <source xml:space="preserve">Pending garbage: <ph id="0">{0}</ph> =&gt; would form <ph id="1">{1}</ph> with current content.</source>
       </trans-unit>
       <trans-unit id="No pending garbage.">
         <source xml:space="preserve">No pending garbage.</source>
+        <target state="translated">Pas d'ordure en attente.</target>
       </trans-unit>
       <trans-unit id="SaveAll took {0:F0}ms. Per-plugin breakdown:&#13;&#10;{1}">
         <source xml:space="preserve">SaveAll took <ph id="0">{0:F0}</ph>ms. Per-plugin breakdown:
@@ -72809,6 +72900,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="restock">
         <source xml:space="preserve">restock</source>
+        <target state="translated">restock</target>
         <note>Chat command shortcut</note>
       </trans-unit>
       <trans-unit id="Adds population of a given species to the habitable area around you, filling each spot up to its capacity">
