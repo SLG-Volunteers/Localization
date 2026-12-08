@@ -1562,7 +1562,7 @@
       </trans-unit>
       <trans-unit id="Carpentry Table" xml:space="preserve">
         <source xml:space="preserve">Carpentry Table</source>
-        <target xml:space="preserve" state="translated">Timmerwerk tafel</target>
+        <target xml:space="preserve" state="translated">Timmerwerktafel</target>
       </trans-unit>
       <trans-unit id="Cast Iron Stove" xml:space="preserve">
         <source xml:space="preserve">Cast Iron Stove</source>
@@ -1646,7 +1646,7 @@
       </trans-unit>
       <trans-unit id="Masonry Table" xml:space="preserve">
         <source xml:space="preserve">Masonry Table</source>
-        <target xml:space="preserve" state="translated">Metselwerk tafel</target>
+        <target xml:space="preserve" state="translated">Metselwerktafel</target>
       </trans-unit>
       <trans-unit id="Mill" xml:space="preserve">
         <source xml:space="preserve">Mill</source>
@@ -6554,7 +6554,7 @@
       </trans-unit>
       <trans-unit id="Claiming Land" xml:space="preserve">
         <source xml:space="preserve">Claiming Land</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Land claimen</target>
+        <target xml:space="preserve" state="translated">Land in bezit nemen</target>
       </trans-unit>
       <trans-unit id="Construction" xml:space="preserve">
         <source xml:space="preserve">Construction</source>
@@ -6694,7 +6694,7 @@
       </trans-unit>
       <trans-unit id="You claimed {0}" xml:space="preserve">
         <source xml:space="preserve">You claimed <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt <ph id="0">{0}</ph> geclaimd</target>
+        <target xml:space="preserve" state="translated">Je hebt <ph id="0">{0}</ph> in bezit genomen</target>
       </trans-unit>
       <trans-unit id="Can't pay {0} in debt, you only owe {1}." xml:space="preserve">
         <source xml:space="preserve">Can't pay <ph id="0">{0}</ph> in debt, you only owe <ph id="1">{1}</ph>.</source>
@@ -7590,7 +7590,7 @@
       </trans-unit>
       <trans-unit id="The property on this deed can only be unclaimed by {0}" xml:space="preserve">
         <source xml:space="preserve">The property on this deed can only be unclaimed by <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het eigendom op deze akte kan alleen worden opgeëist door <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Het eigendom op deze akte kan alleen door <ph id="0">{0}</ph> worden opgegeven</target>
       </trans-unit>
       <trans-unit id="Owned by {0}" xml:space="preserve">
         <source xml:space="preserve">Owned by <ph id="0">{0}</ph></source>
@@ -7610,7 +7610,7 @@
       </trans-unit>
       <trans-unit id="{0} claimed their community distributed items: {1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> claimed their community distributed items: <ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> heeft de door hun community verspreide items opgeëist: <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> heeft de door de gemeenschap uitgedeelde voorwerpen opgehaald: <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="{0} gave {1} to {2} in exchange for {3}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> gave <ph id="1">{1}</ph> to <ph id="2">{2}</ph> in exchange for <ph id="3">{3}</ph>.</source>
@@ -7731,7 +7731,7 @@
       </trans-unit>
       <trans-unit id="Designates how many times people can claim this contract before it is no longer offered.  Zero means unlimited." xml:space="preserve">
         <source xml:space="preserve">Designates how many times people can claim this contract before it is no longer offered.  Zero means unlimited.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geeft aan hoe vaak mensen dit contract kunnen claimen voordat het niet meer wordt aangeboden.  Nul betekent onbeperkt.</target>
+        <target xml:space="preserve" state="translated">Geeft aan hoe vaak mensen dit contract kunnen aannemen voordat het niet meer wordt aangeboden. Nul betekent onbeperkt.</target>
       </trans-unit>
       <trans-unit id="Collapse All" xml:space="preserve">
         <source xml:space="preserve">Collapse All</source>
@@ -10294,7 +10294,7 @@
       </trans-unit>
       <trans-unit id="Example crafting table that uses liquids." xml:space="preserve">
         <source xml:space="preserve">Example crafting table that uses liquids.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Voorbeeld van een werkbank die vloeistoffen gebruikt.</target>
+        <target xml:space="preserve" state="translated">Voorbeeld van een werkbank die vloeistoffen gebruikt.</target>
       </trans-unit>
       <trans-unit id="Debris Type" xml:space="preserve">
         <source xml:space="preserve">Debris Type</source>
@@ -10873,7 +10873,7 @@
       </trans-unit>
       <trans-unit id="Lowers the tier requirement of related tables by 0.2" xml:space="preserve">
         <source xml:space="preserve">Lowers the tier requirement of related tables by 0.2</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verlaagt de niveau-eis van gerelateerde tabellen met 0,2</target>
+        <target xml:space="preserve" state="translated">Verlaagt de niveau-eis van de bijbehorende werkbanken met 0,2</target>
       </trans-unit>
       <trans-unit id="Doubles the speed of related tables when alone." xml:space="preserve">
         <source xml:space="preserve">Doubles the speed of related tables when alone.</source>
@@ -11451,7 +11451,7 @@
       </trans-unit>
       <trans-unit id="{0:n0} plots claimed." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0:n0}</ph> plots claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0:n0}</ph> percelen geclaimd.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0:n0}</ph> percelen in bezit genomen.</target>
       </trans-unit>
       <trans-unit id="There is no existing citizen with account id '{0}'. You can try again with a username, steamid, or slgid." xml:space="preserve">
         <source xml:space="preserve">There is no existing citizen with account id '<ph id="0">{0}</ph>'. You can try again with a username, steamid, or slgid.</source>
@@ -13722,15 +13722,15 @@
       </trans-unit>
       <trans-unit id="The owner of the deed on which the land was claimed." xml:space="preserve">
         <source xml:space="preserve">The owner of the deed on which the land was claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De eigenaar van de akte waarop het land werd geclaimd.</target>
+        <target xml:space="preserve" state="translated">De eigenaar van de akte waarop het land in bezit werd genomen.</target>
       </trans-unit>
       <trans-unit id="Was the property claimed or unclaimed?" xml:space="preserve">
         <source xml:space="preserve">Was the property claimed or unclaimed?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Werd het eigendom opgeëist of niet?</target>
+        <target xml:space="preserve" state="translated">Werd het eigendom in bezit genomen of opgegeven?</target>
       </trans-unit>
       <trans-unit id="The position of the claim." xml:space="preserve">
         <source xml:space="preserve">The position of the claim.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De stand van zaken.</target>
+        <target xml:space="preserve" state="translated">De positie van het grondbezit.</target>
       </trans-unit>
       <trans-unit id="The bank account the tax came from." xml:space="preserve">
         <source xml:space="preserve">The bank account the tax came from.</source>
@@ -14683,7 +14683,7 @@
       </trans-unit>
       <trans-unit id="Claims plots in a given rect." xml:space="preserve">
         <source xml:space="preserve">Claims plots in a given rect.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Claimt percelen in een bepaald rechthoekig gebied.</target>
+        <target xml:space="preserve" state="translated">Neemt percelen in een opgegeven rechthoek in bezit.</target>
         <note from="developer">Help text for chat command /claimrect</note>
       </trans-unit>
       <trans-unit id="xSide" translate="no">
@@ -14700,7 +14700,7 @@
       </trans-unit>
       <trans-unit id="Unclaim the plot you're standing on" xml:space="preserve">
         <source xml:space="preserve">Unclaim the plot you're standing on</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak het stuk grond waarop je staat vrij</target>
+        <target xml:space="preserve" state="translated">Het perceel waarop je staat opgeven</target>
         <note from="developer">Help text for chat command /unclaim</note>
       </trans-unit>
       <trans-unit id="unclaimabandoned" translate="no">
@@ -14709,7 +14709,7 @@
       </trans-unit>
       <trans-unit id="Unclaim plots across the world where the owner hasn't logged in for X days" xml:space="preserve">
         <source xml:space="preserve">Unclaim plots across the world where the owner hasn't logged in for X days</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Claim percelen over de hele wereld waarvan de eigenaar al X dagen niet heeft ingelogd</target>
+        <target xml:space="preserve" state="translated">Percelen over de hele wereld opgeven waarvan de eigenaar al X dagen niet heeft ingelogd</target>
         <note from="developer">Help text for chat command /unclaimabandoned</note>
       </trans-unit>
       <trans-unit id="Adds user to current deed (if username is not provided then adds current user)" xml:space="preserve">
@@ -14741,7 +14741,7 @@
       </trans-unit>
       <trans-unit id="Claim all property" xml:space="preserve">
         <source xml:space="preserve">Claim all property</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Eis alle eigendommen op</target>
+        <target xml:space="preserve" state="translated">Al het eigendom in bezit nemen</target>
         <note from="developer">Help text for chat command /ownall</note>
       </trans-unit>
       <trans-unit id="owner" translate="no">
@@ -16491,7 +16491,7 @@
       </trans-unit>
       <trans-unit id="Claimed Or Unclaimed" xml:space="preserve">
         <source xml:space="preserve">Claimed Or Unclaimed</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geclaimd of niet geclaimd</target>
+        <target xml:space="preserve" state="translated">In bezit genomen of opgegeven</target>
       </trans-unit>
       <trans-unit id="Total Before Tax" xml:space="preserve">
         <source xml:space="preserve">Total Before Tax</source>
@@ -16970,7 +16970,7 @@
       </trans-unit>
       <trans-unit id="Unclaiming Land" xml:space="preserve">
         <source xml:space="preserve">Unclaiming Land</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Land vrijgeven</target>
+        <target xml:space="preserve" state="translated">Land opgeven</target>
       </trans-unit>
       <trans-unit id="Building Block" xml:space="preserve">
         <source xml:space="preserve">Building Block</source>
@@ -17131,7 +17131,7 @@
       </trans-unit>
       <trans-unit id="Softwood Lumber Table" xml:space="preserve">
         <source xml:space="preserve">Softwood Lumber Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Tabel met naaldhout</target>
+        <target xml:space="preserve" state="translated">Tafel van zachthouten timmerhout</target>
       </trans-unit>
       <trans-unit id="Softwood Lumber Door" xml:space="preserve">
         <source xml:space="preserve">Softwood Lumber Door</source>
@@ -17327,7 +17327,7 @@
       </trans-unit>
       <trans-unit id="Lumber Table" xml:space="preserve">
         <source xml:space="preserve">Lumber Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Houttabel</target>
+        <target xml:space="preserve" state="translated">Tafel van timmerhout</target>
       </trans-unit>
       <trans-unit id="Lumber Chair" xml:space="preserve">
         <source xml:space="preserve">Lumber Chair</source>
@@ -17487,7 +17487,7 @@
       </trans-unit>
       <trans-unit id="Hardwood Lumber Table" xml:space="preserve">
         <source xml:space="preserve">Hardwood Lumber Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Tafel van hardhout</target>
+        <target xml:space="preserve" state="translated">Tafel van hardhouten timmerhout</target>
       </trans-unit>
       <trans-unit id="Hardwood Lumber Door" xml:space="preserve">
         <source xml:space="preserve">Hardwood Lumber Door</source>
@@ -17927,7 +17927,7 @@
       </trans-unit>
       <trans-unit id="Advanced Masonry Table" xml:space="preserve">
         <source xml:space="preserve">Advanced Masonry Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geavanceerde metseltafel</target>
+        <target xml:space="preserve" state="translated">Geavanceerde metselwerktafel</target>
       </trans-unit>
       <trans-unit id="A workbench for the advanced shaping of rocks into beautiful stone." xml:space="preserve">
         <source xml:space="preserve">A workbench for the advanced shaping of rocks into beautiful stone.</source>
@@ -17935,7 +17935,7 @@
       </trans-unit>
       <trans-unit id="Advanced Carpentry Table" xml:space="preserve">
         <source xml:space="preserve">Advanced Carpentry Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geavanceerde timmertafel</target>
+        <target xml:space="preserve" state="translated">Geavanceerde timmerwerktafel</target>
       </trans-unit>
       <trans-unit id="Adorned Ashlar Stone Table" xml:space="preserve">
         <source xml:space="preserve">Adorned Ashlar Stone Table</source>
@@ -18929,7 +18929,7 @@
       </trans-unit>
       <trans-unit id="Claim land" xml:space="preserve">
         <source xml:space="preserve">Claim land</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Land claimen</target>
+        <target xml:space="preserve" state="translated">Land in bezit nemen</target>
       </trans-unit>
       <trans-unit id="Prospect" xml:space="preserve">
         <source xml:space="preserve">Prospect</source>
@@ -19575,11 +19575,11 @@
       </trans-unit>
       <trans-unit id="A citizen claimed or unclaimed property." xml:space="preserve">
         <source xml:space="preserve">A citizen claimed or unclaimed property.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger claimde of claimde geen eigendom.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft eigendom in bezit genomen of opgegeven.</target>
       </trans-unit>
       <trans-unit id="The citizen who claimed or unclaimed the land." xml:space="preserve">
         <source xml:space="preserve">The citizen who claimed or unclaimed the land.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De burger die het land heeft opgeëist of niet heeft opgeëist.</target>
+        <target xml:space="preserve" state="translated">De burger die het land in bezit heeft genomen of heeft opgegeven.</target>
       </trans-unit>
       <trans-unit id="A citizen paid tax." xml:space="preserve">
         <source xml:space="preserve">A citizen paid tax.</source>
@@ -19805,7 +19805,7 @@
       </trans-unit>
       <trans-unit id="Crafting Table" xml:space="preserve">
         <source xml:space="preserve">Crafting Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Werkbank</target>
+        <target xml:space="preserve" state="translated">Werkbank</target>
       </trans-unit>
       <trans-unit id="{0} is active." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> is active.</source>
@@ -20133,7 +20133,7 @@
       </trans-unit>
       <trans-unit id="Current claimed: " xml:space="preserve">
         <source xml:space="preserve">Current claimed: </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Huidige claim: </target>
+        <target xml:space="preserve" state="translated">Nu in bezit: </target>
       </trans-unit>
       <trans-unit id="Camera Mode" xml:space="preserve">
         <source xml:space="preserve">Camera Mode</source>
@@ -21501,7 +21501,7 @@
       </trans-unit>
       <trans-unit id="The crafting table used." xml:space="preserve">
         <source xml:space="preserve">The crafting table used.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De gebruikte werkbank.</target>
+        <target xml:space="preserve" state="translated">De gebruikte werkbank.</target>
       </trans-unit>
       <trans-unit id="A citizen performed labor to a work order." xml:space="preserve">
         <source xml:space="preserve">A citizen performed labor to a work order.</source>
@@ -21621,7 +21621,7 @@
       </trans-unit>
       <trans-unit id="The person assigned to this role.  Roles can be claimed by anyone who meets the listed requirements." xml:space="preserve">
         <source xml:space="preserve">The person assigned to this role.  Roles can be claimed by anyone who meets the listed requirements.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De persoon die deze rol krijgt toegewezen.  Iedereen die aan de genoemde vereisten voldoet, kan een rol claimen.</target>
+        <target xml:space="preserve" state="translated">De persoon aan wie deze rol is toegewezen. Iedereen die aan de genoemde eisen voldoet, kan een rol opeisen.</target>
       </trans-unit>
       <trans-unit id="Weight" xml:space="preserve">
         <source xml:space="preserve">Weight</source>
@@ -22955,7 +22955,7 @@
       </trans-unit>
       <trans-unit id="Increases the tier requirement of tables by 0.2, but reduces the resources needed by 5 percent." xml:space="preserve">
         <source xml:space="preserve">Increases the tier requirement of tables by 0.2, but reduces the resources needed by 5 percent.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhoogt de niveau-eis van tafels met 0,2, maar vermindert de benodigde grondstoffen met 5 procent.</target>
+        <target xml:space="preserve" state="translated">Verhoogt de niveau-eis van werkbanken met 0,2, maar vermindert de benodigde grondstoffen met 5 procent.</target>
       </trans-unit>
       <trans-unit id="Pick Material" xml:space="preserve">
         <source xml:space="preserve">Pick Material</source>
@@ -24240,7 +24240,7 @@
       </trans-unit>
       <trans-unit id="A large table for placing things on." xml:space="preserve">
         <source xml:space="preserve">A large table for placing things on.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een grote tafel om dingen op te zetten.</target>
+        <target xml:space="preserve" state="translated">Een grote tafel om dingen op te zetten.</target>
       </trans-unit>
       <trans-unit id="Street Sign" xml:space="preserve">
         <source xml:space="preserve">Street Sign</source>
@@ -24260,7 +24260,7 @@
       </trans-unit>
       <trans-unit id="An early stone table. Not much to look at but it does the job." xml:space="preserve">
         <source xml:space="preserve">An early stone table. Not much to look at but it does the job.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een vroege stenen tafel. Niet veel om naar te kijken, maar hij doet zijn werk.</target>
+        <target xml:space="preserve" state="translated">Een vroege stenen tafel. Niet veel bijzonders, maar hij doet wat hij moet doen.</target>
       </trans-unit>
       <trans-unit id="A basic stone fireplace. Not much to look at it but a great source of heat." xml:space="preserve">
         <source xml:space="preserve">A basic stone fireplace. Not much to look at it but a great source of heat.</source>
@@ -24356,7 +24356,7 @@
       </trans-unit>
       <trans-unit id="A large stone table crafted by an expert mason." xml:space="preserve">
         <source xml:space="preserve">A large stone table crafted by an expert mason.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een grote stenen tafel, gemaakt door een ervaren steenhouwer.</target>
+        <target xml:space="preserve" state="translated">Een grote stenen tafel, gemaakt door een deskundige metselaar.</target>
       </trans-unit>
       <trans-unit id="A fancy ashlar stone fireplace. Nothing beats sitting around the fire on a cold day." xml:space="preserve">
         <source xml:space="preserve">A fancy ashlar stone fireplace. Nothing beats sitting around the fire on a cold day.</source>
@@ -24372,7 +24372,7 @@
       </trans-unit>
       <trans-unit id="A large stone table crafted by an expert mason" xml:space="preserve">
         <source xml:space="preserve">A large stone table crafted by an expert mason</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een grote stenen tafel, gemaakt door een ervaren steenhouwer</target>
+        <target xml:space="preserve" state="translated">Een grote stenen tafel, gemaakt door een deskundige metselaar</target>
       </trans-unit>
       <trans-unit id="A beautiful ashlar stone fountain with flowing water that makes a great centerpiece." xml:space="preserve">
         <source xml:space="preserve">A beautiful ashlar stone fountain with flowing water that makes a great centerpiece.</source>
@@ -24380,7 +24380,7 @@
       </trans-unit>
       <trans-unit id="A modern carpentry table with an electric motor and heavy duty steel sawblades." xml:space="preserve">
         <source xml:space="preserve">A modern carpentry table with an electric motor and heavy duty steel sawblades.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een moderne werkbank met een elektromotor en zware stalen zaagbladen.</target>
+        <target xml:space="preserve" state="translated">Een moderne werkbank voor timmerwerk met een elektromotor en zware stalen zaagbladen.</target>
       </trans-unit>
       <trans-unit id="A fancy ashlar stone table that has been adorned with gold" xml:space="preserve">
         <source xml:space="preserve">A fancy ashlar stone table that has been adorned with gold</source>
@@ -24933,7 +24933,7 @@
       </trans-unit>
       <trans-unit id="missing crafting table" xml:space="preserve">
         <source xml:space="preserve">missing crafting table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">ontbrekende werkbank</target>
+        <target xml:space="preserve" state="translated">ontbrekende werkbank</target>
       </trans-unit>
       <trans-unit id="Uncraftable Accessed" xml:space="preserve">
         <source xml:space="preserve">Uncraftable Accessed</source>
@@ -25454,7 +25454,7 @@
       </trans-unit>
       <trans-unit id="Crafting table" xml:space="preserve">
         <source xml:space="preserve">Crafting table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Werkbank</target>
+        <target xml:space="preserve" state="translated">Werkbank</target>
       </trans-unit>
       <trans-unit id="Min Durability" xml:space="preserve">
         <source xml:space="preserve">Min Durability</source>
@@ -26484,7 +26484,7 @@
       </trans-unit>
       <trans-unit id="Duplicate deeds claiming plot {0}: '{1}' and '{2}'.  Removing from {3}." xml:space="preserve">
         <source xml:space="preserve">Duplicate deeds claiming plot <ph id="0">{0}</ph>: '<ph id="1">{1}</ph>' and '<ph id="2">{2}</ph>'.  Removing from <ph id="3">{3}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dubbele documenten die aanspraak maken op perceel <ph id="0">{0}</ph>: '<ph id="1">{1}</ph>' en '<ph id="2">{2}</ph>'.  Verwijderen van <ph id="3">{3}</ph>.</target>
+        <target xml:space="preserve" state="translated">Dubbele aktes die perceel <ph id="0">{0}</ph> in bezit nemen: '<ph id="1">{1}</ph>' en '<ph id="2">{2}</ph>'. Wordt verwijderd uit <ph id="3">{3}</ph>.</target>
       </trans-unit>
       <trans-unit id="Notify" xml:space="preserve">
         <source xml:space="preserve">Notify</source>
@@ -28720,7 +28720,7 @@
       </trans-unit>
       <trans-unit id="A large lumber table for eating meals or getting some work done." xml:space="preserve">
         <source xml:space="preserve">A large lumber table for eating meals or getting some work done.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een grote houten tafel om aan te eten of wat werk te doen.</target>
+        <target xml:space="preserve" state="translated">Een grote tafel van timmerhout om aan te eten of wat werk te doen.</target>
       </trans-unit>
       <trans-unit id="A sturdy lumber chair. It doesn't feel as wobbly as more basic wooden chairs." xml:space="preserve">
         <source xml:space="preserve">A sturdy lumber chair. It doesn't feel as wobbly as more basic wooden chairs.</source>
@@ -29382,7 +29382,7 @@
       </trans-unit>
       <trans-unit id="This plot is already claimed." xml:space="preserve">
         <source xml:space="preserve">This plot is already claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dit plot is al bezet.</target>
+        <target xml:space="preserve" state="translated">Dit perceel is al in bezit genomen.</target>
       </trans-unit>
       <trans-unit id="Starting a New {0}" xml:space="preserve">
         <source xml:space="preserve">Starting a New <ph id="0">{0}</ph></source>
@@ -29678,7 +29678,7 @@
       </trans-unit>
       <trans-unit id="Craft Tables" xml:space="preserve">
         <source xml:space="preserve">Craft Tables</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Werktafels</target>
+        <target xml:space="preserve" state="translated">Werkbanken</target>
       </trans-unit>
       <trans-unit id="Beds" xml:space="preserve">
         <source xml:space="preserve">Beds</source>
@@ -29818,7 +29818,7 @@
       </trans-unit>
       <trans-unit id="Click existing claims to erase them. Hold left-control to temporarily switch viewed layer." xml:space="preserve">
         <source xml:space="preserve">Click existing claims to erase them. Hold left-control to temporarily switch viewed layer.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Klik op bestaande claims om ze te wissen. Houd de linker-Control-toets ingedrukt om tijdelijk van laag te wisselen.</target>
+        <target xml:space="preserve" state="translated">Klik op bestaand grondbezit om het te wissen. Houd de linker-Ctrl-toets ingedrukt om tijdelijk van weergegeven laag te wisselen.</target>
       </trans-unit>
       <trans-unit id="Draft election of type {0}." xml:space="preserve">
         <source xml:space="preserve">Draft election of type <ph id="0">{0}</ph>.</source>
@@ -30326,7 +30326,7 @@
       </trans-unit>
       <trans-unit id="Claim Or Unclaim Property" xml:space="preserve">
         <source xml:space="preserve">Claim Or Unclaim Property</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Eigendom claimen of vrijgeven</target>
+        <target xml:space="preserve" state="translated">Eigendom in bezit nemen of opgeven</target>
       </trans-unit>
       <trans-unit id="Residency Changed" xml:space="preserve">
         <source xml:space="preserve">Residency Changed</source>
@@ -30794,11 +30794,11 @@
       </trans-unit>
       <trans-unit id="Advanced Tailoring Table" xml:space="preserve">
         <source xml:space="preserve">Advanced Tailoring Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geavanceerde aanpassingstabel</target>
+        <target xml:space="preserve" state="translated">Geavanceerde naaitafel</target>
       </trans-unit>
       <trans-unit id="An advanced tailoring table." xml:space="preserve">
         <source xml:space="preserve">An advanced tailoring table.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een geavanceerde aanpassingstabel.</target>
+        <target xml:space="preserve" state="translated">Een geavanceerde naaitafel.</target>
       </trans-unit>
       <trans-unit id="Plant to grow cotton." xml:space="preserve">
         <source xml:space="preserve">Plant to grow cotton.</source>
@@ -31654,7 +31654,7 @@
       </trans-unit>
       <trans-unit id="Capentry Table Recipe" xml:space="preserve">
         <source xml:space="preserve">Capentry Table Recipe</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Recept voor een timmertafel</target>
+        <target xml:space="preserve" state="translated">Recept voor de timmerwerktafel</target>
       </trans-unit>
       <trans-unit id="Donations Welcome" xml:space="preserve">
         <source xml:space="preserve">Donations Welcome</source>
@@ -32429,19 +32429,19 @@
       </trans-unit>
       <trans-unit id="Decreases resource cost for the table work order by" xml:space="preserve">
         <source xml:space="preserve">Decreases resource cost for the table work order by</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verlaagt de grondstofkosten voor de werkopdracht op de tafel met</target>
+        <target xml:space="preserve" state="translated">Verlaagt de grondstofkosten voor de werkopdracht van de werkbank met</target>
       </trans-unit>
       <trans-unit id="Decreases craft time for the table work orders by" xml:space="preserve">
         <source xml:space="preserve">Decreases craft time for the table work orders by</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verkort de productietijd voor de werkorders op de werkbank met</target>
+        <target xml:space="preserve" state="translated">Verkort de maaktijd voor de werkopdrachten van de werkbank met</target>
       </trans-unit>
       <trans-unit id="Decreases resource cost for the table work order created with" xml:space="preserve">
         <source xml:space="preserve">Decreases resource cost for the table work order created with</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verlaagt de grondstofkosten voor de werkorder die is aangemaakt met</target>
+        <target xml:space="preserve" state="translated">Verlaagt de grondstofkosten voor de werkopdracht die is aangemaakt met</target>
       </trans-unit>
       <trans-unit id="Decreases craft time for the table work orders created with" xml:space="preserve">
         <source xml:space="preserve">Decreases craft time for the table work orders created with</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verkort de productietijd voor de werkorders die zijn aangemaakt met</target>
+        <target xml:space="preserve" state="translated">Verkort de maaktijd voor de werkopdrachten die zijn aangemaakt met</target>
       </trans-unit>
       <trans-unit id="State: " xml:space="preserve">
         <source xml:space="preserve">State: </source>
@@ -33517,7 +33517,7 @@
       </trans-unit>
       <trans-unit id="Tuition paid to table owner." xml:space="preserve">
         <source xml:space="preserve">Tuition paid to table owner.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het lesgeld wordt betaald aan de eigenaar van de tafel.</target>
+        <target xml:space="preserve" state="translated">Lesgeld betaald aan de eigenaar van de werkbank.</target>
       </trans-unit>
       <trans-unit id="Tuition refunded to the student, if left early." xml:space="preserve">
         <source xml:space="preserve">Tuition refunded to the student, if left early.</source>
@@ -34191,7 +34191,7 @@
       </trans-unit>
       <trans-unit id="Most recent records wont be processed in order to have more exact values for laws like 'Users who in last 1 hour claimed plots ...'. You may want to tweak this value to increase this support. " xml:space="preserve">
         <source xml:space="preserve">Most recent records wont be processed in order to have more exact values for laws like 'Users who in last 1 hour claimed plots ...'. You may want to tweak this value to increase this support. </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De meest recente gegevens worden niet verwerkt om nauwkeurigere waarden te krijgen voor wetten zoals 'Gebruikers die in het afgelopen uur percelen hebben opgeëist...'. Misschien wil je deze waarde aanpassen om deze ondersteuning te verbeteren. </target>
+        <target xml:space="preserve" state="translated">De meest recente gegevens worden niet verwerkt, zodat wetten als 'Gebruikers die in het afgelopen uur percelen in bezit hebben genomen ...' nauwkeurigere waarden krijgen. Je kunt deze waarde aanpassen om dit beter te ondersteunen. </target>
       </trans-unit>
       <trans-unit id="It rebuilds database file at the moment of exiting the application. It may reduce space of stats file, but it will increase the time needed to exit. " xml:space="preserve">
         <source xml:space="preserve">It rebuilds database file at the moment of exiting the application. It may reduce space of stats file, but it will increase the time needed to exit. </source>
@@ -34447,7 +34447,7 @@
       </trans-unit>
       <trans-unit id="Cast Iron Table" xml:space="preserve">
         <source xml:space="preserve">Cast Iron Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Gietijzeren tafel</target>
+        <target xml:space="preserve" state="translated">Gietijzeren tafel</target>
       </trans-unit>
       <trans-unit id="Elevator Call Post" xml:space="preserve">
         <source xml:space="preserve">Elevator Call Post</source>
@@ -34511,7 +34511,7 @@
       </trans-unit>
       <trans-unit id="Small Meeting Table" xml:space="preserve">
         <source xml:space="preserve">Small Meeting Table</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kleine vergadertafel</target>
+        <target xml:space="preserve" state="translated">Kleine vergadertafel</target>
       </trans-unit>
       <trans-unit id="Steel Abstract Fixture" xml:space="preserve">
         <source xml:space="preserve">Steel Abstract Fixture</source>
@@ -35827,7 +35827,7 @@
       </trans-unit>
       <trans-unit id="Can't unclaim plot: You have residents on the property, you will need to evict them before unclaiming land." xml:space="preserve">
         <source xml:space="preserve">Can't unclaim plot: You have residents on the property, you will need to evict them before unclaiming land.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt het perceel niet vrijgeven: er wonen mensen op het terrein, je moet ze eerst uitzetten voordat je het land vrij kunt geven.</target>
+        <target xml:space="preserve" state="translated">Kan het perceel niet opgeven: er wonen ingezetenen op het eigendom. Je moet ze uitzetten voordat je het land opgeeft.</target>
       </trans-unit>
       <trans-unit id="Cannot move selected plot onto {0}: would result in non-contiguous deed" xml:space="preserve">
         <source xml:space="preserve">Cannot move selected plot onto <ph id="0">{0}</ph>: would result in non-contiguous deed</source>
@@ -36132,11 +36132,11 @@
       </trans-unit>
       <trans-unit id="Room must contain a working crafting table that uses {0} in order to teach." xml:space="preserve">
         <source xml:space="preserve">Room must contain a working crafting table that uses <ph id="0">{0}</ph> in order to teach.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De kamer moet een werkende werkbank bevatten die <ph id="0">{0}</ph> gebruikt om les te geven.</target>
+        <target xml:space="preserve" state="translated">De kamer moet een werkende werkbank bevatten die <ph id="0">{0}</ph> gebruikt om les te kunnen geven.</target>
       </trans-unit>
       <trans-unit id="Crafting table used for teaching ({0}) for {1} is not enabled." xml:space="preserve">
         <source xml:space="preserve">Crafting table used for teaching (<ph id="0">{0}</ph>) for <ph id="1">{1}</ph> is not enabled.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De knutseltafel die wordt gebruikt voor onderwijs (<ph id="0">{0}</ph>) voor <ph id="1">{1}</ph> is niet ingeschakeld.</target>
+        <target xml:space="preserve" state="translated">De werkbank die voor het lesgeven (<ph id="0">{0}</ph>) voor <ph id="1">{1}</ph> wordt gebruikt, is niet ingeschakeld.</target>
       </trans-unit>
       <trans-unit id="No teacher assigned." xml:space="preserve">
         <source xml:space="preserve">No teacher assigned.</source>
@@ -36280,7 +36280,7 @@
       </trans-unit>
       <trans-unit id="Location overlaps {0} but the plot is unowned.  Claim the plot first to place here." xml:space="preserve">
         <source xml:space="preserve">Location overlaps <ph id="0">{0}</ph> but the plot is unowned.  Claim the plot first to place here.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De locatie overlapt <ph id="0">{0}</ph>, maar het plot is nog niet toegeëigend. Claim het plot eerst om hier te plaatsen.</target>
+        <target xml:space="preserve" state="translated">De locatie overlapt <ph id="0">{0}</ph>, maar het perceel heeft geen eigenaar. Neem het perceel eerst in bezit om hier te plaatsen.</target>
       </trans-unit>
       <trans-unit id="Location overlaps {0} but you don't have ownership access on this plot." xml:space="preserve">
         <source xml:space="preserve">Location overlaps <ph id="0">{0}</ph> but you don't have ownership access on this plot.</source>
@@ -36308,19 +36308,19 @@
       </trans-unit>
       <trans-unit id="Plot neighbors existing {0} plot and can be claimed." xml:space="preserve">
         <source xml:space="preserve">Plot neighbors existing <ph id="0">{0}</ph> plot and can be claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Percelen grenzen aan bestaande <ph id="0">{0}</ph>-percelen en kunnen worden opgeëist.</target>
+        <target xml:space="preserve" state="translated">Het perceel grenst aan een bestaand perceel van <ph id="0">{0}</ph> en kan in bezit worden genomen.</target>
       </trans-unit>
       <trans-unit id="Plot does not neighbor existing plot of {0} and cannot be claimed." xml:space="preserve">
         <source xml:space="preserve">Plot does not neighbor existing plot of <ph id="0">{0}</ph> and cannot be claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het verhaal sluit niet aan bij het bestaande verhaal van <ph id="0">{0}</ph> en kan niet worden geclaimd.</target>
+        <target xml:space="preserve" state="translated">Het perceel grenst niet aan een bestaand perceel van <ph id="0">{0}</ph> en kan niet in bezit worden genomen.</target>
       </trans-unit>
       <trans-unit id="Claiming Plots for {0}" xml:space="preserve">
         <source xml:space="preserve">Claiming Plots for <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Percelen claimen voor <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Percelen in bezit nemen voor <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} of {1} plots claimed." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> of <ph id="1">{1}</ph> plots claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> van <ph id="1">{1}</ph> plots geclaimd.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> van <ph id="1">{1}</ph> percelen in bezit genomen.</target>
       </trans-unit>
       <trans-unit id="Day {0} - {1} online" xml:space="preserve">
         <source xml:space="preserve">Day <ph id="0">{0}</ph> - <ph id="1">{1}</ph> online</source>
@@ -38049,7 +38049,7 @@
       </trans-unit>
       <trans-unit id="View and create build orders from this crafting table." xml:space="preserve">
         <source xml:space="preserve">View and create build orders from this crafting table.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bekijk en maak bouwopdrachten vanaf deze werkbank.</target>
+        <target xml:space="preserve" state="translated">Bouwopdrachten bekijken en aanmaken vanaf deze werkbank.</target>
       </trans-unit>
       <trans-unit id="Sets the currency used to rent this workbench." xml:space="preserve">
         <source xml:space="preserve">Sets the currency used to rent this workbench.</source>
@@ -38254,11 +38254,11 @@
       </trans-unit>
       <trans-unit id="It is very stable." xml:space="preserve">
         <source xml:space="preserve">It is very stable.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het is erg stabiel.</target>
+        <target xml:space="preserve" state="translated">Hij is erg stevig.</target>
       </trans-unit>
       <trans-unit id="Does not look very comfortable." xml:space="preserve">
         <source xml:space="preserve">Does not look very comfortable.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ziet er niet erg comfortabel uit.</target>
+        <target xml:space="preserve" state="translated">Ziet er niet erg comfortabel uit.</target>
       </trans-unit>
       <trans-unit id="A solid bed made slightly more comfortable by adding cotton." xml:space="preserve">
         <source xml:space="preserve">A solid bed made slightly more comfortable by adding cotton.</source>
@@ -39008,7 +39008,7 @@
       </trans-unit>
       <trans-unit id="Claim More Land" xml:space="preserve">
         <source xml:space="preserve">Claim More Land</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Meer land claimen</target>
+        <target xml:space="preserve" state="translated">Meer land in bezit nemen</target>
       </trans-unit>
       <trans-unit id="Build with a Hammer" xml:space="preserve">
         <source xml:space="preserve">Build with a Hammer</source>
@@ -39108,11 +39108,11 @@
       </trans-unit>
       <trans-unit id="Plot claimed for {0}." xml:space="preserve">
         <source xml:space="preserve">Plot claimed for <ph id="0">{0}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhaal geclaimd voor <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">Perceel in bezit genomen voor <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Plot unclaimed for {0}." xml:space="preserve">
         <source xml:space="preserve">Plot unclaimed for <ph id="0">{0}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhaal nog niet geclaimd voor <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">Perceel opgegeven voor <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Objects destroyed: {0}" xml:space="preserve">
         <source xml:space="preserve">Objects destroyed: <ph id="0">{0}</ph></source>
@@ -39218,11 +39218,11 @@
       </trans-unit>
       <trans-unit id="You can now claim {0} more plots on {1} ({2} total)." xml:space="preserve">
         <source xml:space="preserve">You can now claim <ph id="0">{0}</ph> more plots on <ph id="1">{1}</ph> (<ph id="2">{2}</ph> total).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt nu <ph id="0">{0}</ph> meer percelen claimen op <ph id="1">{1}</ph> (<ph id="2">{2}</ph> in totaal).</target>
+        <target xml:space="preserve" state="translated">Je kunt nu <ph id="0">{0}</ph> percelen meer in bezit nemen op <ph id="1">{1}</ph> (<ph id="2">{2}</ph> in totaal).</target>
       </trans-unit>
       <trans-unit id="You can now claim {0} fewer plots on {1} ({2} total)." xml:space="preserve">
         <source xml:space="preserve">You can now claim <ph id="0">{0}</ph> fewer plots on <ph id="1">{1}</ph> (<ph id="2">{2}</ph> total).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt nu <ph id="0">{0}</ph> minder percelen claimen op <ph id="1">{1}</ph> (<ph id="2">{2}</ph> totaal).</target>
+        <target xml:space="preserve" state="translated">Je kunt nu <ph id="0">{0}</ph> percelen minder in bezit nemen op <ph id="1">{1}</ph> (<ph id="2">{2}</ph> in totaal).</target>
       </trans-unit>
       <trans-unit id="Default Plots from Stake: {0}" xml:space="preserve">
         <source xml:space="preserve">Default Plots from Stake: <ph id="0">{0}</ph></source>
@@ -39230,7 +39230,7 @@
       </trans-unit>
       <trans-unit id="Total: {0} ({1} currently claimed)." xml:space="preserve">
         <source xml:space="preserve">Total: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> currently claimed).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Totaal: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> momenteel geclaimd).</target>
+        <target xml:space="preserve" state="translated">Totaal: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> nu in bezit).</target>
       </trans-unit>
       <trans-unit id="Default Plots from Stake:" xml:space="preserve">
         <source xml:space="preserve">Default Plots from Stake:</source>
@@ -39238,11 +39238,11 @@
       </trans-unit>
       <trans-unit id="{0} ({1} currently claimed)." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> currently claimed).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> momenteel geclaimd).</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> nu in bezit).</target>
       </trans-unit>
       <trans-unit id="This is not on owned property and no plots can be claimed." xml:space="preserve">
         <source xml:space="preserve">This is not on owned property and no plots can be claimed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dit is geen privé-eigendom en er kunnen geen percelen worden opgeëist.</target>
+        <target xml:space="preserve" state="translated">Dit ligt niet op eigendom en er kunnen geen percelen in bezit worden genomen.</target>
       </trans-unit>
       <trans-unit id="Plot Sources" xml:space="preserve">
         <source xml:space="preserve">Plot Sources</source>
@@ -39250,7 +39250,7 @@
       </trans-unit>
       <trans-unit id="Claim Papers are in use. Unclaim plots first." xml:space="preserve">
         <source xml:space="preserve">Claim Papers are in use. Unclaim plots first.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Claim Papers zijn in gebruik. Claim eerst geen percelen.</target>
+        <target xml:space="preserve" state="translated">Eigendomsrechtpapieren zijn in gebruik. Geef eerst percelen op.</target>
       </trans-unit>
       <trans-unit id="this.DescribePlotsClaimed" xml:space="preserve">
         <source xml:space="preserve">this.DescribePlotsClaimed</source>
@@ -39806,11 +39806,11 @@
       </trans-unit>
       <trans-unit id="Attached Claim Papers" xml:space="preserve">
         <source xml:space="preserve">Attached Claim Papers</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bijgevoegde claimdocumenten</target>
+        <target xml:space="preserve" state="translated">Bijgevoegde eigendomsrechtpapieren</target>
       </trans-unit>
       <trans-unit id="Spawned Claim Papers and Stakes" xml:space="preserve">
         <source xml:space="preserve">Spawned Claim Papers and Stakes</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Gegenererde claimdocumenten en palen</target>
+        <target xml:space="preserve" state="translated">Aangemaakte eigendomsrechtpapieren en grenspalen</target>
       </trans-unit>
       <trans-unit id="Reserve:" xml:space="preserve">
         <source xml:space="preserve">Reserve:</source>
@@ -42039,7 +42039,7 @@
       </trans-unit>
       <trans-unit id="Is this position being claimed for a new settlement?" xml:space="preserve">
         <source xml:space="preserve">Is this position being claimed for a new settlement?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Wordt deze positie opgeëist voor een nieuwe nederzetting?</target>
+        <target xml:space="preserve" state="translated">Wordt deze positie in bezit genomen voor een nieuwe nederzetting?</target>
       </trans-unit>
       <trans-unit id="Bank accounts serve as a storage and separation of currency for different uses by various citizens and government entities." xml:space="preserve">
         <source xml:space="preserve">Bank accounts serve as a storage and separation of currency for different uses by various citizens and government entities.</source>
@@ -42677,7 +42677,7 @@
       </trans-unit>
       <trans-unit id="Claims land for {0}." xml:space="preserve">
         <source xml:space="preserve">Claims land for <ph id="0">{0}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Claim land voor <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">Neemt land in bezit voor <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Reference" xml:space="preserve">
         <source xml:space="preserve">Reference</source>
@@ -44924,7 +44924,7 @@
       </trans-unit>
       <trans-unit id="Was the reputation transferred manually or from a labor party?" xml:space="preserve">
         <source xml:space="preserve">Was the reputation transferred manually or from a labor party?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Is de reputatie handmatig overgedragen of via een arbeiderspartij?</target>
+        <target xml:space="preserve" state="translated">Is de reputatie handmatig overgedragen of via een werkgroep?</target>
       </trans-unit>
       <trans-unit id="The amount of reputation that was transferred." xml:space="preserve">
         <source xml:space="preserve">The amount of reputation that was transferred.</source>
@@ -50558,7 +50558,7 @@
       </trans-unit>
       <trans-unit id="Has Diplomatic Privileges" xml:space="preserve">
         <source xml:space="preserve">Has Diplomatic Privileges</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Heeft diplomatieke privileges</target>
+        <target xml:space="preserve" state="translated">Heeft diplomatieke bevoegdheden</target>
       </trans-unit>
       <trans-unit id="Allow Become Citizen Upon Homestead Placement" xml:space="preserve">
         <source xml:space="preserve">Allow Become Citizen Upon Homestead Placement</source>
@@ -53184,7 +53184,7 @@
       </trans-unit>
       <trans-unit id="Cannot perform an annex unless you have diplomatic priviliges in the annexing settlement." xml:space="preserve">
         <source xml:space="preserve">Cannot perform an annex unless you have diplomatic priviliges in the annexing settlement.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen annexatie uitvoeren tenzij je diplomatieke privileges hebt in de te annexeren nederzetting.</target>
+        <target xml:space="preserve" state="translated">Je kunt geen annexatie uitvoeren tenzij je diplomatieke bevoegdheden hebt in de annexerende nederzetting.</target>
       </trans-unit>
       <trans-unit id="All users in annexation target are {0}, so no resources spent." xml:space="preserve">
         <source xml:space="preserve">All users in annexation target are <ph id="0">{0}</ph>, so no resources spent.</source>
@@ -61538,7 +61538,7 @@
       </trans-unit>
       <trans-unit id="Reduce costs for Lumber Blocks and labor cost of Carpentry recipes." xml:space="preserve">
         <source xml:space="preserve">Reduce costs for Lumber Blocks and labor cost of Carpentry recipes.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verlaag de kosten voor houtblokken en de arbeidskosten van timmerrecepten.</target>
+        <target xml:space="preserve" state="translated">Verlaag de kosten van timmerhoutblokken en de arbeidskosten van timmerwerkrecepten.</target>
       </trans-unit>
       <trans-unit id="Lumber Investment: Carpentry" xml:space="preserve">
         <source xml:space="preserve">Lumber Investment: Carpentry</source>
@@ -77384,9 +77384,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Guests">
         <source xml:space="preserve">Guests</source>
+        <target state="translated">Gasten</target>
       </trans-unit>
       <trans-unit id="Culture of Citizens of {0}">
         <source xml:space="preserve">Culture of Citizens of <ph id="0">{0}</ph></source>
+        <target state="translated">Cultuur van de burgers van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Citizen Residencies of {0}">
         <source xml:space="preserve">Citizen Residencies of <ph id="0">{0}</ph></source>
@@ -77405,9 +77407,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No dinner parties held on the properties of {0} lately.">
         <source xml:space="preserve">No dinner parties held on the properties of <ph id="0">{0}</ph> lately.</source>
+        <target state="translated">Er zijn de laatste tijd geen etentjes gehouden op de eigendommen van <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Culture of Citizens">
         <source xml:space="preserve">Culture of Citizens</source>
+        <target state="translated">Cultuur van de burgers</target>
       </trans-unit>
       <trans-unit id="Citizen Residencies">
         <source xml:space="preserve">Citizen Residencies</source>
@@ -77417,6 +77421,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Own culture">
         <source xml:space="preserve">Own culture</source>
+        <target state="translated">Eigen cultuur</target>
       </trans-unit>
       <trans-unit id="No inhabited residencies.">
         <source xml:space="preserve">No inhabited residencies.</source>
@@ -77453,6 +77458,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Settlement Flag">
         <source xml:space="preserve">Settlement Flag</source>
+        <target state="translated">Nederzettingsvlag</target>
       </trans-unit>
       <trans-unit id="Settlement Banner">
         <source xml:space="preserve">Settlement Banner</source>
@@ -77465,6 +77471,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Vertical Pipe">
         <source xml:space="preserve">Vertical Pipe</source>
+        <target state="translated">Verticale buis</target>
       </trans-unit>
       <trans-unit id="Tee With Up And Down Outlets">
         <source xml:space="preserve">Tee With Up And Down Outlets</source>
@@ -77477,27 +77484,34 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Pipe Tee">
         <source xml:space="preserve">Pipe Tee</source>
+        <target state="translated">T-stuk</target>
       </trans-unit>
       <trans-unit id="Vertical Cross">
         <source xml:space="preserve">Vertical Cross</source>
       </trans-unit>
       <trans-unit id="Upward Tee">
         <source xml:space="preserve">Upward Tee</source>
+        <target state="translated">T-stuk omhoog</target>
       </trans-unit>
       <trans-unit id="Downward Tee">
         <source xml:space="preserve">Downward Tee</source>
+        <target state="translated">T-stuk omlaag</target>
       </trans-unit>
       <trans-unit id="Straight Pipe">
         <source xml:space="preserve">Straight Pipe</source>
+        <target state="translated">Rechte buis</target>
       </trans-unit>
       <trans-unit id="Vertical Tee">
         <source xml:space="preserve">Vertical Tee</source>
+        <target state="translated">Verticaal T-stuk</target>
       </trans-unit>
       <trans-unit id="Upward Bend">
         <source xml:space="preserve">Upward Bend</source>
+        <target state="translated">Bocht omhoog</target>
       </trans-unit>
       <trans-unit id="Downward Bend">
         <source xml:space="preserve">Downward Bend</source>
+        <target state="translated">Bocht omlaag</target>
       </trans-unit>
       <trans-unit id="Six-Way Cross">
         <source xml:space="preserve">Six-Way Cross</source>
@@ -77519,6 +77533,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Pipe Cross">
         <source xml:space="preserve">Pipe Cross</source>
+        <target state="translated">Kruisstuk</target>
       </trans-unit>
       <trans-unit id="Bend With Up And Down Outlets">
         <source xml:space="preserve">Bend With Up And Down Outlets</source>
@@ -77531,12 +77546,14 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Pipe Bend">
         <source xml:space="preserve">Pipe Bend</source>
+        <target state="translated">Buisbocht</target>
       </trans-unit>
       <trans-unit id="Auto-Connecting Pipe">
         <source xml:space="preserve">Auto-Connecting Pipe</source>
       </trans-unit>
       <trans-unit id="Tees">
         <source xml:space="preserve">Tees</source>
+        <target state="translated">T-stukken</target>
       </trans-unit>
       <trans-unit id="Automatic">
         <source xml:space="preserve">Automatic</source>
@@ -77549,12 +77566,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Crosses">
         <source xml:space="preserve">Crosses</source>
+        <target state="translated">Kruisstukken</target>
       </trans-unit>
       <trans-unit id="Straights And Bends">
         <source xml:space="preserve">Straights And Bends</source>
+        <target state="translated">Rechte stukken en bochten</target>
       </trans-unit>
       <trans-unit id="Culture of {0}">
         <source xml:space="preserve">Culture of <ph id="0">{0}</ph></source>
+        <target state="translated">Cultuur van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} blocks out from a column, up to {1} stepped out as a corbel">
         <source xml:space="preserve"><ph id="0">{0}</ph> blocks out from a column, up to <ph id="1">{1}</ph> stepped out as a corbel</source>
@@ -77570,6 +77590,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Jurisdiction: {0}">
         <source xml:space="preserve">Jurisdiction: <ph id="0">{0}</ph></source>
+        <target state="translated">Rechtsgebied: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Influence Shape:">
         <source xml:space="preserve">Influence Shape:</source>
@@ -77600,9 +77621,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Art">
         <source xml:space="preserve">Art</source>
+        <target state="translated">Kunst</target>
       </trans-unit>
       <trans-unit id="Works of art">
         <source xml:space="preserve">Works of art</source>
+        <target state="translated">Kunstwerken</target>
       </trans-unit>
       <trans-unit id="Capped by the plots">
         <source xml:space="preserve">Capped by the plots</source>
@@ -77615,6 +77638,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Painted walls">
         <source xml:space="preserve">Painted walls</source>
+        <target state="translated">Geschilderde muren</target>
       </trans-unit>
       <trans-unit id="Ground pollution">
         <source xml:space="preserve">Ground pollution</source>
@@ -77624,6 +77648,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Each further room of the property counts less than the one before, so one great room beats many small ones.">
         <source xml:space="preserve">Each further room of the property counts less than the one before, so one great room beats many small ones.</source>
+        <target state="translated">Elke volgende kamer van het eigendom telt minder dan de vorige, dus één prachtige kamer is meer waard dan veel kleine.</target>
       </trans-unit>
       <trans-unit id="unknown">
         <source xml:space="preserve">unknown</source>
@@ -77654,9 +77679,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No art in this room.">
         <source xml:space="preserve">No art in this room.</source>
+        <target state="translated">Geen kunst in deze kamer.</target>
       </trans-unit>
       <trans-unit id="This room is not closed: its works of art count nothing.">
         <source xml:space="preserve">This room is not closed: its works of art count nothing.</source>
+        <target state="translated">Deze kamer is niet gesloten: de kunstwerken erin tellen niet mee.</target>
       </trans-unit>
       <trans-unit id="This room is disabled by a broken block: its works of art count nothing until it is fixed.">
         <source xml:space="preserve">This room is disabled by a broken block: its works of art count nothing until it is fixed.</source>
@@ -77669,12 +77696,14 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Architecture">
         <source xml:space="preserve">Architecture</source>
+        <target state="translated">Architectuur</target>
       </trans-unit>
       <trans-unit id="its rooms and outdoors">
         <source xml:space="preserve">its rooms and outdoors</source>
       </trans-unit>
       <trans-unit id="Discounts only apply to positive prices.">
         <source xml:space="preserve">Discounts only apply to positive prices.</source>
+        <target state="translated">Kortingen gelden alleen voor positieve prijzen.</target>
       </trans-unit>
       <trans-unit id="Place Boundary Marker">
         <source xml:space="preserve">Place Boundary Marker</source>
@@ -77705,6 +77734,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="With a pipe in hand">
         <source xml:space="preserve">With a pipe in hand</source>
+        <target state="translated">Met een buis in de hand</target>
       </trans-unit>
       <trans-unit id="Always">
         <source xml:space="preserve">Always</source>
@@ -77753,9 +77783,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Now waves the flag of {0}.">
         <source xml:space="preserve">Now waves the flag of <ph id="0">{0}</ph>.</source>
+        <target state="translated">Nu wappert hier de vlag van <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="You are not a citizen of any settlement: the flag stays bare.">
         <source xml:space="preserve">You are not a citizen of any settlement: the flag stays bare.</source>
+        <target state="translated">Je bent geen burger van een nederzetting: de vlag blijft leeg.</target>
       </trans-unit>
       <trans-unit id="Minimum ({0} settings): {1}">
         <source xml:space="preserve">Minimum (<ph id="0">{0}</ph> settings): <ph id="1">{1}</ph></source>
@@ -77783,42 +77815,55 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Settlement of voters">
         <source xml:space="preserve">Settlement of voters</source>
+        <target state="translated">Nederzetting van de stemmers</target>
       </trans-unit>
       <trans-unit id="No votes yet.">
         <source xml:space="preserve">No votes yet.</source>
+        <target state="translated">Nog geen stemmen.</target>
       </trans-unit>
       <trans-unit id="Symbols">
         <source xml:space="preserve">Symbols</source>
+        <target state="translated">Symbolen</target>
       </trans-unit>
       <trans-unit id="Crescent">
         <source xml:space="preserve">Crescent</source>
+        <target state="translated">Halve maan</target>
       </trans-unit>
       <trans-unit id="A crescent.">
         <source xml:space="preserve">A crescent.</source>
+        <target state="translated">Een halve maan.</target>
       </trans-unit>
       <trans-unit id="Crescent and Star">
         <source xml:space="preserve">Crescent and Star</source>
+        <target state="translated">Halve maan en ster</target>
       </trans-unit>
       <trans-unit id="A crescent with a star.">
         <source xml:space="preserve">A crescent with a star.</source>
+        <target state="translated">Een halve maan met een ster.</target>
       </trans-unit>
       <trans-unit id="Six-Pointed Star">
         <source xml:space="preserve">Six-Pointed Star</source>
+        <target state="translated">Zespuntige ster</target>
       </trans-unit>
       <trans-unit id="A six-pointed star made of two interlaced triangles.">
         <source xml:space="preserve">A six-pointed star made of two interlaced triangles.</source>
+        <target state="translated">Een zespuntige ster van twee in elkaar gevlochten driehoeken.</target>
       </trans-unit>
       <trans-unit id="Maple Leaf">
         <source xml:space="preserve">Maple Leaf</source>
+        <target state="translated">Esdoornblad</target>
       </trans-unit>
       <trans-unit id="An eleven-pointed maple leaf.">
         <source xml:space="preserve">An eleven-pointed maple leaf.</source>
+        <target state="translated">Een esdoornblad met elf punten.</target>
       </trans-unit>
       <trans-unit id="Wheel">
         <source xml:space="preserve">Wheel</source>
+        <target state="translated">Wiel</target>
       </trans-unit>
       <trans-unit id="A wheel with twenty-four spokes.">
         <source xml:space="preserve">A wheel with twenty-four spokes.</source>
+        <target state="translated">Een wiel met vierentwintig spaken.</target>
       </trans-unit>
       <trans-unit id="Growth blocked: something is in the way above it.">
         <source xml:space="preserve">Growth blocked: something is in the way above it.</source>
@@ -77903,6 +77948,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Players without a settlement">
         <source xml:space="preserve">Players without a settlement</source>
+        <target state="translated">Spelers zonder nederzetting</target>
       </trans-unit>
       <trans-unit id="Held at {0} ({1}) on Day {2} · {3}">
         <source xml:space="preserve">Held at <ph id="0">{0}</ph> (<ph id="1">{1}</ph>) on Day <ph id="2">{2}</ph> · <ph id="3">{3}</ph></source>
@@ -77912,30 +77958,38 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Each meal is worth its average nutrition × {0}, times how much the guest liked it.">
         <source xml:space="preserve">Each meal is worth its average nutrition × <ph id="0">{0}</ph>, times how much the guest liked it.</source>
+        <target state="translated">Elke maaltijd is zijn gemiddelde voedingswaarde × <ph id="0">{0}</ph> waard, maal hoeveel de gast ervan genoot.</target>
       </trans-unit>
       <trans-unit id="Settlement of guests">
         <source xml:space="preserve">Settlement of guests</source>
+        <target state="translated">Nederzetting van de gasten</target>
       </trans-unit>
       <trans-unit id="Meals">
         <source xml:space="preserve">Meals</source>
+        <target state="translated">Maaltijden</target>
       </trans-unit>
       <trans-unit id="Taste">
         <source xml:space="preserve">Taste</source>
+        <target state="translated">Smaak</target>
       </trans-unit>
       <trans-unit id="Meals of {0}">
         <source xml:space="preserve">Meals of <ph id="0">{0}</ph></source>
+        <target state="translated">Maaltijden van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Guests from {0}">
         <source xml:space="preserve">Guests from <ph id="0">{0}</ph></source>
+        <target state="translated">Gasten uit <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} ago">
         <source xml:space="preserve"><ph id="0">{0}</ph> ago</source>
+        <target state="translated"><ph id="0">{0}</ph> geleden</target>
       </trans-unit>
       <trans-unit id="{0} ×{1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> ×<ph id="1">{1}</ph></source>
       </trans-unit>
       <trans-unit id="Held in a home">
         <source xml:space="preserve">Held in a home</source>
+        <target state="translated">Gehouden in een woning</target>
       </trans-unit>
       <trans-unit id="The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds {0}, at most {1} of {2}.">
         <source xml:space="preserve">The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds <ph id="0">{0}</ph>, at most <ph id="1">{1}</ph> of <ph id="2">{2}</ph>.</source>
@@ -77993,6 +78047,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Citizen of {0} · Reputation {1}">
         <source xml:space="preserve">Citizen of <ph id="0">{0}</ph> · Reputation <ph id="1">{1}</ph></source>
+        <target state="translated">Burger van <ph id="0">{0}</ph> · Reputatie <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Reputation given by the game itself counts for a share of its points: {0} × {1} = {2}.">
         <source xml:space="preserve">Reputation given by the game itself counts for a share of its points: <ph id="0">{0}</ph> × <ph id="1">{1}</ph> = <ph id="2">{2}</ph>.</source>
@@ -78008,6 +78063,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No settlement">
         <source xml:space="preserve">No settlement</source>
+        <target state="translated">Geen nederzetting</target>
       </trans-unit>
       <trans-unit id="Speaking well of others">
         <source xml:space="preserve">Speaking well of others</source>
@@ -78017,18 +78073,22 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Giver">
         <source xml:space="preserve">Giver</source>
+        <target state="translated">Gever</target>
       </trans-unit>
       <trans-unit id="Settlement of givers">
         <source xml:space="preserve">Settlement of givers</source>
+        <target state="translated">Nederzetting van de gevers</target>
       </trans-unit>
       <trans-unit id="No positive reputation yet.">
         <source xml:space="preserve">No positive reputation yet.</source>
+        <target state="translated">Nog geen positieve reputatie.</target>
       </trans-unit>
       <trans-unit id="+{0} citizens at zero">
         <source xml:space="preserve">+<ph id="0">{0}</ph> citizens at zero</source>
       </trans-unit>
       <trans-unit id="No citizens.">
         <source xml:space="preserve">No citizens.</source>
+        <target state="translated">Geen burgers.</target>
       </trans-unit>
       <trans-unit id="Citizens at zero">
         <source xml:space="preserve">Citizens at zero</source>
@@ -78056,18 +78116,22 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Flagpole">
         <source xml:space="preserve">Flagpole</source>
+        <target state="translated">Vlaggenmast</target>
       </trans-unit>
       <trans-unit id="Flag">
         <source xml:space="preserve">Flag</source>
+        <target state="translated">Vlag</target>
       </trans-unit>
       <trans-unit id="Banner">
         <source xml:space="preserve">Banner</source>
       </trans-unit>
       <trans-unit id="Flies the flag of {0}.">
         <source xml:space="preserve">Flies the flag of <ph id="0">{0}</ph>.</source>
+        <target state="translated">Hier wappert de vlag van <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Not under the influence of any settlement: the flag is bare.">
         <source xml:space="preserve">Not under the influence of any settlement: the flag is bare.</source>
+        <target state="translated">Niet onder invloed van een nederzetting: de vlag is leeg.</target>
       </trans-unit>
       <trans-unit id="This boundary marker of {0} can't leave its plot: moving it further takes an elected title there with Diplomatic Privileges.">
         <source xml:space="preserve">This boundary marker of <ph id="0">{0}</ph> can't leave its plot: moving it further takes an elected title there with Diplomatic Privileges.</source>
@@ -78125,6 +78189,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Nobody lives here, so its housing value brings no culture.">
         <source xml:space="preserve">Nobody lives here, so its housing value brings no culture.</source>
+        <target state="translated">Hier woont niemand, dus de woningwaarde levert geen cultuur op.</target>
       </trans-unit>
       <trans-unit id="{0} ({1} of the housing value){2}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> (<ph id="1">{1}</ph> of the housing value)<ph id="2">{2}</ph>.</source>
@@ -78146,9 +78211,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No votes on this property yet.">
         <source xml:space="preserve">No votes on this property yet.</source>
+        <target state="translated">Nog geen stemmen op dit eigendom.</target>
       </trans-unit>
       <trans-unit id="As a Cultural Property, the {0} points from each room add to the culture of the owning Settlement ({1}), which grows its influence.">
         <source xml:space="preserve">As a Cultural Property, the <ph id="0">{0}</ph> points from each room add to the culture of the owning Settlement (<ph id="1">{1}</ph>), which grows its influence.</source>
+        <target state="translated">Als cultureel erfgoed tellen de <ph id="0">{0}</ph>-punten uit elke kamer mee voor de cultuur van de nederzetting die er eigenaar van is (<ph id="1">{1}</ph>), waardoor haar invloed groeit.</target>
       </trans-unit>
       <trans-unit id="Admin culture boost">
         <source xml:space="preserve">Admin culture boost</source>
@@ -78431,15 +78498,18 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="As the culture of {0} grows, more property can be claimed.">
         <source xml:space="preserve">As the culture of <ph id="0">{0}</ph> grows, more property can be claimed.</source>
+        <target state="translated">Naarmate de cultuur van <ph id="0">{0}</ph> groeit, kan er meer eigendom in bezit worden genomen.</target>
       </trans-unit>
       <trans-unit id="Culture: {0}">
         <source xml:space="preserve">Culture: <ph id="0">{0}</ph></source>
+        <target state="translated">Cultuur: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Culture dropped: stakes and papers follow on {0} if it has not risen back.">
         <source xml:space="preserve">Culture dropped: stakes and papers follow on <ph id="0">{0}</ph> if it has not risen back.</source>
       </trans-unit>
       <trans-unit id="Citizens: {0}">
         <source xml:space="preserve">Citizens: <ph id="0">{0}</ph></source>
+        <target state="translated">Burgers: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} per point of culture and {1} per citizen: {2} ({3} spawned)">
         <source xml:space="preserve"><ph id="0">{0}</ph> per point of culture and <ph id="1">{1}</ph> per citizen: <ph id="2">{2}</ph> (<ph id="3">{3}</ph> spawned)</source>
@@ -78455,12 +78525,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before {0}.">
         <source xml:space="preserve">Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before <ph id="0">{0}</ph>.</source>
+        <target state="translated">Er is niet genoeg cultuur om het grondbezit in stand te houden. Bijbehorende grenspalen en percelen worden verwijderd als dit niet uiterlijk <ph id="0">{0}</ph> is opgelost.</target>
       </trans-unit>
       <trans-unit id="Raise the culture of the settlement.">
         <source xml:space="preserve">Raise the culture of the settlement.</source>
+        <target state="translated">Verhoog de cultuur van de nederzetting.</target>
       </trans-unit>
       <trans-unit id="Welcome more citizens in the settlement.">
         <source xml:space="preserve">Welcome more citizens in the settlement.</source>
+        <target state="translated">Verwelkom meer burgers in de nederzetting.</target>
       </trans-unit>
       <trans-unit id="Removed {0} from {1} because {2} now has a culture of {3} and {4} citizens.">
         <source xml:space="preserve">Removed <ph id="0">{0}</ph> from <ph id="1">{1}</ph> because <ph id="2">{2}</ph> now has a culture of <ph id="3">{3}</ph> and <ph id="4">{4}</ph> citizens.</source>
@@ -78470,9 +78543,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} now has a culture of {1} and {2} citizens: {3} have been added to {4}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> now has a culture of <ph id="1">{1}</ph> and <ph id="2">{2}</ph> citizens: <ph id="3">{3}</ph> have been added to <ph id="4">{4}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph> heeft nu een cultuur van <ph id="1">{1}</ph> en <ph id="2">{2}</ph> burgers: <ph id="3">{3}</ph> zijn toegevoegd aan <ph id="4">{4}</ph>.</target>
       </trans-unit>
       <trans-unit id="The culture of {0} rose to {1}: {2} have been added to {3}.">
         <source xml:space="preserve">The culture of <ph id="0">{0}</ph> rose to <ph id="1">{1}</ph>: <ph id="2">{2}</ph> have been added to <ph id="3">{3}</ph>.</source>
+        <target state="translated">De cultuur van <ph id="0">{0}</ph> is gestegen tot <ph id="1">{1}</ph>: <ph id="2">{2}</ph> zijn toegevoegd aan <ph id="3">{3}</ph>.</target>
       </trans-unit>
       <trans-unit id="To keep them, return {0} to {1}, or raise the culture of the settlement.">
         <source xml:space="preserve">To keep them, return <ph id="0">{0}</ph> to <ph id="1">{1}</ph>, or raise the culture of the settlement.</source>
@@ -78548,6 +78623,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Remove the routed pipe before replacing this block.">
         <source xml:space="preserve">Remove the routed pipe before replacing this block.</source>
+        <target state="translated">Verwijder de aangelegde buis voordat je dit blok vervangt.</target>
       </trans-unit>
       <trans-unit id="Can't replace a block within another world object.">
         <source xml:space="preserve">Can't replace a block within another world object.</source>
