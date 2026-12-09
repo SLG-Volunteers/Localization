@@ -1594,7 +1594,7 @@
       </trans-unit>
       <trans-unit id="Contract Board" xml:space="preserve">
         <source xml:space="preserve">Contract Board</source>
-        <target xml:space="preserve" state="translated">Contract Bord</target>
+        <target xml:space="preserve" state="translated">Contractbord</target>
       </trans-unit>
       <trans-unit id="Couch" xml:space="preserve">
         <source xml:space="preserve">Couch</source>
@@ -6618,7 +6618,7 @@
       </trans-unit>
       <trans-unit id="Contract Title" xml:space="preserve">
         <source xml:space="preserve">Contract Title</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Titel van het contract</target>
+        <target xml:space="preserve" state="translated">Titel van het contract</target>
       </trans-unit>
       <trans-unit id="Looking for wood" xml:space="preserve">
         <source xml:space="preserve">Looking for wood</source>
@@ -7557,11 +7557,11 @@
       </trans-unit>
       <trans-unit id="{0} more copy of this contract available." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> more copy of this contract available.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> Er zijn nog meer exemplaren van dit contract beschikbaar.</target>
+        <target xml:space="preserve" state="translated">Nog <ph id="0">{0}</ph> exemplaar van dit contract beschikbaar.</target>
       </trans-unit>
       <trans-unit id="{0} more copies of this contract available." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> more copies of this contract available.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> Er zijn nog meer exemplaren van dit contract beschikbaar.</target>
+        <target xml:space="preserve" state="translated">Nog <ph id="0">{0}</ph> exemplaren van dit contract beschikbaar.</target>
       </trans-unit>
       <trans-unit id="Contracts" xml:space="preserve">
         <source xml:space="preserve">Contracts</source>
@@ -8683,7 +8683,7 @@
       </trans-unit>
       <trans-unit id="Contract payment for {0}" xml:space="preserve">
         <source xml:space="preserve">Contract payment for <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contractbetaling voor <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Contractbetaling voor <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Refunded payment from escrow for {0}" xml:space="preserve">
         <source xml:space="preserve">Refunded payment from escrow for <ph id="0">{0}</ph></source>
@@ -8691,7 +8691,7 @@
       </trans-unit>
       <trans-unit id="Deposit collected for failed contract {0}" xml:space="preserve">
         <source xml:space="preserve">Deposit collected for failed contract <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Aanbetaling voor mislukt contract <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Borg geïnd voor mislukt contract <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Client bank account must be set." xml:space="preserve">
         <source xml:space="preserve">Client bank account must be set.</source>
@@ -8699,7 +8699,7 @@
       </trans-unit>
       <trans-unit id="Contractor bank account must be set." xml:space="preserve">
         <source xml:space="preserve">Contractor bank account must be set.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Er moet een bankrekening voor de aannemer worden aangemaakt.</target>
+        <target xml:space="preserve" state="translated">De bankrekening van de opdrachtnemer moet zijn ingesteld.</target>
       </trans-unit>
       <trans-unit id="Invalid lender account." xml:space="preserve">
         <source xml:space="preserve">Invalid lender account.</source>
@@ -8983,16 +8983,16 @@
       </trans-unit>
       <trans-unit id="Payment on Completion" xml:space="preserve">
         <source xml:space="preserve">Payment on Completion</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Betaling bij voltooiing</target>
+        <target xml:space="preserve" state="translated">Betaling bij voltooiing</target>
       </trans-unit>
       <trans-unit id="{0} ({1}) to retain from contractor on completion" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> (<ph id="1">{1}</ph>) to retain from contractor on completion</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> (<ph id="1">{1}</ph>) om na voltooiing te behouden van de aannemer</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> (<ph id="1">{1}</ph>) bij voltooiing in te houden van de opdrachtnemer</target>
         <note from="developer">{0} = Value and name of currency - contract payment {1} = Value and name of currency - tax on contract payment</note>
       </trans-unit>
       <trans-unit id="Unnamed Contract" xml:space="preserve">
         <source xml:space="preserve">Unnamed Contract</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Naamloos contract</target>
+        <target xml:space="preserve" state="translated">Naamloos contract</target>
       </trans-unit>
       <trans-unit id="Crafted at a {0}" xml:space="preserve">
         <source xml:space="preserve">Crafted at a <ph id="0">{0}</ph></source>
@@ -9052,11 +9052,11 @@
       </trans-unit>
       <trans-unit id="Cannot post invalid contract." xml:space="preserve">
         <source xml:space="preserve">Cannot post invalid contract.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen ongeldig contract plaatsen.</target>
+        <target xml:space="preserve" state="translated">Je kunt geen ongeldig contract plaatsen.</target>
       </trans-unit>
       <trans-unit id="Contract {0} deleted." xml:space="preserve">
         <source xml:space="preserve">Contract <ph id="0">{0}</ph> deleted.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contract <ph id="0">{0}</ph> verwijderd.</target>
+        <target xml:space="preserve" state="translated">Contract <ph id="0">{0}</ph> verwijderd.</target>
       </trans-unit>
       <trans-unit id="nothing" xml:space="preserve">
         <source xml:space="preserve">nothing</source>
@@ -10414,15 +10414,15 @@
       </trans-unit>
       <trans-unit id="Nested Clause" xml:space="preserve">
         <source xml:space="preserve">Nested Clause</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ingeschoven zin</target>
+        <target xml:space="preserve" state="translated">Geneste clausule</target>
       </trans-unit>
       <trans-unit id="Nested clause has at least one invalid one sub-clause:{0}" xml:space="preserve">
         <source xml:space="preserve">Nested clause has at least one invalid one sub-clause:<ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De geneste clausule bevat ten minste één ongeldige subclausule: <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">De geneste clausule bevat minstens één ongeldige subclausule:<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Nested clause has no sub-clauses specified." xml:space="preserve">
         <source xml:space="preserve">Nested clause has no sub-clauses specified.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De geneste zin heeft geen gespecificeerde onderzinnen.</target>
+        <target xml:space="preserve" state="translated">Voor de geneste clausule zijn geen subclausules opgegeven.</target>
       </trans-unit>
       <trans-unit id="Loan a given amount for a set period to another citizen, with interest.\n\nThe borrower can specify the amount they want to borrow, which the lender defines in the 'allowed debt' range." xml:space="preserve">
         <source xml:space="preserve">Loan a given amount for a set period to another citizen, with interest.\n\nThe borrower can specify the amount they want to borrow, which the lender defines in the 'allowed debt' range.</source>
@@ -10442,7 +10442,7 @@
       </trans-unit>
       <trans-unit id="Put Items in Container" xml:space="preserve">
         <source xml:space="preserve">Put Items in Container</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Doe items in de container</target>
+        <target xml:space="preserve" state="translated">Voorwerpen in een container leggen</target>
       </trans-unit>
       <trans-unit id="Harvest {0}" xml:space="preserve">
         <source xml:space="preserve">Harvest <ph id="0">{0}</ph></source>
@@ -10454,7 +10454,7 @@
       </trans-unit>
       <trans-unit id="Custom Clause" xml:space="preserve">
         <source xml:space="preserve">Custom Clause</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Aangepaste clausule</target>
+        <target xml:space="preserve" state="translated">Aangepaste clausule</target>
       </trans-unit>
       <trans-unit id="Build Room" xml:space="preserve">
         <source xml:space="preserve">Build Room</source>
@@ -15249,7 +15249,7 @@
       </trans-unit>
       <trans-unit id="This clause allows you to define a set of sub-clauses. You can define how many of the sub-classes must be satisfied for this clause to succeed: All, Any, or None.\n\nThis clause is useful for making complex requirements with multiple options for success." xml:space="preserve">
         <source xml:space="preserve">This clause allows you to define a set of sub-clauses. You can define how many of the sub-classes must be satisfied for this clause to succeed: All, Any, or None.\n\nThis clause is useful for making complex requirements with multiple options for success.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule kun je een reeks subclausules definiëren. Je kunt aangeven aan hoeveel van de subclausules moet worden voldaan om deze clausule te laten slagen: Alle, Een of Geen. \n\nDeze clausule is handig voor het opstellen van complexe vereisten met meerdere opties voor succes.</target>
+        <target xml:space="preserve" state="translated">Met deze clausule stel je een reeks subclausules op. Je bepaalt aan hoeveel van de subclausules moet zijn voldaan om deze clausule te laten slagen: alle, minstens één of geen.\n\nDeze clausule is handig voor ingewikkelde eisen met meerdere manieren om te slagen.</target>
       </trans-unit>
       <trans-unit id="You cannot hold an election for {0}.{1}It is only a proposed title and must be activated first." xml:space="preserve">
         <source xml:space="preserve">You cannot hold an election for <ph id="0">{0}</ph>.<ph id="1">{1}</ph>It is only a proposed title and must be activated first.</source>
@@ -15405,7 +15405,7 @@
       </trans-unit>
       <trans-unit id="Contract Tax: " xml:space="preserve">
         <source xml:space="preserve">Contract Tax: </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contractbelasting: </target>
+        <target xml:space="preserve" state="translated">Contractbelasting: </target>
       </trans-unit>
       <trans-unit id="Crafting Fee Tax: " xml:space="preserve">
         <source xml:space="preserve">Crafting Fee Tax: </source>
@@ -19074,7 +19074,7 @@
       </trans-unit>
       <trans-unit id="Contracts related to {0} recalculated" xml:space="preserve">
         <source xml:space="preserve">Contracts related to <ph id="0">{0}</ph> recalculated</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contracten met betrekking tot <ph id="0">{0}</ph> opnieuw berekend</target>
+        <target xml:space="preserve" state="translated">Contracten met betrekking tot <ph id="0">{0}</ph> opnieuw berekend</target>
       </trans-unit>
       <trans-unit id="Requested tier can't be reached. Max tier is {0}" xml:space="preserve">
         <source xml:space="preserve">Requested tier can't be reached. Max tier is <ph id="0">{0}</ph></source>
@@ -19082,7 +19082,7 @@
       </trans-unit>
       <trans-unit id="Cannot finish contract" xml:space="preserve">
         <source xml:space="preserve">Cannot finish contract</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kan contract niet voltooien</target>
+        <target xml:space="preserve" state="translated">Kan het contract niet voltooien</target>
       </trans-unit>
       <trans-unit id="Can't mark finished job as failed" xml:space="preserve">
         <source xml:space="preserve">Can't mark finished job as failed</source>
@@ -19503,19 +19503,19 @@
       </trans-unit>
       <trans-unit id="A citizen offered a contract." xml:space="preserve">
         <source xml:space="preserve">A citizen offered a contract.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger kreeg een contract aangeboden.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft een contract aangeboden.</target>
       </trans-unit>
       <trans-unit id="A citizen accepted a contract." xml:space="preserve">
         <source xml:space="preserve">A citizen accepted a contract.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger heeft een contract geaccepteerd.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft een contract aangenomen.</target>
       </trans-unit>
       <trans-unit id="A citizen failed a contract." xml:space="preserve">
         <source xml:space="preserve">A citizen failed a contract.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger heeft een contract niet nagekomen.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft een contract niet nagekomen.</target>
       </trans-unit>
       <trans-unit id="A citizen completed a contract successfully." xml:space="preserve">
         <source xml:space="preserve">A citizen completed a contract successfully.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger heeft een contract succesvol voltooid.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft een contract met succes voltooid.</target>
       </trans-unit>
       <trans-unit id="A citizen started a work party." xml:space="preserve">
         <source xml:space="preserve">A citizen started a work party.</source>
@@ -19767,7 +19767,7 @@
       </trans-unit>
       <trans-unit id="Contract tax" xml:space="preserve">
         <source xml:space="preserve">Contract tax</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contractbelasting</target>
+        <target xml:space="preserve" state="translated">Contractbelasting</target>
       </trans-unit>
       <trans-unit id="Public direct Transfer tax" xml:space="preserve">
         <source xml:space="preserve">Public direct Transfer tax</source>
@@ -20889,11 +20889,11 @@
       </trans-unit>
       <trans-unit id="Contract Payment" xml:space="preserve">
         <source xml:space="preserve">Contract Payment</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Betaling van het contract</target>
+        <target xml:space="preserve" state="translated">Contractbetaling</target>
       </trans-unit>
       <trans-unit id="Contract Refund" xml:space="preserve">
         <source xml:space="preserve">Contract Refund</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Terugbetaling van het contract</target>
+        <target xml:space="preserve" state="translated">Terugbetaling van het contract</target>
       </trans-unit>
       <trans-unit id="Work Party Payment" xml:space="preserve">
         <source xml:space="preserve">Work Party Payment</source>
@@ -21533,7 +21533,7 @@
       </trans-unit>
       <trans-unit id="Your contract '{0}' is invalid, must fix or delete before posting another one." xml:space="preserve">
         <source xml:space="preserve">Your contract '<ph id="0">{0}</ph>' is invalid, must fix or delete before posting another one.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je contract '<ph id="0">{0}</ph>' is ongeldig. Je moet dit aanpassen of verwijderen voordat je een nieuw contract plaatst.</target>
+        <target xml:space="preserve" state="translated">Je contract '<ph id="0">{0}</ph>' is ongeldig: pas het aan of verwijder het voordat je een nieuw contract plaatst.</target>
       </trans-unit>
       <trans-unit id="How much time can a civics object have an invalid/missing host object before it goes invalid?" xml:space="preserve">
         <source xml:space="preserve">How much time can a civics object have an invalid/missing host object before it goes invalid?</source>
@@ -21601,7 +21601,7 @@
       </trans-unit>
       <trans-unit id="Create Contract" xml:space="preserve">
         <source xml:space="preserve">Create Contract</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak een contract</target>
+        <target xml:space="preserve" state="translated">Contract maken</target>
       </trans-unit>
       <trans-unit id="You have not any notification" xml:space="preserve">
         <source xml:space="preserve">You have not any notification</source>
@@ -22460,11 +22460,11 @@
       </trans-unit>
       <trans-unit id="Can't delete active contracts." xml:space="preserve">
         <source xml:space="preserve">Can't delete active contracts.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen actieve contracten verwijderen.</target>
+        <target xml:space="preserve" state="translated">Je kunt geen actieve contracten verwijderen.</target>
       </trans-unit>
       <trans-unit id="The contract is already unavailable." xml:space="preserve">
         <source xml:space="preserve">The contract is already unavailable.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het contract is al niet meer beschikbaar.</target>
+        <target xml:space="preserve" state="translated">Het contract is al niet meer beschikbaar.</target>
       </trans-unit>
       <trans-unit id="Test a currency is as expected." xml:space="preserve">
         <source xml:space="preserve">Test a currency is as expected.</source>
@@ -23606,7 +23606,7 @@
       </trans-unit>
       <trans-unit id="Smith Specialty" xml:space="preserve">
         <source xml:space="preserve">Smith Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Smith Specialty</target>
+        <target xml:space="preserve" state="translated">Specialisatie: Smid</target>
       </trans-unit>
       <trans-unit id="Survivalist Specialty" xml:space="preserve">
         <source xml:space="preserve">Survivalist Specialty</source>
@@ -23622,19 +23622,19 @@
       </trans-unit>
       <trans-unit id="Engineer Specialty" xml:space="preserve">
         <source xml:space="preserve">Engineer Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Specialisatie Ingenieur</target>
+        <target xml:space="preserve" state="translated">Specialisatie: Ingenieur</target>
       </trans-unit>
       <trans-unit id="Farmer Specialty" xml:space="preserve">
         <source xml:space="preserve">Farmer Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Boer Specialiteit</target>
+        <target xml:space="preserve" state="translated">Specialisatie: Boer</target>
       </trans-unit>
       <trans-unit id="Hunter Specialty" xml:space="preserve">
         <source xml:space="preserve">Hunter Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Specialiteit van de jager</target>
+        <target xml:space="preserve" state="translated">Specialisatie: Jager</target>
       </trans-unit>
       <trans-unit id="Chef Specialty" xml:space="preserve">
         <source xml:space="preserve">Chef Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Specialiteit van de chef</target>
+        <target xml:space="preserve" state="translated">Specialisatie: Kok</target>
       </trans-unit>
       <trans-unit id="Tamper" xml:space="preserve">
         <source xml:space="preserve">Tamper</source>
@@ -23750,7 +23750,7 @@
       </trans-unit>
       <trans-unit id="Is on an unplaced contract board." xml:space="preserve">
         <source xml:space="preserve">Is on an unplaced contract board.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het staat op een bord met niet-geplaatste contracten.</target>
+        <target xml:space="preserve" state="translated">Staat op een contractbord dat niet geplaatst is.</target>
       </trans-unit>
       <trans-unit id="Error: Removing corrupted entry {0}: {1}" xml:space="preserve">
         <source xml:space="preserve">Error: Removing corrupted entry <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
@@ -25301,7 +25301,7 @@
       </trans-unit>
       <trans-unit id="You can use some other contract board to post them again." xml:space="preserve">
         <source xml:space="preserve">You can use some other contract board to post them again.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt een ander forum gebruiken om ze opnieuw te posten.</target>
+        <target xml:space="preserve" state="translated">Je kunt een ander contractbord gebruiken om ze opnieuw te plaatsen.</target>
       </trans-unit>
       <trans-unit id="Stashed contracts list is not empty:" xml:space="preserve">
         <source xml:space="preserve">Stashed contracts list is not empty:</source>
@@ -25836,7 +25836,7 @@
       </trans-unit>
       <trans-unit id="With this clause, the contractor must plow the given number of square meters of field into plantable soil.\n\nThe contractor will temporarily be given right to plow on the specified property.\n\nNote: You can split property into seperate deeds for more control." xml:space="preserve">
         <source xml:space="preserve">With this clause, the contractor must plow the given number of square meters of field into plantable soil.\n\nThe contractor will temporarily be given right to plow on the specified property.\n\nNote: You can split property into seperate deeds for more control.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule moet de aannemer het opgegeven aantal vierkante meter akkerland omploegen tot beplantbare grond.\n\nDe aannemer krijgt tijdelijk het recht om op het opgegeven perceel te ploegen.\n\nOpmerking: Je kunt het perceel opsplitsen in afzonderlijke eigendomsakten voor meer controle.</target>
+        <target xml:space="preserve" state="translated">Met deze clausule moet de opdrachtnemer het opgegeven aantal vierkante meter akker omploegen tot grond waarin je kunt planten.\n\nDe opdrachtnemer krijgt tijdelijk het recht om op het opgegeven eigendom te ploegen.\n\nLet op: je kunt eigendom opsplitsen in aparte aktes voor meer controle.</target>
       </trans-unit>
       <trans-unit id="All grass tiles on specified property must be cut with a sickle or other mower. \n\nThe contractor will temporarily be given the right to mow on the specified property.\n\nNote: You can split property into seperate deeds for more control." xml:space="preserve">
         <source xml:space="preserve">All grass tiles on specified property must be cut with a sickle or other mower. \n\nThe contractor will temporarily be given the right to mow on the specified property.\n\nNote: You can split property into seperate deeds for more control.</source>
@@ -25856,7 +25856,7 @@
       </trans-unit>
       <trans-unit id="Some clauses are possibly incomplete." xml:space="preserve">
         <source xml:space="preserve">Some clauses are possibly incomplete.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Sommige clausules zijn mogelijk onvolledig.</target>
+        <target xml:space="preserve" state="translated">Sommige clausules zijn mogelijk onvolledig.</target>
       </trans-unit>
       <trans-unit id="Draft is not yet proposed." xml:space="preserve">
         <source xml:space="preserve">Draft is not yet proposed.</source>
@@ -32666,7 +32666,7 @@
       </trans-unit>
       <trans-unit id="Chef Profession, Advanced Baking Specialty" xml:space="preserve">
         <source xml:space="preserve">Chef Profession, Advanced Baking Specialty</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Beroep: chef-kok, specialisatie: geavanceerd bakken</target>
+        <target xml:space="preserve" state="translated">Beroep kok, specialisatie Geavanceerd bakken</target>
       </trans-unit>
       <trans-unit id="{0}%" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>%</source>
@@ -42721,7 +42721,7 @@
       </trans-unit>
       <trans-unit id="This clause will grant the contractor authorization to the selected object or property. Authorization can be granted temporarily for the length of the contract, or it can be given permanently. This permission can be given at either the beginning or end of the contract.\n\nIf you need a player to deliver something in a private container, or build on private land, you'll need to set their permissions with this clause to ensure they have access. Players accepting a contract should always ensure that they will receive the needed permissions to perform it." xml:space="preserve">
         <source xml:space="preserve">This clause will grant the contractor authorization to the selected object or property. Authorization can be granted temporarily for the length of the contract, or it can be given permanently. This permission can be given at either the beginning or end of the contract.\n\nIf you need a player to deliver something in a private container, or build on private land, you'll need to set their permissions with this clause to ensure they have access. Players accepting a contract should always ensure that they will receive the needed permissions to perform it.</source>
-        <target xml:space="preserve" state="needs-translation">Deze clausule geeft de aannemer toestemming voor het geselecteerde object of eigendom. Toestemming kan tijdelijk worden verleend voor de duur van het contract, of permanent. Deze toestemming kan aan het begin of aan het einde van het contract worden gegeven.\n\nAls je wilt dat een speler iets in een privécontainer aflevert, of op privéterrein bouwt, moet je hun rechten met deze clausule instellen om ervoor te zorgen dat ze toegang hebben. Spelers die een contract accepteren, moeten er altijd voor zorgen dat ze de benodigde rechten krijgen om het uit te voeren.</target>
+        <target xml:space="preserve" state="translated">Deze clausule geeft de opdrachtnemer toestemming voor het gekozen object of eigendom. De toestemming kan tijdelijk gelden voor de duur van het contract, of blijvend zijn. Ze kan aan het begin of aan het einde van het contract worden gegeven.\n\nMoet een speler iets afleveren in een privécontainer of bouwen op privégrond, dan moet je met deze clausule zijn rechten instellen, zodat hij er toegang toe heeft. Spelers die een contract aannemen, moeten altijd nagaan of ze de rechten krijgen die ze nodig hebben om het uit te voeren.</target>
       </trans-unit>
       <trans-unit id="Defines a road that must be built between points A and B, defined by placing a {0} at each position. The width of the road must be the defined minimum throughout, and it must be made entirely of the listed material." xml:space="preserve">
         <source xml:space="preserve">Defines a road that must be built between points A and B, defined by placing a <ph id="0">{0}</ph> at each position. The width of the road must be the defined minimum throughout, and it must be made entirely of the listed material.</source>
@@ -43143,7 +43143,7 @@
       </trans-unit>
       <trans-unit id="Destination container is missing, clause is ignored" xml:space="preserve">
         <source xml:space="preserve">Destination container is missing, clause is ignored</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De bestemmingscontainer ontbreekt, de clausule wordt genegeerd</target>
+        <target xml:space="preserve" state="translated">De bestemmingscontainer ontbreekt; de clausule wordt genegeerd</target>
       </trans-unit>
       <trans-unit id="Commands to aid in debugging." xml:space="preserve">
         <source xml:space="preserve">Commands to aid in debugging.</source>
@@ -51994,7 +51994,7 @@
       </trans-unit>
       <trans-unit id="Direct Citizen" xml:space="preserve">
         <source xml:space="preserve">Direct Citizen</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Direct Citizen</target>
+        <target xml:space="preserve" state="translated">Eigen burger</target>
       </trans-unit>
       <trans-unit id="Become Citizen" xml:space="preserve">
         <source xml:space="preserve">Become Citizen</source>
@@ -52006,7 +52006,7 @@
       </trans-unit>
       <trans-unit id="Is the citizen becoming a direct citizen, or are they becoming a citizen of a child settlement?" xml:space="preserve">
         <source xml:space="preserve">Is the citizen becoming a direct citizen, or are they becoming a citizen of a child settlement?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Wordt de burger een directe burger, of wordt hij een burger van een kindernederzetting?</target>
+        <target xml:space="preserve" state="translated">Wordt de burger een eigen burger, of wordt hij burger van een dochternederzetting?</target>
       </trans-unit>
       <trans-unit id="The person becoming a citizen." xml:space="preserve">
         <source xml:space="preserve">The person becoming a citizen.</source>
@@ -52014,7 +52014,7 @@
       </trans-unit>
       <trans-unit id="The settlement they became a direct citizen of." xml:space="preserve">
         <source xml:space="preserve">The settlement they became a direct citizen of.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De nederzetting waarvan ze direct burger werden.</target>
+        <target xml:space="preserve" state="translated">De nederzetting waarvan ze eigen burger werden.</target>
       </trans-unit>
       <trans-unit id="Triggered when citizenship is gained." xml:space="preserve">
         <source xml:space="preserve">Triggered when citizenship is gained.</source>
@@ -52034,7 +52034,7 @@
       </trans-unit>
       <trans-unit id="The settlement they left direct citizenship of." xml:space="preserve">
         <source xml:space="preserve">The settlement they left direct citizenship of.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De nederzetting waar ze het directe burgerschap van achterlieten.</target>
+        <target xml:space="preserve" state="translated">De nederzetting waarvan ze het eigen burgerschap opgaven.</target>
       </trans-unit>
       <trans-unit id="Triggered when citizenship is lost." xml:space="preserve">
         <source xml:space="preserve">Triggered when citizenship is lost.</source>
@@ -52991,7 +52991,7 @@
       </trans-unit>
       <trans-unit id="Cannot place here: you aren't a direct citizen of the {0} which does not allow gaining direct citizenship upon placing a homestead." xml:space="preserve">
         <source xml:space="preserve">Cannot place here: you aren't a direct citizen of the <ph id="0">{0}</ph> which does not allow gaining direct citizenship upon placing a homestead.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kan hier niet worden geplaatst: je bent geen directe inwoner van de <ph id="0">{0}</ph>, waar je geen direct burgerschap kunt krijgen door een homestead te plaatsen.</target>
+        <target xml:space="preserve" state="translated">Kan hier niet geplaatst worden: je bent geen eigen burger van <ph id="0">{0}</ph>, en daar krijg je geen eigen burgerschap door een hoeve te plaatsen.</target>
       </trans-unit>
       <trans-unit id="This plot is not influenced and cannot be claimed." xml:space="preserve">
         <source xml:space="preserve">This plot is not influenced and cannot be claimed.</source>
@@ -53003,7 +53003,7 @@
       </trans-unit>
       <trans-unit id="Upon placing your homestead here, you will become a direct citizen of the {1}." xml:space="preserve">
         <source xml:space="preserve">Upon placing your homestead here, you will become a direct citizen of the <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Zodra je hier je woonplaats vestigt, word je direct burger van de <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated">Zodra je hier je hoeve plaatst, word je eigen burger van <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Facetracking calibration cancelled..." xml:space="preserve">
         <source xml:space="preserve">Facetracking calibration cancelled...</source>
@@ -53698,15 +53698,15 @@
       </trans-unit>
       <trans-unit id="Direct Citizen of {0}" xml:space="preserve">
         <source xml:space="preserve">Direct Citizen of <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Direct Citizen van <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Eigen burger van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Direct Citizens of {0}" xml:space="preserve">
         <source xml:space="preserve">Direct Citizens of <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ga direct naar <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Eigen burgers van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Note: Citizens of child settlements will automatically be Citizens here as well, but are not listed. This list is Direct Citizens only." xml:space="preserve">
         <source xml:space="preserve">Note: Citizens of child settlements will automatically be Citizens here as well, but are not listed. This list is Direct Citizens only.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Opmerking: Inwoners van kindernederzettingen zijn hier automatisch ook inwoners, maar staan niet in de lijst. Deze lijst bevat alleen directe inwoners.</target>
+        <target xml:space="preserve" state="translated">Let op: burgers van dochternederzettingen zijn hier automatisch ook burger, maar staan niet in de lijst. Deze lijst bevat alleen eigen burgers.</target>
       </trans-unit>
       <trans-unit id="{0} at {1} had no deed found when initializing." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> at <ph id="1">{1}</ph> had no deed found when initializing.</source>
@@ -54461,7 +54461,7 @@
       </trans-unit>
       <trans-unit id="Allow Any Unaffiliated Homestead Deed To Expand Within Our Influence" xml:space="preserve">
         <source xml:space="preserve">Allow Any Unaffiliated Homestead Deed To Expand Within Our Influence</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Sta toe dat elke niet-aangesloten homestead-akte zich binnen onze invloedssfeer uitbreidt</target>
+        <target xml:space="preserve" state="translated">Uitbreiden van alle zelfstandige hoeveaktes binnen onze invloed toestaan</target>
       </trans-unit>
       <trans-unit id="Place this to begin claiming property onto a deed. Does not require any settlement" xml:space="preserve">
         <source xml:space="preserve">Place this to begin claiming property onto a deed. Does not require any settlement</source>
@@ -54672,7 +54672,7 @@
       </trans-unit>
       <trans-unit id="Can Have Direct Citizens" xml:space="preserve">
         <source xml:space="preserve">Can Have Direct Citizens</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kan directe burgers hebben</target>
+        <target xml:space="preserve" state="translated">Kan eigen burgers hebben</target>
       </trans-unit>
       <trans-unit id="Citizens can submit settlement citizenship applications if enabled. If disabled, citizenship is only attainable through invitation." xml:space="preserve">
         <source xml:space="preserve">Citizens can submit settlement citizenship applications if enabled. If disabled, citizenship is only attainable through invitation.</source>
@@ -54716,11 +54716,11 @@
       </trans-unit>
       <trans-unit id="Enabling this feature allows players to become direct citizens of the settlement." xml:space="preserve">
         <source xml:space="preserve">Enabling this feature allows players to become direct citizens of the settlement.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Als je deze functie inschakelt, kunnen spelers directe inwoners van de nederzetting worden.</target>
+        <target xml:space="preserve" state="translated">Als je dit inschakelt, kunnen spelers eigen burger van de nederzetting worden.</target>
       </trans-unit>
       <trans-unit id="Enables Citizens to instantly join the settlement upon placing their homesteads inside its influence. If enabled, the 'Can Have Direct Citizens' must also be enabled." xml:space="preserve">
         <source xml:space="preserve">Enables Citizens to instantly join the settlement upon placing their homesteads inside its influence. If enabled, the 'Can Have Direct Citizens' must also be enabled.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Hiermee kunnen burgers direct lid worden van de nederzetting zodra ze hun woonplaats binnen het invloedgebied plaatsen. Als deze optie is ingeschakeld, moet ook 'Can Have Direct Citizens' zijn ingeschakeld.</target>
+        <target xml:space="preserve" state="translated">Hiermee worden burgers meteen lid van de nederzetting zodra ze hun hoeve binnen haar invloed plaatsen. Als dit is ingeschakeld, moet ook 'Kan eigen burgers hebben' zijn ingeschakeld.</target>
       </trans-unit>
       <trans-unit id="Treasury Of Settlement" xml:space="preserve">
         <source xml:space="preserve">Treasury Of Settlement</source>
@@ -55029,7 +55029,7 @@
       </trans-unit>
       <trans-unit id="Direct Citizenship" xml:space="preserve">
         <source xml:space="preserve">Direct Citizenship</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Direct burgerschap</target>
+        <target xml:space="preserve" state="translated">Eigen burgerschap</target>
       </trans-unit>
       <trans-unit id="levelGround" translate="no">
         <source xml:space="preserve">levelGround</source>
@@ -55198,7 +55198,7 @@
       </trans-unit>
       <trans-unit id="Cannot place here: {0} doesn't allow direct citizenship." xml:space="preserve">
         <source xml:space="preserve">Cannot place here: <ph id="0">{0}</ph> doesn't allow direct citizenship.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kan hier niet plaatsen: <ph id="0">{0}</ph> staat geen direct burgerschap toe.</target>
+        <target xml:space="preserve" state="translated">Kan hier niet geplaatst worden: <ph id="0">{0}</ph> staat geen eigen burgerschap toe.</target>
       </trans-unit>
       <trans-unit id="This plot is out of reach to be influenced by {0}." xml:space="preserve">
         <source xml:space="preserve">This plot is out of reach to be influenced by <ph id="0">{0}</ph>.</source>
@@ -55206,7 +55206,7 @@
       </trans-unit>
       <trans-unit id="This plot is influenced by {0}, but border control has allowed unaffiliated homesteads to expand within its influence." xml:space="preserve">
         <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph>, but border control has allowed unaffiliated homesteads to expand within its influence.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dit verhaal is beïnvloed door <ph id="0">{0}</ph>, maar dankzij grenscontrole hebben onafhankelijke nederzettingen zich binnen zijn invloedssfeer kunnen uitbreiden.</target>
+        <target xml:space="preserve" state="translated">Dit perceel valt onder de invloed van <ph id="0">{0}</ph>, maar de grenscontrole laat zelfstandige hoeves binnen die invloed uitbreiden.</target>
       </trans-unit>
       <trans-unit id="This plot is influenced by {0} and border control is set to prevent you claiming here." xml:space="preserve">
         <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph> and border control is set to prevent you claiming here.</source>
@@ -55304,7 +55304,7 @@
       </trans-unit>
       <trans-unit id="Contract not accepted: All clauses are already fulfilled." xml:space="preserve">
         <source xml:space="preserve">Contract not accepted: All clauses are already fulfilled.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Contract niet geaccepteerd: aan alle voorwaarden is al voldaan.</target>
+        <target xml:space="preserve" state="translated">Contract niet aangenomen: aan alle clausules is al voldaan.</target>
       </trans-unit>
       <trans-unit id="Artwork you created was sold by others: {0}" xml:space="preserve">
         <source xml:space="preserve">Artwork you created was sold by others: <ph id="0">{0}</ph></source>
@@ -55348,7 +55348,7 @@
       </trans-unit>
       <trans-unit id="{0} doesn't allow direct citizens." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> doesn't allow direct citizens.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> staat geen directe burgers toe.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> staat geen eigen burgers toe.</target>
       </trans-unit>
       <trans-unit id="Cannot use {0} because {1} is a {2} and can't have children settlements." xml:space="preserve">
         <source xml:space="preserve">Cannot use <ph id="0">{0}</ph> because <ph id="1">{1}</ph> is a <ph id="2">{2}</ph> and can't have children settlements.</source>
@@ -55470,7 +55470,7 @@
       </trans-unit>
       <trans-unit id="Upon leaving {0} would you like to become a direct citizen of {1}?" xml:space="preserve">
         <source xml:space="preserve">Upon leaving <ph id="0">{0}</ph> would you like to become a direct citizen of <ph id="1">{1}</ph>?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Wil je, na het verlaten van <ph id="0">{0}</ph>, direct burger worden van <ph id="1">{1}</ph>?</target>
+        <target xml:space="preserve" state="translated">Wil je na het verlaten van <ph id="0">{0}</ph> eigen burger worden van <ph id="1">{1}</ph>?</target>
       </trans-unit>
       <trans-unit id="{0} errors detected and repaired: {1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> errors detected and repaired: <ph id="1">{1}</ph></source>
@@ -55494,7 +55494,7 @@
       </trans-unit>
       <trans-unit id="Can't claim plot, {0} only allows unaffiliated homestead deeds to expand into its influence." xml:space="preserve">
         <source xml:space="preserve">Can't claim plot, <ph id="0">{0}</ph> only allows unaffiliated homestead deeds to expand into its influence.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ik kan geen aanspraak maken op het plot, <ph id="0">{0}</ph> staat alleen toe dat niet-gelieerde homestead-akten zich uitbreiden naar zijn invloedssfeer.</target>
+        <target xml:space="preserve" state="translated">Je kunt dit perceel niet in bezit nemen: <ph id="0">{0}</ph> laat alleen zelfstandige hoeveaktes uitbreiden binnen zijn invloed.</target>
       </trans-unit>
       <trans-unit id="Can't claim plot, it's outside the influence of {0}." xml:space="preserve">
         <source xml:space="preserve">Can't claim plot, it's outside the influence of <ph id="0">{0}</ph>.</source>
@@ -56543,7 +56543,7 @@
       </trans-unit>
       <trans-unit id="When this is toggled, only unaffiliated homesteads (not a member of any settlement) will be allowed to expand into our settlement influence." xml:space="preserve">
         <source xml:space="preserve">When this is toggled, only unaffiliated homesteads (not a member of any settlement) will be allowed to expand into our settlement influence.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Als je dit inschakelt, mogen alleen onafhankelijke nederzettingen (die bij geen enkele gemeenschap horen) zich uitbreiden naar het gebied van onze gemeenschap.</target>
+        <target xml:space="preserve" state="translated">Als dit is ingeschakeld, mogen alleen zelfstandige hoeves (die bij geen enkele nederzetting horen) uitbreiden tot binnen de invloed van onze nederzetting.</target>
       </trans-unit>
       <trans-unit id="The founding of a Settlement will create an influence area that can be observed on the map. The chosen color will signify the extent of influence generated by this Settlement." xml:space="preserve">
         <source xml:space="preserve">The founding of a Settlement will create an influence area that can be observed on the map. The chosen color will signify the extent of influence generated by this Settlement.</source>
@@ -57713,7 +57713,7 @@
       </trans-unit>
       <trans-unit id="If you place your homestead here you will lose direct citizenship of {0} and gain direct citizenship of {1}, do you want to proceed?" xml:space="preserve">
         <source xml:space="preserve">If you place your homestead here you will lose direct citizenship of <ph id="0">{0}</ph> and gain direct citizenship of <ph id="1">{1}</ph>, do you want to proceed?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Als je je woonplaats hier vestigt, verlies je je directe burgerschap van <ph id="0">{0}</ph> en krijg je direct burgerschap van <ph id="1">{1}</ph>. Wil je doorgaan?</target>
+        <target xml:space="preserve" state="translated">Als je je hoeve hier plaatst, verlies je je eigen burgerschap van <ph id="0">{0}</ph> en krijg je eigen burgerschap van <ph id="1">{1}</ph>. Wil je doorgaan?</target>
       </trans-unit>
       <trans-unit id="claim paper" xml:space="preserve">
         <source xml:space="preserve">claim paper</source>
@@ -57936,7 +57936,7 @@
       </trans-unit>
       <trans-unit id="Unaffiliated" xml:space="preserve">
         <source xml:space="preserve">Unaffiliated</source>
-        <target xml:space="preserve" state="translated">Niet aangesloten</target>
+        <target xml:space="preserve" state="translated">Zelfstandig</target>
       </trans-unit>
       <trans-unit id="Eco Server {0}," xml:space="preserve">
         <source xml:space="preserve">Eco Server <ph id="0">{0}</ph>,</source>
@@ -63166,15 +63166,15 @@
       </trans-unit>
       <trans-unit id="This clause allows players to define in words what they would like done. When using this clause, the contract can no longer be auto-approved, and the client will have to approve it before accepting it. When accepting a contract with a custom clause, it is wise to first review the reputation of the citizen offering it, because it is fully at their discretion to approve or deny its completion.\n\nYou must uncheck {Text.Info(Auto-Approve)} at the bottom of the contract to use this clause." xml:space="preserve">
         <source xml:space="preserve">This clause allows players to define in words what they would like done. When using this clause, the contract can no longer be auto-approved, and the client will have to approve it before accepting it. When accepting a contract with a custom clause, it is wise to first review the reputation of the citizen offering it, because it is fully at their discretion to approve or deny its completion.\n\nYou must uncheck {Text.Info(Auto-Approve)} at the bottom of the contract to use this clause.</source>
-        <target xml:space="preserve" state="needs-translation">Met deze clausule kunnen spelers in woorden vastleggen wat ze graag gedaan zouden willen zien. Als je deze clausule gebruikt, kan het contract niet meer automatisch worden goedgekeurd en moet de klant het goedkeuren voordat hij het accepteert. Als je een contract met een aangepaste clausule accepteert, is het verstandig om eerst de reputatie van de burger die het aanbiedt te controleren, omdat het volledig aan zijn of haar discretie is om de voltooiing ervan goed te keuren of te weigeren.\n\nJe moet {Text.Info(Auto-Approve)} onderaan het contract uitschakelen om deze clausule te gebruiken.</target>
+        <target xml:space="preserve" state="translated">Met deze clausule kunnen spelers in woorden omschrijven wat ze gedaan willen hebben. Met deze clausule kan het contract niet meer automatisch worden goedgekeurd en moet de opdrachtgever het goedkeuren voordat hij het accepteert. Neem je een contract met een aangepaste clausule aan, bekijk dan eerst de reputatie van de burger die het aanbiedt, want het is helemaal aan hem of haar om de voltooiing goed te keuren of af te wijzen.\n\nJe moet {Text.Info(Auto-Approve)} onderaan het contract uitvinken om deze clausule te gebruiken.</target>
       </trans-unit>
       <trans-unit id="Defines a container that must contain a set of objects. Both you and the contractor must have access rights on the selected container.\n\nYou can automatically give the contractor access rights to the container for the term of the contract with an additional Permissions contract clause." xml:space="preserve">
         <source xml:space="preserve">Defines a container that must contain a set of objects. Both you and the contractor must have access rights on the selected container.\n\nYou can automatically give the contractor access rights to the container for the term of the contract with an additional Permissions contract clause.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Definieert een container die een reeks objecten moet bevatten. Zowel jij als de aannemer moeten toegangsrechten hebben tot de geselecteerde container.\n\nJe kunt de aannemer automatisch toegangsrechten tot de container geven voor de duur van het contract met een aanvullende contractclausule over toegangsrechten.</target>
+        <target xml:space="preserve" state="translated">Bepaalt een container waarin een reeks voorwerpen moet zitten. Zowel jij als de opdrachtnemer moeten toegangsrechten hebben op de gekozen container.\n\nMet een extra contractclausule voor rechten kun je de opdrachtnemer automatisch toegangsrechten op de container geven voor de looptijd van het contract.</target>
       </trans-unit>
       <trans-unit id="This clause allows you to restrict the acceptance of a contract to only those that have a reputation equal to or greater than the defined amount.\n\nThere are two kinds of reputation you can specify here: \n - Reputation, which is the sum of all player's ratings.\n - Relative Reputation, which is the sum of the opinions from players you have rated favorably (and who they have rated favorably, etc).\n\nYou can review the reputations of all players on the server through the citizen list, which displays players in reputation order, and displays reviews from other players in the reputation tooltip." xml:space="preserve">
         <source xml:space="preserve">This clause allows you to restrict the acceptance of a contract to only those that have a reputation equal to or greater than the defined amount.\n\nThere are two kinds of reputation you can specify here: \n - Reputation, which is the sum of all player's ratings.\n - Relative Reputation, which is the sum of the opinions from players you have rated favorably (and who they have rated favorably, etc).\n\nYou can review the reputations of all players on the server through the citizen list, which displays players in reputation order, and displays reviews from other players in the reputation tooltip.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule kun je het accepteren van een contract beperken tot alleen diegenen die een reputatie hebben die gelijk is aan of hoger is dan het gedefinieerde bedrag. \n\nEr zijn twee soorten reputatie die je hier kunt specificeren: \n - Reputatie, dat is de som van alle beoordelingen van de speler.\n - Relatieve reputatie, dat is de som van de meningen van spelers die je positief hebt beoordeeld (en die zij positief hebben beoordeeld, enz.).\n\nJe kunt de reputaties van alle spelers op de server bekijken via de burgerlijst, die spelers in volgorde van reputatie weergeeft en beoordelingen van andere spelers toont in de reputatietooltip.</target>
+        <target xml:space="preserve" state="translated">Met deze clausule kun je het aannemen van een contract beperken tot spelers met een reputatie die gelijk is aan of hoger is dan de opgegeven waarde.\n\nJe kunt hier twee soorten reputatie opgeven: \n - Reputatie: de som van alle beoordelingen van de speler.\n - Relatieve reputatie: de som van de meningen van spelers die jij positief hebt beoordeeld (en van spelers die zij positief hebben beoordeeld, enz.).\n\nJe kunt de reputatie van alle spelers op de server bekijken in de burgerlijst. Die toont de spelers op volgorde van reputatie, met beoordelingen van andere spelers in de knopinfo bij de reputatie.</target>
       </trans-unit>
       <trans-unit id="Min Integrity" xml:space="preserve">
         <source xml:space="preserve">Min Integrity</source>
@@ -67205,13 +67205,13 @@ There are two kinds of reputation you can specify here:
  - <ph id="1">{1}</ph>, which is the sum of the opinions from players you have rated favorably (and who they have rated favorably, etc).
 
 You can review the reputations of all players on the server through the citizen list, which displays players in reputation order, and displays reviews from other players in the reputation tooltip.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule kun je het accepteren van een contract beperken tot alleen diegenen die een reputatie hebben die gelijk is aan of hoger is dan het gedefinieerde bedrag.
+        <target xml:space="preserve" state="translated">Met deze clausule kun je het aannemen van een contract beperken tot spelers met een reputatie die gelijk is aan of hoger is dan de opgegeven waarde.
 
-Er zijn twee soorten reputatie die je hier kunt specificeren: 
- - <ph id="0">{0}</ph>, wat de som is van alle beoordelingen van de speler, vermenigvuldigd met een netwerkeffect.
- - <ph id="1">{1}</ph>, wat de som is van de meningen van spelers die je positief hebt beoordeeld (en die zij positief hebben beoordeeld, enz.).
+Je kunt hier twee soorten reputatie opgeven:
+- <ph id="0">{0}</ph>: de som van alle beoordelingen van de speler, vermenigvuldigd met een netwerkeffect.
+- <ph id="1">{1}</ph>: de som van de meningen van spelers die jij positief hebt beoordeeld (en van spelers die zij positief hebben beoordeeld, enz.).
 
-Je kunt de reputaties van alle spelers op de server bekijken via de spelerslijst, die spelers op reputatie rangschikt en beoordelingen van andere spelers weergeeft in de reputatietooltip.</target>
+Je kunt de reputatie van alle spelers op de server bekijken in de burgerlijst. Die toont de spelers op volgorde van reputatie, met beoordelingen van andere spelers in de knopinfo bij de reputatie.</target>
       </trans-unit>
       <trans-unit id="Remove all tree stumps and debris from the property under the given marker.&#10;&#10;The contractor will be temporarily rights to remove debris and stumps on the specified property.&#10;&#10;Note: You can split property into seperate deeds for more control." xml:space="preserve">
         <source xml:space="preserve">Remove all tree stumps and debris from the property under the given marker.
@@ -67231,27 +67231,27 @@ Opmerking: Je kunt het terrein opsplitsen in afzonderlijke percelen voor meer co
 The contractor will temporarily be given right to plow on the specified property.
 
 Note: You can split property into seperate deeds for more control.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule moet de aannemer het opgegeven aantal vierkante meter akkerland omploegen tot beplantbare grond.
+        <target xml:space="preserve" state="translated">Met deze clausule moet de opdrachtnemer het opgegeven aantal vierkante meter akker omploegen tot grond waarin je kunt planten.
 
-De aannemer krijgt tijdelijk het recht om op het opgegeven perceel te ploegen.
+De opdrachtnemer krijgt tijdelijk het recht om op het opgegeven eigendom te ploegen.
 
-Opmerking: Je kunt het perceel opsplitsen in afzonderlijke eigendomsakten voor meer controle.</target>
+Let op: je kunt eigendom opsplitsen in aparte aktes voor meer controle.</target>
       </trans-unit>
       <trans-unit id="This clause will grant the contractor authorization to the selected object or property. Authorization can be granted temporarily for the length of the contract, or it can be given permanently. This permission can be given at either the beginning or end of the contract.&#10;&#10;If you need a player to deliver something in a private container, or build on private land, you'll need to set their permissions with this clause to ensure they have access. Players accepting a contract should always ensure that they will receive the needed permissions to perform it." xml:space="preserve">
         <source xml:space="preserve">This clause will grant the contractor authorization to the selected object or property. Authorization can be granted temporarily for the length of the contract, or it can be given permanently. This permission can be given at either the beginning or end of the contract.
 
 If you need a player to deliver something in a private container, or build on private land, you'll need to set their permissions with this clause to ensure they have access. Players accepting a contract should always ensure that they will receive the needed permissions to perform it.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Deze clausule geeft de aannemer toestemming voor het geselecteerde object of eigendom. Toestemming kan tijdelijk worden verleend voor de duur van het contract, of permanent. Deze toestemming kan aan het begin of aan het einde van het contract worden gegeven.
+        <target xml:space="preserve" state="translated">Deze clausule geeft de opdrachtnemer toestemming voor het gekozen object of eigendom. De toestemming kan tijdelijk gelden voor de duur van het contract, of blijvend zijn. Ze kan aan het begin of aan het einde van het contract worden gegeven.
 
-Als je wilt dat een speler iets in een privécontainer aflevert of op privéterrein bouwt, moet je met deze clausule de juiste rechten instellen om ervoor te zorgen dat hij toegang heeft. Spelers die een contract aannemen, moeten er altijd voor zorgen dat ze de benodigde rechten krijgen om het uit te voeren.</target>
+Moet een speler iets afleveren in een privécontainer of bouwen op privégrond, dan moet je met deze clausule zijn rechten instellen, zodat hij er toegang toe heeft. Spelers die een contract aannemen, moeten altijd nagaan of ze de rechten krijgen die ze nodig hebben om het uit te voeren.</target>
       </trans-unit>
       <trans-unit id="This clause allows you to define a set of sub-clauses. You can define how many of the sub-classes must be satisfied for this clause to succeed: All, Any, or None.&#10;&#10;This clause is useful for making complex requirements with multiple options for success." xml:space="preserve">
         <source xml:space="preserve">This clause allows you to define a set of sub-clauses. You can define how many of the sub-classes must be satisfied for this clause to succeed: All, Any, or None.
 
 This clause is useful for making complex requirements with multiple options for success.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule kun je een reeks subclausules definiëren. Je kunt aangeven aan hoeveel van de subclausules moet worden voldaan om deze clausule te laten slagen: Alle, Een of Geen.
+        <target xml:space="preserve" state="translated">Met deze clausule stel je een reeks subclausules op. Je bepaalt aan hoeveel van de subclausules moet zijn voldaan om deze clausule te laten slagen: alle, minstens één of geen.
 
-Deze clausule is handig voor het opstellen van complexe vereisten met meerdere opties voor succes.</target>
+Deze clausule is handig voor ingewikkelde eisen met meerdere manieren om te slagen.</target>
       </trans-unit>
       <trans-unit id="All grass tiles on specified property must be cut with a sickle or other mower. &#10;&#10;The contractor will temporarily be given the right to mow on the specified property.&#10;&#10;Note: You can split property into seperate deeds for more control." xml:space="preserve">
         <source xml:space="preserve">All grass tiles on specified property must be cut with a sickle or other mower. 
@@ -67285,9 +67285,9 @@ De lener kan het bedrag aangeven dat hij wil lenen, dat de uitlener vaststelt bi
         <source xml:space="preserve">Defines a container that must contain a set of objects. Both you and the contractor must have access rights on the selected container.
 
 You can automatically give the contractor access rights to the container for the term of the contract with an additional <ph id="0">{0}</ph> contract clause.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Definieert een container die een reeks objecten moet bevatten. Zowel jij als de aannemer moeten toegangsrechten hebben voor de geselecteerde container.
+        <target xml:space="preserve" state="translated">Bepaalt een container waarin een reeks voorwerpen moet zitten. Zowel jij als de opdrachtnemer moeten toegangsrechten hebben op de gekozen container.
 
-Je kunt de aannemer automatisch toegangsrechten voor de container geven voor de duur van het contract met een extra contractclausule <ph id="0">{0}</ph>.</target>
+Met een extra contractclausule <ph id="0">{0}</ph> kun je de opdrachtnemer automatisch toegangsrechten op de container geven voor de looptijd van het contract.</target>
       </trans-unit>
       <trans-unit id="All plants yielding the given types of resources must be harvested from this property, and placed into the specified container.&#10;&#10;The contractor will temporarily be given rights to harvest on the specified property.&#10;&#10;Note: You can split property into seperate deeds for more control." xml:space="preserve">
         <source xml:space="preserve">All plants yielding the given types of resources must be harvested from this property, and placed into the specified container.
@@ -67305,9 +67305,9 @@ Opmerking: Je kunt het perceel opsplitsen in afzonderlijke eigendomsakten voor m
         <source xml:space="preserve">This clause allows players to define in words what they would like done. When using this clause, the contract can no longer be auto-approved, and the client will have to approve it before accepting it. When accepting a contract with a custom clause, it is wise to first review the reputation of the citizen offering it, because it is fully at their discretion to approve or deny its completion.
 
 You must uncheck <ph id="0">{0}</ph> at the bottom of the contract to use this clause.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Met deze clausule kunnen spelers in woorden vastleggen wat ze graag gedaan zouden willen zien. Als je deze clausule gebruikt, kan het contract niet meer automatisch worden goedgekeurd en moet de klant het goedkeuren voordat hij het accepteert. Als je een contract met een aangepaste clausule accepteert, is het verstandig om eerst de reputatie van de burger die het aanbiedt te controleren, want het is volledig aan hem om de voltooiing ervan goed te keuren of te weigeren.
+        <target xml:space="preserve" state="translated">Met deze clausule kunnen spelers in woorden omschrijven wat ze gedaan willen hebben. Met deze clausule kan het contract niet meer automatisch worden goedgekeurd en moet de opdrachtgever het goedkeuren voordat hij het accepteert. Neem je een contract met een aangepaste clausule aan, bekijk dan eerst de reputatie van de burger die het aanbiedt, want het is helemaal aan hem of haar om de voltooiing goed te keuren of af te wijzen.
 
-Je moet het vinkje bij '<ph id="0">{0}</ph>' onderaan het contract verwijderen om deze clausule te kunnen gebruiken.</target>
+Je moet het vinkje bij <ph id="0">{0}</ph> onderaan het contract weghalen om deze clausule te kunnen gebruiken.</target>
       </trans-unit>
       <trans-unit id="Defines a position where a room must be built, with a minimum volume and made of at least the listed materials.&#10;The position is marked by a {0}, and you must place one on the location you want the room built." xml:space="preserve">
         <source xml:space="preserve">Defines a position where a room must be built, with a minimum volume and made of at least the listed materials.
@@ -67519,7 +67519,7 @@ Totale resterende populatie: <ph id="8">{8}</ph></target>
         <source xml:space="preserve">Nested clause failed because all sub-clauses failed:
 
 <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De geneste clausule is mislukt omdat alle subclausules zijn mislukt:
+        <target xml:space="preserve" state="translated">De geneste clausule is mislukt omdat alle subclausules zijn mislukt:
 
 <ph id="0">{0}</ph></target>
       </trans-unit>
@@ -67527,7 +67527,7 @@ Totale resterende populatie: <ph id="8">{8}</ph></target>
         <source xml:space="preserve">Nested clause failed because at least one sub-clauses failed:
 
 <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De geneste clausule is mislukt omdat ten minste één subclausule is mislukt:
+        <target xml:space="preserve" state="translated">De geneste clausule is mislukt omdat minstens één subclausule is mislukt:
 
 <ph id="0">{0}</ph></target>
       </trans-unit>
@@ -67535,7 +67535,7 @@ Totale resterende populatie: <ph id="8">{8}</ph></target>
         <source xml:space="preserve">Nested clause failed because at least one sub-clause succeeded:
 
 <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De geneste clausule is mislukt omdat ten minste één subclausule is geslaagd:
+        <target xml:space="preserve" state="translated">De geneste clausule is mislukt omdat minstens één subclausule is geslaagd:
 
 <ph id="0">{0}</ph></target>
       </trans-unit>
@@ -76091,6 +76091,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural Integrity">
         <source xml:space="preserve">Structural Integrity</source>
+        <target state="translated">Draagkracht</target>
       </trans-unit>
       <trans-unit id="Procedural">
         <source xml:space="preserve">Procedural</source>
@@ -76130,6 +76131,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Commands for the structural integrity system.">
         <source xml:space="preserve">Commands for the structural integrity system.</source>
+        <target state="translated">Commando's voor het draagkrachtsysteem.</target>
         <note>Help text for chat command /structural</note>
       </trans-unit>
       <trans-unit id="sistatus">
@@ -76438,12 +76440,14 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Writes one log line a second while structural integrity works: the block changes that woke it, and how many blocks it checked, judged and dropped, with the time it took.">
         <source xml:space="preserve">Writes one log line a second while structural integrity works: the block changes that woke it, and how many blocks it checked, judged and dropped, with the time it took.</source>
+        <target state="translated">Schrijft elke seconde één logregel zolang de draagkracht aan het werk is: de blokwijzigingen die haar in gang zetten, en hoeveel blokken ze controleerde, beoordeelde en liet vallen, met de benodigde tijd.</target>
       </trans-unit>
       <trans-unit id="Activity Log">
         <source xml:space="preserve">Activity Log</source>
       </trans-unit>
       <trans-unit id="Structural integrity: blocks that must stay connected to the ground, buildings that must hold themselves up, cave-ins and falling objects. Every system is off by default.">
         <source xml:space="preserve">Structural integrity: blocks that must stay connected to the ground, buildings that must hold themselves up, cave-ins and falling objects. Every system is off by default.</source>
+        <target state="translated">Draagkracht: blokken die met de grond verbonden moeten blijven, gebouwen die zichzelf moeten dragen, instortingen en vallende objecten. Elk systeem staat standaard uit.</target>
       </trans-unit>
       <trans-unit id="Clears paint in area with radius specified around the player. Max = 50">
         <source xml:space="preserve">Clears paint in area with radius specified around the player. Max = 50</source>
@@ -77187,6 +77191,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural integrity systems on: {0}.">
         <source xml:space="preserve">Structural integrity systems on: <ph id="0">{0}</ph>.</source>
+        <target state="translated">Draagkrachtsystemen aan: <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Unknown system '{0}'. {1}.">
         <source xml:space="preserve">Unknown system '<ph id="0">{0}</ph>'. <ph id="1">{1}</ph>.</source>
@@ -77267,6 +77272,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural Integrity Effects">
         <source xml:space="preserve">Structural Integrity Effects</source>
+        <target state="translated">Draagkrachteffecten</target>
       </trans-unit>
       <trans-unit id="How much of a structural collapse is shown: cracks, falling blocks and building pieces at once. From Medium up, a collapse comes down layer by layer, each layer cracking until it goes; Low brings it down in a short burst. Unlimited shows everything the server sends.&#10;&#10;Performance impact: Medium">
         <source xml:space="preserve">How much of a structural collapse is shown: cracks, falling blocks and building pieces at once. From Medium up, a collapse comes down layer by layer, each layer cracking until it goes; Low brings it down in a short burst. Unlimited shows everything the server sends.
@@ -77453,6 +77459,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Settlement Vertical Banner">
         <source xml:space="preserve">Settlement Vertical Banner</source>
+        <target state="translated">Verticale nederzettingsbanier</target>
       </trans-unit>
       <trans-unit id="Settlement Table Flag">
         <source xml:space="preserve">Settlement Table Flag</source>
@@ -77465,9 +77472,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Settlement Shield Banner">
         <source xml:space="preserve">Settlement Shield Banner</source>
+        <target state="translated">Schildbanier</target>
       </trans-unit>
       <trans-unit id="Settlement Large Wall Banner">
         <source xml:space="preserve">Settlement Large Wall Banner</source>
+        <target state="translated">Grote muurbanier</target>
       </trans-unit>
       <trans-unit id="Settlement Flagpole">
         <source xml:space="preserve">Settlement Flagpole</source>
@@ -77478,6 +77487,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Settlement Banner">
         <source xml:space="preserve">Settlement Banner</source>
+        <target state="translated">Nederzettingsbanier</target>
       </trans-unit>
       <trans-unit id="Boundary Marker">
         <source xml:space="preserve">Boundary Marker</source>
@@ -77538,12 +77548,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Vertical Crossover">
         <source xml:space="preserve">Vertical Crossover</source>
+        <target state="translated">Verticale overbrugging</target>
       </trans-unit>
       <trans-unit id="Triple Crossover">
         <source xml:space="preserve">Triple Crossover</source>
+        <target state="translated">Drievoudige overbrugging</target>
       </trans-unit>
       <trans-unit id="Pipe Crossover">
         <source xml:space="preserve">Pipe Crossover</source>
+        <target state="translated">Buisoverbrugging</target>
       </trans-unit>
       <trans-unit id="Cross With Downward Outlet">
         <source xml:space="preserve">Cross With Downward Outlet</source>
@@ -77577,9 +77590,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Manifolds">
         <source xml:space="preserve">Manifolds</source>
+        <target state="translated">Verdeelstukken</target>
       </trans-unit>
       <trans-unit id="Crossovers">
         <source xml:space="preserve">Crossovers</source>
+        <target state="translated">Overbruggingen</target>
       </trans-unit>
       <trans-unit id="Crosses">
         <source xml:space="preserve">Crosses</source>
@@ -77595,15 +77610,19 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} blocks out from a column, up to {1} stepped out as a corbel">
         <source xml:space="preserve"><ph id="0">{0}</ph> blocks out from a column, up to <ph id="1">{1}</ph> stepped out as a corbel</source>
+        <target state="translated"><ph id="0">{0}</ph> blokken vanaf een kolom, tot <ph id="1">{1}</ph> trapsgewijs uitgekraagd</target>
       </trans-unit>
       <trans-unit id="Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.">
         <source xml:space="preserve">Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.</source>
+        <target state="translated">Drijft: in water gebouwd, op elke diepte, rust het op het water zoals op de grond en draagt het hoogstens zijn draaggewicht. Gebruik er genoeg onder wat je bouwt.</target>
       </trans-unit>
       <trans-unit id="When built with a hammer. Placed by hand, it doesn't support anything to the side.">
         <source xml:space="preserve">When built with a hammer. Placed by hand, it doesn't support anything to the side.</source>
+        <target state="translated">Bij bouwen met een hamer. Met de hand geplaatst ondersteunt het niets aan de zijkant.</target>
       </trans-unit>
       <trans-unit id="For a full block. The hammer's form picker shows the values for each form.">
         <source xml:space="preserve">For a full block. The hammer's form picker shows the values for each form.</source>
+        <target state="translated">Voor een volledig blok. De vormkiezer van de hamer toont de waarden voor elke vorm.</target>
       </trans-unit>
       <trans-unit id="Jurisdiction: {0}">
         <source xml:space="preserve">Jurisdiction: <ph id="0">{0}</ph></source>
@@ -77729,9 +77748,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Start an Exclave for {0}">
         <source xml:space="preserve">Start an Exclave for <ph id="0">{0}</ph></source>
+        <target state="translated">Exclave beginnen voor <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="An exclave can grow anywhere but into a child settlement or a settlement that doesn't allow embassies.">
         <source xml:space="preserve">An exclave can grow anywhere but into a child settlement or a settlement that doesn't allow embassies.</source>
+        <target state="translated">Een exclave kan overal groeien, behalve in een dochternederzetting of in een nederzetting die geen ambassades toestaat.</target>
       </trans-unit>
       <trans-unit id="No image. Click to upload one.">
         <source xml:space="preserve">No image. Click to upload one.</source>
@@ -77800,6 +77821,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="The settlement of this exclave is missing.">
         <source xml:space="preserve">The settlement of this exclave is missing.</source>
+        <target state="translated">De nederzetting van deze exclave ontbreekt.</target>
       </trans-unit>
       <trans-unit id="No room in your hands for {0}.">
         <source xml:space="preserve">No room in your hands for <ph id="0">{0}</ph>.</source>
@@ -77908,9 +77930,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Your structure at {0} in {1} no longer holds: {2}. Fix the red blocks in the hammer view to save it.">
         <source xml:space="preserve">Your structure at <ph id="0">{0}</ph> in <ph id="1">{1}</ph> no longer holds: <ph id="2">{2}</ph>. Fix the red blocks in the hammer view to save it.</source>
+        <target state="translated">Je bouwwerk bij <ph id="0">{0}</ph> in <ph id="1">{1}</ph> houdt het niet meer: <ph id="2">{2}</ph>. Herstel de rode blokken in de hamerweergave om het te redden.</target>
       </trans-unit>
       <trans-unit id="it collapses in {0}">
         <source xml:space="preserve">it collapses in <ph id="0">{0}</ph></source>
+        <target state="translated">het stort in over <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} h">
         <source xml:space="preserve"><ph id="0">{0}</ph> h</source>
@@ -77923,15 +77947,18 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="it stays cracked until fixed">
         <source xml:space="preserve">it stays cracked until fixed</source>
+        <target state="translated">het blijft gescheurd tot het hersteld is</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] {0} block(s) cracking">
         <source xml:space="preserve">[StructuralIntegrity] <ph id="0">{0}</ph> block(s) cracking</source>
       </trans-unit>
       <trans-unit id="{0} newly placed blocks will be destroyed">
         <source xml:space="preserve"><ph id="0">{0}</ph> newly placed blocks will be destroyed</source>
+        <target state="translated"><ph id="0">{0}</ph> nieuw geplaatste blokken worden vernietigd</target>
       </trans-unit>
       <trans-unit id="Will bring down {0} blocks">
         <source xml:space="preserve">Will bring down <ph id="0">{0}</ph> blocks</source>
+        <target state="translated">Brengt <ph id="0">{0}</ph> blokken ten val</target>
       </trans-unit>
       <trans-unit id="Will break 1 block ({0} to repair)">
         <source xml:space="preserve">Will break 1 block (<ph id="0">{0}</ph> to repair)</source>
@@ -77941,15 +77968,19 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Would crack {0} blocks">
         <source xml:space="preserve">Would crack <ph id="0">{0}</ph> blocks</source>
+        <target state="translated">Zou <ph id="0">{0}</ph> blokken laten scheuren</target>
       </trans-unit>
       <trans-unit id="1 newly placed block will be destroyed">
         <source xml:space="preserve">1 newly placed block will be destroyed</source>
+        <target state="translated">1 nieuw geplaatst blok wordt vernietigd</target>
       </trans-unit>
       <trans-unit id="Will bring down 1 block">
         <source xml:space="preserve">Will bring down 1 block</source>
+        <target state="translated">Brengt 1 blok ten val</target>
       </trans-unit>
       <trans-unit id="Would crack 1 block">
         <source xml:space="preserve">Would crack 1 block</source>
+        <target state="translated">Zou 1 blok laten scheuren</target>
       </trans-unit>
       <trans-unit id="Each record is worth {0} of the culture of {1} ({2}), fading to nothing over {3}.">
         <source xml:space="preserve">Each record is worth <ph id="0">{0}</ph> of the culture of <ph id="1">{1}</ph> (<ph id="2">{2}</ph>), fading to nothing over <ph id="3">{3}</ph>.</source>
@@ -78147,6 +78178,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Banner">
         <source xml:space="preserve">Banner</source>
+        <target state="translated">Banier</target>
       </trans-unit>
       <trans-unit id="Flies the flag of {0}.">
         <source xml:space="preserve">Flies the flag of <ph id="0">{0}</ph>.</source>
@@ -78197,12 +78229,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Can't claim here, settlement connected to this exclave stake is missing.">
         <source xml:space="preserve">Can't claim here, settlement connected to this exclave stake is missing.</source>
+        <target state="translated">Je kunt hier geen grond in bezit nemen: de nederzetting die bij deze exclavepaal hoort, ontbreekt.</target>
       </trans-unit>
       <trans-unit id="{0} Exclave">
         <source xml:space="preserve"><ph id="0">{0}</ph> Exclave</source>
+        <target state="translated">Exclave van <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Exclave Stake">
         <source xml:space="preserve">Exclave Stake</source>
+        <target state="translated">Exclavepaal</target>
       </trans-unit>
       <trans-unit id="Can't use this claim stake because {0} doesn't allow foreign ownership and you are not a citizen.">
         <source xml:space="preserve">Can't use this claim stake because <ph id="0">{0}</ph> doesn't allow foreign ownership and you are not a citizen.</source>
@@ -78309,27 +78344,35 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Load paths">
         <source xml:space="preserve">Load paths</source>
+        <target state="translated">Lastafdracht</target>
       </trans-unit>
       <trans-unit id="Vertical and horizontal">
         <source xml:space="preserve">Vertical and horizontal</source>
+        <target state="translated">Verticaal en horizontaal</target>
       </trans-unit>
       <trans-unit id="Integrity numbers">
         <source xml:space="preserve">Integrity numbers</source>
+        <target state="translated">Stevigheidsgetallen</target>
       </trans-unit>
       <trans-unit id="Collapse warnings">
         <source xml:space="preserve">Collapse warnings</source>
+        <target state="translated">Instortingswaarschuwingen</target>
       </trans-unit>
       <trans-unit id="Message and overlay">
         <source xml:space="preserve">Message and overlay</source>
+        <target state="translated">Bericht en weergavelaag</target>
       </trans-unit>
       <trans-unit id="Cracking block signs">
         <source xml:space="preserve">Cracking block signs</source>
+        <target state="translated">Tekens bij scheurende blokken</target>
       </trans-unit>
       <trans-unit id="Deconstruct {0}">
         <source xml:space="preserve">Deconstruct <ph id="0">{0}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> afbreken</target>
       </trans-unit>
       <trans-unit id="Deconstruct {0} and {1}">
         <source xml:space="preserve">Deconstruct <ph id="0">{0}</ph> and <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> en <ph id="1">{1}</ph> afbreken</target>
       </trans-unit>
       <trans-unit id="block">
         <source xml:space="preserve">block</source>
@@ -78357,21 +78400,27 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Can't claim here, it's the land of {0}: an exclave can't take land from a child settlement.">
         <source xml:space="preserve">Can't claim here, it's the land of <ph id="0">{0}</ph>: an exclave can't take land from a child settlement.</source>
+        <target state="translated">Je kunt hier geen grond in bezit nemen, dit is het land van <ph id="0">{0}</ph>: een exclave kan geen land afnemen van een dochternederzetting.</target>
       </trans-unit>
       <trans-unit id="Can't place an exclave within the influence of {0}, use a {1} instead.">
         <source xml:space="preserve">Can't place an exclave within the influence of <ph id="0">{0}</ph>, use a <ph id="1">{1}</ph> instead.</source>
+        <target state="translated">Je kunt geen exclave plaatsen binnen de invloed van <ph id="0">{0}</ph>; gebruik in plaats daarvan een <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="This plot is not influenced by any settlement, an exclave of {0} can claim it.">
         <source xml:space="preserve">This plot is not influenced by any settlement, an exclave of <ph id="0">{0}</ph> can claim it.</source>
+        <target state="translated">Dit perceel valt niet onder de invloed van een nederzetting, dus een exclave van <ph id="0">{0}</ph> kan het in bezit nemen.</target>
       </trans-unit>
       <trans-unit id="This plot is influenced by {0} itself, its exclave can grow here.">
         <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph> itself, its exclave can grow here.</source>
+        <target state="translated">Dit perceel valt onder de invloed van <ph id="0">{0}</ph> zelf; de exclave kan hier groeien.</target>
       </trans-unit>
       <trans-unit id="This plot is influenced by {0}, a parent of {1}: its exclave can claim here.">
         <source xml:space="preserve">This plot is influenced by <ph id="0">{0}</ph>, a parent of <ph id="1">{1}</ph>: its exclave can claim here.</source>
+        <target state="translated">Dit perceel valt onder de invloed van <ph id="0">{0}</ph>, een moedernederzetting van <ph id="1">{1}</ph>: de exclave kan hier grond in bezit nemen.</target>
       </trans-unit>
       <trans-unit id="{0} allows embassies, an exclave of {1} can claim here.">
         <source xml:space="preserve"><ph id="0">{0}</ph> allows embassies, an exclave of <ph id="1">{1}</ph> can claim here.</source>
+        <target state="translated"><ph id="0">{0}</ph> staat ambassades toe, dus een exclave van <ph id="1">{1}</ph> kan hier grond in bezit nemen.</target>
       </trans-unit>
       <trans-unit id="Paint Patterns">
         <source xml:space="preserve">Paint Patterns</source>
@@ -78417,6 +78466,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0}. Falls in {1}.">
         <source xml:space="preserve"><ph id="0">{0}</ph>. Falls in <ph id="1">{1}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph>. Valt over <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} sides">
         <source xml:space="preserve"><ph id="0">{0}</ph> sides</source>
@@ -78438,39 +78488,51 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Structural weight">
         <source xml:space="preserve">Structural weight</source>
+        <target state="translated">Constructiegewicht</target>
       </trans-unit>
       <trans-unit id="Nothing holds it up.">
         <source xml:space="preserve">Nothing holds it up.</source>
+        <target state="translated">Niets houdt het omhoog.</target>
       </trans-unit>
       <trans-unit id="Disabled: held by broken blocks">
         <source xml:space="preserve">Disabled: held by broken blocks</source>
+        <target state="translated">Uitgeschakeld: gedragen door gebroken blokken</target>
       </trans-unit>
       <trans-unit id="Broken: cut off from the ground">
         <source xml:space="preserve">Broken: cut off from the ground</source>
+        <target state="translated">Gebroken: losgeraakt van de grond</target>
       </trans-unit>
       <trans-unit id="Broken: too much weight">
         <source xml:space="preserve">Broken: too much weight</source>
+        <target state="translated">Gebroken: te veel gewicht</target>
       </trans-unit>
       <trans-unit id="Broken: too much rock on it">
         <source xml:space="preserve">Broken: too much rock on it</source>
+        <target state="translated">Gebroken: te veel gesteente erop</target>
       </trans-unit>
       <trans-unit id="Broken: the ground gave way">
         <source xml:space="preserve">Broken: the ground gave way</source>
+        <target state="translated">Gebroken: de grond gaf mee</target>
       </trans-unit>
       <trans-unit id="Broken: too far from a support">
         <source xml:space="preserve">Broken: too far from a support</source>
+        <target state="translated">Gebroken: te ver van een steunpunt</target>
       </trans-unit>
       <trans-unit id="Would not hold.">
         <source xml:space="preserve">Would not hold.</source>
+        <target state="translated">Zou het niet houden.</target>
       </trans-unit>
       <trans-unit id="Own weight">
         <source xml:space="preserve">Own weight</source>
+        <target state="translated">Eigen gewicht</target>
       </trans-unit>
       <trans-unit id="floats in water">
         <source xml:space="preserve">floats in water</source>
+        <target state="translated">drijft in water</target>
       </trans-unit>
       <trans-unit id="No form bonus">
         <source xml:space="preserve">No form bonus</source>
+        <target state="translated">Geen vormbonus</target>
       </trans-unit>
       <trans-unit id="top">
         <source xml:space="preserve">top</source>
@@ -78483,21 +78545,27 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Structural integrity">
         <source xml:space="preserve">Structural integrity</source>
+        <target state="translated">Draagkracht</target>
       </trans-unit>
       <trans-unit id="Vertical load">
         <source xml:space="preserve">Vertical load</source>
+        <target state="translated">Verticale belasting</target>
       </trans-unit>
       <trans-unit id="Horizontal load">
         <source xml:space="preserve">Horizontal load</source>
+        <target state="translated">Horizontale belasting</target>
       </trans-unit>
       <trans-unit id="Weight on it">
         <source xml:space="preserve">Weight on it</source>
+        <target state="translated">Gewicht erop</target>
       </trans-unit>
       <trans-unit id="Including the rock it holds up">
         <source xml:space="preserve">Including the rock it holds up</source>
+        <target state="translated">Inclusief het gesteente dat het ondersteunt</target>
       </trans-unit>
       <trans-unit id="Including stored items">
         <source xml:space="preserve">Including stored items</source>
+        <target state="translated">Inclusief opgeslagen voorwerpen</target>
       </trans-unit>
       <trans-unit id="A full block of its material weighs">
         <source xml:space="preserve">A full block of its material weighs</source>
@@ -78555,6 +78623,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Can't claim plot, the settlement of this exclave is missing.">
         <source xml:space="preserve">Can't claim plot, the settlement of this exclave is missing.</source>
+        <target state="translated">Je kunt dit perceel niet in bezit nemen: de nederzetting van deze exclave ontbreekt.</target>
       </trans-unit>
       <trans-unit id="Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before {0}.">
         <source xml:space="preserve">Not enough culture to sustain the claimed land. Associated stakes and plots will be removed if not resolved on or before <ph id="0">{0}</ph>.</source>
@@ -78591,6 +78660,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Exclave Stakes">
         <source xml:space="preserve">Exclave Stakes</source>
+        <target state="translated">Exclavepalen</target>
       </trans-unit>
       <trans-unit id="{0} of influence, reaching {1}m from the center.">
         <source xml:space="preserve"><ph id="0">{0}</ph> of influence, reaching <ph id="1">{1}</ph>m from the center.</source>
@@ -78612,9 +78682,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Room disabled: at least one of its blocks is broken, at {0}.">
         <source xml:space="preserve">Room disabled: at least one of its blocks is broken, at <ph id="0">{0}</ph>.</source>
+        <target state="translated">Kamer uitgeschakeld: minstens één van de blokken is gebroken, bij <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} Room disabled: at least one of its blocks is broken, at {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> Room disabled: at least one of its blocks is broken, at <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> Kamer uitgeschakeld: minstens één van de blokken is gebroken, bij <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="No deed at current location.">
         <source xml:space="preserve">No deed at current location.</source>
@@ -78649,12 +78721,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Exclaves grow with {0} items, not regular claim papers.">
         <source xml:space="preserve">Exclaves grow with <ph id="0">{0}</ph> items, not regular claim papers.</source>
+        <target state="translated">Exclaves groeien met <ph id="0">{0}</ph>, niet met gewone eigendomsrechtpapieren.</target>
       </trans-unit>
       <trans-unit id="Carry a building material and select a shape to replace this block with.">
         <source xml:space="preserve">Carry a building material and select a shape to replace this block with.</source>
+        <target state="translated">Draag een bouwmateriaal en kies een vorm om dit blok mee te vervangen.</target>
       </trans-unit>
       <trans-unit id="The block is already made of this material. Use Change Shape with empty hands to reshape it.">
         <source xml:space="preserve">The block is already made of this material. Use Change Shape with empty hands to reshape it.</source>
+        <target state="translated">Het blok is al van dit materiaal gemaakt. Gebruik Vorm wijzigen met lege handen om het een andere vorm te geven.</target>
       </trans-unit>
       <trans-unit id="Remove the routed pipe before replacing this block.">
         <source xml:space="preserve">Remove the routed pipe before replacing this block.</source>
@@ -78662,9 +78737,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Can't replace a block within another world object.">
         <source xml:space="preserve">Can't replace a block within another world object.</source>
+        <target state="translated">Je kunt geen blok vervangen dat in een ander wereldobject zit.</target>
       </trans-unit>
       <trans-unit id="The carried material is missing.">
         <source xml:space="preserve">The carried material is missing.</source>
+        <target state="translated">Het gedragen materiaal ontbreekt.</target>
       </trans-unit>
       <trans-unit id="any shade of {0}">
         <source xml:space="preserve">any shade of <ph id="0">{0}</ph></source>
@@ -78729,9 +78806,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Structural Integrity Preset:">
         <source xml:space="preserve">Structural Integrity Preset:</source>
+        <target state="translated">Voorinstelling draagkracht:</target>
       </trans-unit>
       <trans-unit id="Structural Integrity Preset">
         <source xml:space="preserve">Structural Integrity Preset</source>
+        <target state="translated">Voorinstelling draagkracht</target>
       </trans-unit>
       <trans-unit id="How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.">
         <source xml:space="preserve">How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.</source>
