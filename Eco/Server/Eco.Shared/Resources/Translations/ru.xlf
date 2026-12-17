@@ -71910,8 +71910,7 @@ To play here you need to switch to a different game branch, check our discord fo
       <trans-unit id="Ground: {0:0.00} | Potential: {1:0.00}&#10;">
         <source xml:space="preserve">Ground: <ph id="0">{0:0.00}</ph> | Potential: <ph id="1">{1:0.00}</ph>
 </source>
-        <target state="translated">Земля: <ph id="0">{0:0.00}</ph> | Потенциал: <ph id="1">{1:0.00}</ph>
-</target>
+        <target state="translated">Земля: <ph id="0">{0:0.00}</ph> | Потенциал: <ph id="1">{1:0.00}</ph> </target>
       </trans-unit>
       <trans-unit id="Pollution layers cleared." xml:space="preserve">
         <source xml:space="preserve">Pollution layers cleared.</source>
@@ -72952,7 +72951,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id=" ({0} yield)">
         <source xml:space="preserve"> (<ph id="0">{0}</ph> yield)</source>
-        <target state="translated"> (<ph id="0">{0}</ph> доходность)</target>
+        <target state="translated">(<ph id="0">{0}</ph> доходность)</target>
       </trans-unit>
       <trans-unit id="{0} Output{1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> Output<ph id="1">{1}</ph></source>
@@ -73032,7 +73031,7 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id=" except with {0}">
         <source xml:space="preserve"> except with <ph id="0">{0}</ph></source>
-        <target state="translated"> кроме как с <ph id="0">{0}</ph></target>
+        <target state="translated">кроме как с <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Install modules below to apply bonuses to this workbench." xml:space="preserve">
         <source xml:space="preserve">Install modules below to apply bonuses to this workbench.</source>
@@ -75271,21 +75270,26 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0} – {1} · {2} {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> – <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> – <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Volume-weighted average over the window, with the lowest and highest price paid. The last sale was on {0}.">
         <source xml:space="preserve">Volume-weighted average over the window, with the lowest and highest price paid. The last sale was on <ph id="0">{0}</ph>.</source>
       </trans-unit>
       <trans-unit id="{0} {1} · {2} {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="{0} {1} · {2} {3} · {4}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph></target>
       </trans-unit>
       <trans-unit id="{0} {1} · {2} {3} · {4} {5}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph> <ph id="5">{5}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph> <ph id="5">{5}</ph></target>
       </trans-unit>
       <trans-unit id="{0} · {1} {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph> · <ph id="1">{1}</ph> <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> · <ph id="1">{1}</ph> <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="Price it in">
         <source xml:space="preserve">Price it in</source>
@@ -75340,9 +75344,11 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="sold before">
         <source xml:space="preserve">sold before</source>
+        <target state="translated">продано ранее</target>
       </trans-unit>
       <trans-unit id="no earlier sales to compare">
         <source xml:space="preserve">no earlier sales to compare</source>
+        <target state="translated">нет продаж для сравнения</target>
       </trans-unit>
       <trans-unit id="How the average price moved against the window of the same length just before this one.">
         <source xml:space="preserve">How the average price moved against the window of the same length just before this one.</source>
@@ -75397,18 +75403,22 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0}: {1} · {2} {3} · {4}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph></target>
       </trans-unit>
       <trans-unit id="Others ({0})">
         <source xml:space="preserve">Others (<ph id="0">{0}</ph>)</source>
       </trans-unit>
       <trans-unit id="{0} {1} {2} {3} · {4} {5} {6}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph> <ph id="5">{5}</ph> <ph id="6">{6}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph> · <ph id="4">{4}</ph> <ph id="5">{5}</ph> <ph id="6">{6}</ph></target>
       </trans-unit>
       <trans-unit id="Who buys">
         <source xml:space="preserve">Who buys</source>
+        <target state="translated">Кто покупает</target>
       </trans-unit>
       <trans-unit id="Who sells">
         <source xml:space="preserve">Who sells</source>
+        <target state="translated">Кто продаёт</target>
       </trans-unit>
       <trans-unit id="Share">
         <source xml:space="preserve">Share</source>
@@ -75430,12 +75440,14 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0}: {1} {2} · {3} {4} · {5}{6} {7} {8}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph><ph id="6">{6}</ph> <ph id="7">{7}</ph> <ph id="8">{8}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph><ph id="6">{6}</ph> <ph id="7">{7}</ph> <ph id="8">{8}</ph></target>
       </trans-unit>
       <trans-unit id="none {0}">
         <source xml:space="preserve">none <ph id="0">{0}</ph></source>
       </trans-unit>
       <trans-unit id="Offers right now">
         <source xml:space="preserve">Offers right now</source>
+        <target state="translated">Текущие предложения</target>
       </trans-unit>
       <trans-unit id="On sale">
         <source xml:space="preserve">On sale</source>
@@ -75448,18 +75460,22 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="units">
         <source xml:space="preserve">units</source>
+        <target state="translated">единиц</target>
       </trans-unit>
       <trans-unit id="shops">
         <source xml:space="preserve">shops</source>
       </trans-unit>
       <trans-unit id="avg">
         <source xml:space="preserve">avg</source>
+        <target state="translated">средн</target>
       </trans-unit>
       <trans-unit id="{0}: {1} - {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> - <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> - <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0}   {1} · {2} {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph>   <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Pick a currency to price it in.">
         <source xml:space="preserve">Pick a currency to price it in.</source>
@@ -75472,6 +75488,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Loading…">
         <source xml:space="preserve">Loading…</source>
+        <target state="translated">Загрузка…</target>
       </trans-unit>
       <trans-unit id="Quantity sold so far">
         <source xml:space="preserve">Quantity sold so far</source>
@@ -75499,6 +75516,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="History">
         <source xml:space="preserve">History</source>
+        <target state="translated">История</target>
       </trans-unit>
       <trans-unit id="Account History: {0}">
         <source xml:space="preserve">Account History: <ph id="0">{0}</ph></source>
@@ -75508,6 +75526,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0}   {1} {2} · {3} {4} · {5} {6}">
         <source xml:space="preserve"><ph id="0">{0}</ph>   <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph> <ph id="6">{6}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> · <ph id="3">{3}</ph> <ph id="4">{4}</ph> · <ph id="5">{5}</ph> <ph id="6">{6}</ph></target>
       </trans-unit>
       <trans-unit id="Blue type">
         <source xml:space="preserve">Blue type</source>
@@ -75546,6 +75565,7 @@ The machine will now run with your talents, and use the storages linked for you 
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph>
 <ph id="2">{2}</ph> <ph id="3">{3}</ph>
 <ph id="4">{4}</ph> <ph id="5">{5}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph> <ph id="4">{4}</ph> <ph id="5">{5}</ph></target>
       </trans-unit>
       <trans-unit id="No currency activity to plot yet.">
         <source xml:space="preserve">No currency activity to plot yet.</source>
@@ -75555,15 +75575,19 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="~{0} / {1} · {2} {3}">
         <source xml:space="preserve">~<ph id="0">{0}</ph> / <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated">~<ph id="0">{0}</ph> / <ph id="1">{1}</ph> · <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="{0} · {1} {2} {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph> · <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> · <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="· {0}">
         <source xml:space="preserve">· <ph id="0">{0}</ph></source>
+        <target state="translated">· <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Transactions">
         <source xml:space="preserve">Transactions</source>
+        <target state="translated">Транзакции</target>
       </trans-unit>
       <trans-unit id="How many movements this account saw over the selected period.">
         <source xml:space="preserve">How many movements this account saw over the selected period.</source>
@@ -75609,6 +75633,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Between your accounts">
         <source xml:space="preserve">Between your accounts</source>
+        <target state="translated">Между вашими счетами</target>
       </trans-unit>
       <trans-unit id="Money moved from one of the accounts you are reading to another. It never entered or left them, so it counts as neither income nor spending.">
         <source xml:space="preserve">Money moved from one of the accounts you are reading to another. It never entered or left them, so it counts as neither income nor spending.</source>
@@ -75624,6 +75649,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Downloading mods">
         <source xml:space="preserve">Downloading mods</source>
+        <target state="translated">Загрузка модификаций</target>
       </trans-unit>
       <trans-unit id="Charge: {0:0.#} / {1:0.#} units.">
         <source xml:space="preserve">Charge: <ph id="0">{0:0.#}</ph> / <ph id="1">{1:0.#}</ph> units.</source>
@@ -75639,12 +75665,14 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0} x{1} added to inventory.">
         <source xml:space="preserve"><ph id="0">{0}</ph> x<ph id="1">{1}</ph> added to inventory.</source>
+        <target state="translated"><ph id="0">{0}</ph> x<ph id="1">{1}</ph> добавлено в инвентарь.</target>
       </trans-unit>
       <trans-unit id="Can smite any block or world object. With a non-point selection shape, left click selects a zone and smites every block in it.">
         <source xml:space="preserve">Can smite any block or world object. With a non-point selection shape, left click selects a zone and smites every block in it.</source>
       </trans-unit>
       <trans-unit id="Can copy a world block to the carry slot or a world object to the inventory with Shift+E (hold Ctrl for a full stack).">
         <source xml:space="preserve">Can copy a world block to the carry slot or a world object to the inventory with Shift+E (hold Ctrl for a full stack).</source>
+        <target state="translated">Позволяет скопировать блок в руки или объект мира в инвентарь при нажатии Shift+E (удерживайте Ctrl чтобы взять целую стопку).</target>
       </trans-unit>
       <trans-unit id="Pumping halted - another output is pushing fluid into the intake pipe.">
         <source xml:space="preserve">Pumping halted - another output is pushing fluid into the intake pipe.</source>
@@ -75675,18 +75703,23 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Increases damage when using axes and pickaxes by +1.">
         <source xml:space="preserve">Increases damage when using axes and pickaxes by +1.</source>
+        <target state="translated">Увеличивает урон топоров и кирок на +1.</target>
       </trans-unit>
       <trans-unit id="Deadeye">
         <source xml:space="preserve">Deadeye</source>
+        <target state="translated">Меткий глаз</target>
       </trans-unit>
       <trans-unit id="Increases headshot damage by 50%.">
         <source xml:space="preserve">Increases headshot damage by 50%.</source>
+        <target state="translated">Увеличивает урон от попадания в голову на 50%.</target>
       </trans-unit>
       <trans-unit id="PowerShot">
         <source xml:space="preserve">PowerShot</source>
+        <target state="translated">Мощный выстрел</target>
       </trans-unit>
       <trans-unit id="Increases damage by 20%.">
         <source xml:space="preserve">Increases damage by 20%.</source>
+        <target state="translated">Увеличивает урон на 20%.</target>
       </trans-unit>
       <trans-unit id="[BaseTickRepair] No objects found near {0} after waiting; nothing disabled.">
         <source xml:space="preserve">[BaseTickRepair] No objects found near <ph id="0">{0}</ph> after waiting; nothing disabled.</source>
@@ -75720,6 +75753,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Unable to perform {0}.">
         <source xml:space="preserve">Unable to perform <ph id="0">{0}</ph>.</source>
+        <target state="translated">Не получается выполнить <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} is a leader within {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> is a leader within <ph id="1">{1}</ph></source>
@@ -75729,18 +75763,22 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="leader of {0}">
         <source xml:space="preserve">leader of <ph id="0">{0}</ph></source>
+        <target state="translated">лидер <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} has no leader title.">
         <source xml:space="preserve"><ph id="0">{0}</ph> has no leader title.</source>
       </trans-unit>
       <trans-unit id="This storage was customized to only accept {0}.">
         <source xml:space="preserve">This storage was customized to only accept <ph id="0">{0}</ph>.</source>
+        <target state="translated">Это хранилище настроено, чтобы принимать только <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="This storage was customized to refuse {0}.">
         <source xml:space="preserve">This storage was customized to refuse <ph id="0">{0}</ph>.</source>
+        <target state="translated">Это хранилище настроено не принимать <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="No {0}">
         <source xml:space="preserve">No <ph id="0">{0}</ph></source>
+        <target state="translated">Нет <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Customized">
         <source xml:space="preserve">Customized</source>
@@ -75781,6 +75819,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="no rights">
         <source xml:space="preserve">no rights</source>
+        <target state="translated">недостаточно прав</target>
       </trans-unit>
       <trans-unit id="Seeded {0} trade lines ({1} units, {2} per day) over {3} items, {4} account transactions and {5} shops for {6} players in {7}, taxed into {8} treasuries and paid into the accounts. Covered day {9} to day {10} ({11} days). Rerunning adds more data with fresh shops.">
         <source xml:space="preserve">Seeded <ph id="0">{0}</ph> trade lines (<ph id="1">{1}</ph> units, <ph id="2">{2}</ph> per day) over <ph id="3">{3}</ph> items, <ph id="4">{4}</ph> account transactions and <ph id="5">{5}</ph> shops for <ph id="6">{6}</ph> players in <ph id="7">{7}</ph>, taxed into <ph id="8">{8}</ph> treasuries and paid into the accounts. Covered day <ph id="9">{9}</ph> to day <ph id="10">{10}</ph> (<ph id="11">{11}</ph> days). Rerunning adds more data with fresh shops.</source>
@@ -75856,9 +75895,11 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Price per item">
         <source xml:space="preserve">Price per item</source>
+        <target state="translated">Цена за предмет</target>
       </trans-unit>
       <trans-unit id="Only managers or holders of {0} can change its backup owner.">
         <source xml:space="preserve">Only managers or holders of <ph id="0">{0}</ph> can change its backup owner.</source>
+        <target state="translated">Только управляющие или обладатели <ph id="0">{0}</ph> могут установить резервного владельца.</target>
       </trans-unit>
       <trans-unit id="No election process available to create a test election.">
         <source xml:space="preserve">No election process available to create a test election.</source>
@@ -75868,6 +75909,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0} / {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> / <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> / <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Scroll to cycle">
         <source xml:space="preserve">Scroll to cycle</source>
@@ -75886,6 +75928,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id=" Done ({0:0.0} seconds of work)">
         <source xml:space="preserve"> Done (<ph id="0">{0:0.0}</ph> seconds of work)</source>
+        <target state="translated">Выполнено (<ph id="0">{0:0.0}</ph> секунд работы)</target>
       </trans-unit>
       <trans-unit id="World layers: {0} ticks owed ({1}), each one a full tick{2}. Skipped time reaches plants and layers when the first tick started after the skip ends.">
         <source xml:space="preserve">World layers: <ph id="0">{0}</ph> ticks owed (<ph id="1">{1}</ph>), each one a full tick<ph id="2">{2}</ph>. Skipped time reaches plants and layers when the first tick started after the skip ends.</source>
@@ -76091,6 +76134,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Installing {0}: {1}, {2} file(s).">
         <source xml:space="preserve">Installing <ph id="0">{0}</ph>: <ph id="1">{1}</ph>, <ph id="2">{2}</ph> file(s).</source>
+        <target state="translated">Установка <ph id="0">{0}</ph>: <ph id="1">{1}</ph>, <ph id="2">{2}</ph> файл(ов).</target>
       </trans-unit>
       <trans-unit id="  skipped {0}">
         <source xml:space="preserve">  skipped <ph id="0">{0}</ph></source>
@@ -76124,6 +76168,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="replaced by this version">
         <source xml:space="preserve">replaced by this version</source>
+        <target state="translated">был заменен это версией</target>
       </trans-unit>
       <trans-unit id="the token has expired or was revoked">
         <source xml:space="preserve">the token has expired or was revoked</source>
@@ -76337,9 +76382,11 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Dropping {0} will fill {1} blocks with garbage bags. Continue?">
         <source xml:space="preserve">Dropping <ph id="0">{0}</ph> will fill <ph id="1">{1}</ph> blocks with garbage bags. Continue?</source>
+        <target state="translated">Выброс <ph id="0">{0}</ph> создаст <ph id="1">{1}</ph> блоков с мусорными пакетами. Продолжить?</target>
       </trans-unit>
       <trans-unit id="Quantity must be positive (got {0}).">
         <source xml:space="preserve">Quantity must be positive (got <ph id="0">{0}</ph>).</source>
+        <target state="translated">Количество должно быть положительным (получено значение <ph id="0">{0}</ph>).</target>
       </trans-unit>
       <trans-unit id="(no user)">
         <source xml:space="preserve">(no user)</source>
