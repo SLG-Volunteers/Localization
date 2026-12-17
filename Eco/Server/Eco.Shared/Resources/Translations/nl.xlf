@@ -950,11 +950,11 @@
       </trans-unit>
       <trans-unit id="Huckleberry Extract" xml:space="preserve">
         <source xml:space="preserve">Huckleberry Extract</source>
-        <target xml:space="preserve" state="translated">Bosbessen extract</target>
+        <target xml:space="preserve" state="translated">Bosbessenextract</target>
       </trans-unit>
       <trans-unit id="Berry Extract Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Berry Extract Fertilizer</source>
-        <target xml:space="preserve" state="translated">Bessen extract mest</target>
+        <target xml:space="preserve" state="translated">Meststof van bessenextract</target>
       </trans-unit>
       <trans-unit id="Pulp Filler" xml:space="preserve">
         <source xml:space="preserve">Pulp Filler</source>
@@ -966,7 +966,7 @@
       </trans-unit>
       <trans-unit id="Blood Meal Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Blood Meal Fertilizer</source>
-        <target xml:space="preserve" state="translated">Bloed maaltijd mest</target>
+        <target xml:space="preserve" state="translated">Meststof van bloedmeel</target>
       </trans-unit>
       <trans-unit id="Fiber Filler" xml:space="preserve">
         <source xml:space="preserve">Fiber Filler</source>
@@ -978,7 +978,7 @@
       </trans-unit>
       <trans-unit id="Camas Ash Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Camas Ash Fertilizer</source>
-        <target xml:space="preserve" state="translated">Camassia as kunstmest</target>
+        <target xml:space="preserve" state="translated">Meststof van camassia-as</target>
       </trans-unit>
       <trans-unit id="Dirt" xml:space="preserve">
         <source xml:space="preserve">Dirt</source>
@@ -986,11 +986,11 @@
       </trans-unit>
       <trans-unit id="Hide Ash Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Hide Ash Fertilizer</source>
-        <target xml:space="preserve" state="translated">Huid as kunststof</target>
+        <target xml:space="preserve" state="translated">Meststof van huidas</target>
       </trans-unit>
       <trans-unit id="Pelt Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Pelt Fertilizer</source>
-        <target xml:space="preserve" state="translated">Vacht kunstmest</target>
+        <target xml:space="preserve" state="translated">Meststof van vachten</target>
       </trans-unit>
       <trans-unit id="Stone" xml:space="preserve">
         <source xml:space="preserve">Stone</source>
@@ -998,7 +998,7 @@
       </trans-unit>
       <trans-unit id="Phosphate Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Phosphate Fertilizer</source>
-        <target xml:space="preserve" state="translated">Fosfaat kunstmest</target>
+        <target xml:space="preserve" state="translated">Fosfaatmeststof</target>
       </trans-unit>
       <trans-unit id="Wood Pulp" xml:space="preserve">
         <source xml:space="preserve">Wood Pulp</source>
@@ -1098,11 +1098,11 @@
       </trans-unit>
       <trans-unit id="Campfire Roast" xml:space="preserve">
         <source xml:space="preserve">Campfire Roast</source>
-        <target xml:space="preserve" state="translated">Kampvuur gebraad</target>
+        <target xml:space="preserve" state="translated">Kampvuurgebraad</target>
       </trans-unit>
       <trans-unit id="Campfire Stew" xml:space="preserve">
         <source xml:space="preserve">Campfire Stew</source>
-        <target xml:space="preserve" state="translated">Kampvuur stoofpot</target>
+        <target xml:space="preserve" state="translated">Kampvuurstoofpot</target>
       </trans-unit>
       <trans-unit id="Charred Beet" xml:space="preserve">
         <source xml:space="preserve">Charred Beet</source>
@@ -10783,7 +10783,7 @@
       </trans-unit>
       <trans-unit id="Advanced baking mostly improves recipes that involve a leavening agent. Level by crafting advanced baking recipes." xml:space="preserve">
         <source xml:space="preserve">Advanced baking mostly improves recipes that involve a leavening agent. Level by crafting advanced baking recipes.</source>
-        <target xml:space="preserve" state="translated">Geavanceerd bakken verbetert vooral recepten waarin een rijsmiddel wordt gebruikt. Niveau is te verhogen door het maken van geavanceerd bakken recepten.</target>
+        <target xml:space="preserve" state="translated">Geavanceerd bakken verbetert vooral recepten met een rijsmiddel. Je stijgt in niveau door recepten voor Geavanceerd bakken te maken.</target>
       </trans-unit>
       <trans-unit id="Saguaro Seed" xml:space="preserve">
         <source xml:space="preserve">Saguaro Seed</source>
@@ -10847,7 +10847,7 @@
       </trans-unit>
       <trans-unit id="Compost Fertilizer" xml:space="preserve">
         <source xml:space="preserve">Compost Fertilizer</source>
-        <target xml:space="preserve" state="translated">Compost Kunstmest</target>
+        <target xml:space="preserve" state="translated">Meststof van compost</target>
       </trans-unit>
       <trans-unit id="Slightly increases movement speed in high activity areas." xml:space="preserve" translate="no">
         <source xml:space="preserve">Slightly increases movement speed in high activity areas.</source>
@@ -15751,19 +15751,19 @@
       </trans-unit>
       <trans-unit id="Room can't be created from wall block at {0}" xml:space="preserve">
         <source xml:space="preserve">Room can't be created from wall block at <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen kamer maken met een muurblok op <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Er kan geen kamer worden gemaakt vanuit het muurblok op <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Room can't be created from window at {0}" xml:space="preserve">
         <source xml:space="preserve">Room can't be created from window at <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen kamer aanmaken vanuit het venster op <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Er kan geen kamer worden gemaakt vanuit het raam op <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Room volume at {0} is too small. Should be at least 3 blocks, but current volume is {1}" xml:space="preserve">
         <source xml:space="preserve">Room volume at <ph id="0">{0}</ph> is too small. Should be at least 3 blocks, but current volume is <ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De ruimte op <ph id="0">{0}</ph> is te klein. Het moet minstens 3 blokken zijn, maar het huidige volume is <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">Het volume van de kamer op <ph id="0">{0}</ph> is te klein. Het moet minstens 3 blokken zijn, maar het is nu <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Room  at {0} can't have empty edges if AllowEmptyEdges is false. Currently have {1}." xml:space="preserve">
         <source xml:space="preserve">Room  at <ph id="0">{0}</ph> can't have empty edges if AllowEmptyEdges is false. Currently have <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De ruimte op <ph id="0">{0}</ph> mag geen lege randen hebben als AllowEmptyEdges op false staat. Momenteel heb je <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated">De kamer op <ph id="0">{0}</ph> mag geen lege randen hebben als AllowEmptyEdges op false staat. Nu zijn het er <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} complete: {1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> complete: <ph id="1">{1}</ph></source>
@@ -16155,7 +16155,7 @@
       </trans-unit>
       <trans-unit id="Average room Tier: You have {0} out of needed {1}" xml:space="preserve">
         <source xml:space="preserve">Average room Tier: You have <ph id="0">{0}</ph> out of needed <ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Gemiddeld kamerniveau: Je hebt <ph id="0">{0}</ph> van de benodigde <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">Gemiddeld kamerniveau: je hebt <ph id="0">{0}</ph> van de vereiste <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Your objects in the room use {0} of {1}; {2} uses {3}{4}" xml:space="preserve">
         <source xml:space="preserve">Your objects in the room use <ph id="0">{0}</ph> of <ph id="1">{1}</ph>; <ph id="2">{2}</ph> uses <ph id="3">{3}</ph><ph id="4">{4}</ph></source>
@@ -29085,7 +29085,7 @@
       </trans-unit>
       <trans-unit id="Room is too big. {0} is more than {1} meters from the room detection point." xml:space="preserve">
         <source xml:space="preserve">Room is too big. <ph id="0">{0}</ph> is more than <ph id="1">{1}</ph> meters from the room detection point.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De kamer is te groot. <ph id="0">{0}</ph> is meer dan <ph id="1">{1}</ph> meter verwijderd van het detectiepunt van de kamer.</target>
+        <target xml:space="preserve" state="translated">De kamer is te groot. <ph id="0">{0}</ph> ligt meer dan <ph id="1">{1}</ph> meter van het detectiepunt van de kamer.</target>
       </trans-unit>
       <trans-unit id="Resident access permitted." xml:space="preserve">
         <source xml:space="preserve">Resident access permitted.</source>
@@ -30246,7 +30246,7 @@
       </trans-unit>
       <trans-unit id="Joined Contract" xml:space="preserve">
         <source xml:space="preserve">Joined Contract</source>
-        <target xml:space="preserve" state="translated">Deelgenomen aan contract</target>
+        <target xml:space="preserve" state="translated">Aangenomen contract</target>
       </trans-unit>
       <trans-unit id="Failed Contract" xml:space="preserve">
         <source xml:space="preserve">Failed Contract</source>
@@ -35527,7 +35527,7 @@
       </trans-unit>
       <trans-unit id="Room Category: {0}" xml:space="preserve">
         <source xml:space="preserve">Room Category: <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kamercategorie: <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Kamercategorie: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="XP per day" xml:space="preserve">
         <source xml:space="preserve">XP per day</source>
@@ -35791,7 +35791,7 @@
       </trans-unit>
       <trans-unit id="Room is on unowned property." xml:space="preserve">
         <source xml:space="preserve">Room is on unowned property.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De kamer staat op grond die van niemand is.</target>
+        <target xml:space="preserve" state="translated">De kamer ligt op grond zonder eigenaar.</target>
       </trans-unit>
       <trans-unit id="(Unowned Property)" xml:space="preserve">
         <source xml:space="preserve">(Unowned Property)</source>
@@ -35799,7 +35799,7 @@
       </trans-unit>
       <trans-unit id="Room Details" xml:space="preserve">
         <source xml:space="preserve">Room Details</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kamergegevens</target>
+        <target xml:space="preserve" state="translated">Kamergegevens</target>
       </trans-unit>
       <trans-unit id="This will consume the invitation, are you sure?" xml:space="preserve">
         <source xml:space="preserve">This will consume the invitation, are you sure?</source>
@@ -40422,7 +40422,7 @@
       </trans-unit>
       <trans-unit id="Rocks and mortar can provide a suitable building material alternative to wood. Levels up by crafting related recipes." xml:space="preserve">
         <source xml:space="preserve">Rocks and mortar can provide a suitable building material alternative to wood. Levels up by crafting related recipes.</source>
-        <target xml:space="preserve" state="translated">Stenen en mortel zijn geschikte bouwmaterialen, alternatief aan hout. Level door het maken van verwante recepten.</target>
+        <target xml:space="preserve" state="translated">Stenen en mortel zijn een geschikt alternatief voor hout als bouwmateriaal. Je stijgt in niveau door bijbehorende recepten te maken.</target>
       </trans-unit>
       <trans-unit id="Wood is a useful resource and cutting down trees is a skill anyone can appreciate. Levels up by felling trees and clearing debris." xml:space="preserve">
         <source xml:space="preserve">Wood is a useful resource and cutting down trees is a skill anyone can appreciate. Levels up by felling trees and clearing debris.</source>
@@ -45227,7 +45227,7 @@
       </trans-unit>
       <trans-unit id="No rooms on property." xml:space="preserve">
         <source xml:space="preserve">No rooms on property.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geen kamers op het terrein.</target>
+        <target xml:space="preserve" state="translated">Geen kamers op het eigendom.</target>
       </trans-unit>
       <trans-unit id=" ({0} value)" xml:space="preserve">
         <source xml:space="preserve"> (<ph id="0">{0}</ph> value)</source>
@@ -45267,11 +45267,11 @@
       </trans-unit>
       <trans-unit id="{0} prevents this room from providing housing value:{1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> prevents this room from providing housing value:<ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> zorgt ervoor dat deze kamer geen woonwaarde oplevert: <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">Door <ph id="0">{0}</ph> levert deze kamer geen woningwaarde op:<ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="No valid objects found to give this room a type." xml:space="preserve">
         <source xml:space="preserve">No valid objects found to give this room a type.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Er zijn geen geldige objecten gevonden om deze kamer een type te geven.</target>
+        <target xml:space="preserve" state="translated">Geen geldige objecten gevonden die het type van deze kamer bepalen.</target>
       </trans-unit>
       <trans-unit id=" - Material quality: {0}" xml:space="preserve">
         <source xml:space="preserve"> - Material quality: <ph id="0">{0}</ph></source>
@@ -46149,7 +46149,7 @@
       </trans-unit>
       <trans-unit id="List of the types or rooms on the deed and the value they're providing." xml:space="preserve">
         <source xml:space="preserve">List of the types or rooms on the deed and the value they're providing.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Lijst met de soorten kamers op de akte en de waarde die ze opleveren.</target>
+        <target xml:space="preserve" state="translated">Lijst van de soorten kamers op de akte en de waarde die ze opleveren.</target>
       </trans-unit>
       <trans-unit id="Room Values" xml:space="preserve">
         <source xml:space="preserve">Room Values</source>
@@ -49427,7 +49427,7 @@
       </trans-unit>
       <trans-unit id="Room invalid: All plots under the room must be on a single deed." xml:space="preserve">
         <source xml:space="preserve">Room invalid: All plots under the room must be on a single deed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kamer ongeldig: Alle percelen onder de kamer moeten op één eigendomsakte staan.</target>
+        <target xml:space="preserve" state="translated">Kamer ongeldig: alle percelen onder de kamer moeten op één akte staan.</target>
       </trans-unit>
       <trans-unit id="Vol: {0} Tier: {1}" xml:space="preserve">
         <source xml:space="preserve">Vol: <ph id="0">{0}</ph> Tier: <ph id="1">{1}</ph></source>
@@ -70081,7 +70081,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered stone rubble from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered stone rubble from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen steenpuin uit een sorteerproces.</target>
+        <target state="translated">Steenpuin, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Stone Rubble" xml:space="preserve">
         <source xml:space="preserve">Stone Rubble</source>
@@ -70163,7 +70163,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered bio residue from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered bio residue from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen biologisch afval uit een sorteerproces.</target>
+        <target state="translated">Bioresten, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Bio Residue" xml:space="preserve">
         <source xml:space="preserve">Bio Residue</source>
@@ -70171,11 +70171,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered ceramic scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered ceramic scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen keramisch afval uit een sorteerproces.</target>
+        <target state="translated">Keramiekafval, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Ceramic Scrap" xml:space="preserve">
         <source xml:space="preserve">Ceramic Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Keramisch afval</target>
+        <target state="translated">Keramiekafval</target>
       </trans-unit>
       <trans-unit id="A horrid heap of toxic, ultra-polluting chemical waste. Devastates the ground around it and seeps into nearby soil and water ? contain it, or keep it as far from anything living as possible." xml:space="preserve" translate="no">
         <source xml:space="preserve">A horrid heap of toxic, ultra-polluting chemical waste. Devastates the ground around it and seeps into nearby soil and water ? contain it, or keep it as far from anything living as possible.</source>
@@ -70192,7 +70192,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered copper scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered copper scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen koperschroot uit een sorteerproces.</target>
+        <target state="translated">Koperschroot, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Copper Scrap" xml:space="preserve">
         <source xml:space="preserve">Copper Scrap</source>
@@ -70205,19 +70205,19 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Electronic Scrap" xml:space="preserve">
         <source xml:space="preserve">Electronic Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Elektronisch afval</target>
+        <target state="translated">Elektronisch afval</target>
       </trans-unit>
       <trans-unit id="Recovered food scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered food scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen voedselresten uit een sorteerproces.</target>
+        <target state="translated">Voedselresten, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Food Scrap" xml:space="preserve">
         <source xml:space="preserve">Food Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Voedselresten</target>
+        <target state="translated">Voedselresten</target>
       </trans-unit>
       <trans-unit id="Recovered glass scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered glass scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen glasschroot uit een sorteerproces.</target>
+        <target state="translated">Glasafval, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Glass Scrap" xml:space="preserve">
         <source xml:space="preserve">Glass Scrap</source>
@@ -70225,11 +70225,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered gold scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered gold scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen goudschroot uit een sorteerproces.</target>
+        <target state="translated">Goudschroot, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Gold Scrap" xml:space="preserve">
         <source xml:space="preserve">Gold Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Goudschroot</target>
+        <target state="translated">Goudschroot</target>
       </trans-unit>
       <trans-unit id="A concentrated source of pollutants from heavy industry ? leached metals and degraded tailings. Severely contaminates the ground; isolate or bury it far from inhabited areas." xml:space="preserve" translate="no">
         <source xml:space="preserve">A concentrated source of pollutants from heavy industry ? leached metals and degraded tailings. Severely contaminates the ground; isolate or bury it far from inhabited areas.</source>
@@ -70243,35 +70243,35 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Recovered iron scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered iron scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen ijzerschroot uit een sorteerproces.</target>
+        <target state="translated">IJzerschroot, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Iron Scrap" xml:space="preserve">
         <source xml:space="preserve">Iron Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">IJzerschroot</target>
+        <target state="translated">IJzerschroot</target>
       </trans-unit>
       <trans-unit id="Recovered plastic scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered plastic scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen plastic afval uit een sorteerproces.</target>
+        <target state="translated">Plasticafval, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Plastic Scrap" xml:space="preserve">
         <source xml:space="preserve">Plastic Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Plasticafval</target>
+        <target state="translated">Plasticafval</target>
       </trans-unit>
       <trans-unit id="Recovered textiles from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered textiles from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen textiel uit een sorteerproces.</target>
+        <target state="translated">Textiel, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Textiles" xml:space="preserve">
         <source xml:space="preserve">Textiles</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Textiel</target>
+        <target state="translated">Textiel</target>
       </trans-unit>
       <trans-unit id="Recovered wood scrap from a sorting process." xml:space="preserve">
         <source xml:space="preserve">Recovered wood scrap from a sorting process.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Teruggewonnen houtafval uit een sorteerproces.</target>
+        <target state="translated">Houtafval, teruggewonnen uit een sorteerproces.</target>
       </trans-unit>
       <trans-unit id="Wood Scrap" xml:space="preserve">
         <source xml:space="preserve">Wood Scrap</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Houtafval</target>
+        <target state="translated">Houtafval</target>
       </trans-unit>
       <trans-unit id="A carbon filter for chemical treatment." xml:space="preserve">
         <source xml:space="preserve">A carbon filter for chemical treatment.</source>
@@ -71362,9 +71362,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A rig that allows a truck to move dumpsters.">
         <source xml:space="preserve">A rig that allows a truck to move dumpsters.</source>
+        <target state="translated">Een laadsysteem waarmee een vrachtwagen containers kan verplaatsen.</target>
       </trans-unit>
       <trans-unit id="Truck Dumpster Loader">
         <source xml:space="preserve">Truck Dumpster Loader</source>
+        <target state="translated">Containerlader voor vrachtwagen</target>
       </trans-unit>
       <trans-unit id="A flatbed for the steam truck.">
         <source xml:space="preserve">A flatbed for the steam truck.</source>
@@ -71455,18 +71457,22 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A specialized sorting unit that processes biological waste materials, including food matter and fabrics. By analyzing material composition, it separates organic material for composting from reusable textile fibers for recovery and recycling.">
         <source xml:space="preserve">A specialized sorting unit that processes biological waste materials, including food matter and fabrics. By analyzing material composition, it separates organic material for composting from reusable textile fibers for recovery and recycling.</source>
+        <target state="translated">Een gespecialiseerde sorteereenheid voor biologisch afval, waaronder voedsel en textiel. Door de samenstelling van het materiaal te analyseren, scheidt ze organisch materiaal voor compostering van herbruikbare textielvezels voor terugwinning en recycling.</target>
       </trans-unit>
       <trans-unit id="A bulk material sorting system designed for construction and demolition waste. Through a series of graded mesh screens, it separates mixed debris into glass fragments, ceramic waste, and stone rubble for specialized recycling.">
         <source xml:space="preserve">A bulk material sorting system designed for construction and demolition waste. Through a series of graded mesh screens, it separates mixed debris into glass fragments, ceramic waste, and stone rubble for specialized recycling.</source>
+        <target state="translated">Een sorteersysteem voor grote hoeveelheden bouw- en sloopafval. Met een reeks zeven van verschillende maaswijdten scheidt het gemengd puin in glasscherven, keramiekafval en steenpuin voor gespecialiseerde recycling.</target>
       </trans-unit>
       <trans-unit id="A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractioanl composition of the incoming waste, producing Mixed blocks of varies types, Bio Residue, Metal Scrap, Construction Scrap and Industrial Waste.">
         <source xml:space="preserve">A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractioanl composition of the incoming waste, producing Mixed blocks of varies types, Bio Residue, Metal Scrap, Construction Scrap and Industrial Waste.</source>
       </trans-unit>
       <trans-unit id="A multi-stage recycling system that handles complex industrial waste streams. Combining electricity separation, carbon processing, and mesh filtration, it extracts electronic waste, plastics, and hazardous pollutants into distinct categories for treatment and recovery.">
         <source xml:space="preserve">A multi-stage recycling system that handles complex industrial waste streams. Combining electricity separation, carbon processing, and mesh filtration, it extracts electronic waste, plastics, and hazardous pollutants into distinct categories for treatment and recovery.</source>
+        <target state="translated">Een recyclingsysteem met meerdere stappen voor complexe stromen industrieel afval. Met elektrische scheiding, koolstofbehandeling en zeeffiltratie haalt het er elektronisch afval, plastic en gevaarlijke verontreinigende stoffen uit, elk in een eigen categorie voor behandeling en terugwinning.</target>
       </trans-unit>
       <trans-unit id="An advanced metal recovery system that processes mixed metallic scrap. Using a combination of magnetic separation and chemical extraction, it isolates iron, copper, and gold into individual blocks for recycling.">
         <source xml:space="preserve">An advanced metal recovery system that processes mixed metallic scrap. Using a combination of magnetic separation and chemical extraction, it isolates iron, copper, and gold into individual blocks for recycling.</source>
+        <target state="translated">Een geavanceerd systeem dat metaal terugwint uit gemengd metaalschroot. Met een combinatie van magnetische scheiding en chemische extractie scheidt het ijzer, koper en goud in afzonderlijke blokken voor recycling.</target>
       </trans-unit>
       <trans-unit id="A plastic garbage bin.">
         <source xml:space="preserve">A plastic garbage bin.</source>
@@ -71487,9 +71493,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A storage tank for liquids allowing for a more reliable buffer.">
         <source xml:space="preserve">A storage tank for liquids allowing for a more reliable buffer.</source>
+        <target state="translated">Een opslagtank voor vloeistoffen, voor een betrouwbaardere buffer.</target>
       </trans-unit>
       <trans-unit id="Steel Liquid Tank">
         <source xml:space="preserve">Steel Liquid Tank</source>
+        <target state="translated">Stalen vloeistoftank</target>
       </trans-unit>
       <trans-unit id="Uses a carbon filter to scrub pollutants (fresh or salt), returning clean water to the output pipe and dropping the captured organic residue into a linked inventory as compost / bio-residue blocks.">
         <source xml:space="preserve">Uses a carbon filter to scrub pollutants (fresh or salt), returning clean water to the output pipe and dropping the captured organic residue into a linked inventory as compost / bio-residue blocks.</source>
@@ -71501,6 +71509,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A larger storage for garbage but is not entirely secure.">
         <source xml:space="preserve">A larger storage for garbage but is not entirely secure.</source>
+        <target state="translated">Een grotere opslagplek voor afval, maar niet helemaal lekdicht.</target>
       </trans-unit>
       <trans-unit id="Wooden Liquid Tank">
         <source xml:space="preserve">Wooden Liquid Tank</source>
@@ -71519,27 +71528,35 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Pass fluid through when out of catalyst">
         <source xml:space="preserve">Pass fluid through when out of catalyst</source>
+        <target state="translated">Vloeistof doorlaten als de katalysator op is</target>
       </trans-unit>
       <trans-unit id="What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.">
         <source xml:space="preserve">What to do when this filter runs out of catalyst. ON: let the incoming fluid pass straight through unfiltered (keeps the line flowing, but it isn't cleaned). OFF: stop and hold the fluid back until catalyst is restocked.</source>
+        <target state="translated">Wat er gebeurt als de katalysator van dit filter op is. AAN: de binnenkomende vloeistof stroomt ongefilterd door (de leiding blijft stromen, maar de vloeistof wordt niet gereinigd). UIT: het filter stopt en houdt de vloeistof tegen tot de katalysator is aangevuld.</target>
       </trans-unit>
       <trans-unit id="Allow Output">
         <source xml:space="preserve">Allow Output</source>
+        <target state="translated">Uitstroom toestaan</target>
       </trans-unit>
       <trans-unit id="Allow stored fluid to drain out the output. Off (default): the tank holds everything. On: it drains at the full rate — out the connected pipe, or spilled onto the ground (which may pollute) if the output isn't piped to anything.">
         <source xml:space="preserve">Allow stored fluid to drain out the output. Off (default): the tank holds everything. On: it drains at the full rate — out the connected pipe, or spilled onto the ground (which may pollute) if the output isn't piped to anything.</source>
+        <target state="translated">Laat opgeslagen vloeistof via de uitgang wegstromen. Uit (standaard): de tank houdt alles vast. Aan: de tank loopt op volle snelheid leeg via de aangesloten buis, of op de grond (wat kan vervuilen) als de uitgang nergens op is aangesloten.</target>
       </trans-unit>
       <trans-unit id="Produced Garbage">
         <source xml:space="preserve">Produced Garbage</source>
+        <target state="translated">Geproduceerd afval</target>
       </trans-unit>
       <trans-unit id="The garbage material produced.">
         <source xml:space="preserve">The garbage material produced.</source>
+        <target state="translated">Het geproduceerde afvalmateriaal.</target>
       </trans-unit>
       <trans-unit id="The amount of garbage produced.">
         <source xml:space="preserve">The amount of garbage produced.</source>
+        <target state="translated">De hoeveelheid geproduceerd afval.</target>
       </trans-unit>
       <trans-unit id="A citizen produced garbage as a byproduct of crafting.">
         <source xml:space="preserve">A citizen produced garbage as a byproduct of crafting.</source>
+        <target state="translated">Een burger heeft afval geproduceerd als bijproduct van het maken van voorwerpen.</target>
       </trans-unit>
       <trans-unit id="The profession this building's bonuses apply to.">
         <source xml:space="preserve">The profession this building's bonuses apply to.</source>
@@ -71680,6 +71697,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Set Down Dumpster">
         <source xml:space="preserve">Set Down Dumpster</source>
+        <target state="translated">Container neerzetten</target>
       </trans-unit>
       <trans-unit id="Containment">
         <source xml:space="preserve">Containment</source>
@@ -71689,6 +71707,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Garbage Sorting">
         <source xml:space="preserve">Garbage Sorting</source>
+        <target state="translated">Afvalsortering</target>
       </trans-unit>
       <trans-unit id="Butcher Wolf">
         <source xml:space="preserve">Butcher Wolf</source>
@@ -71807,15 +71826,19 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Pick Up Dumpster">
         <source xml:space="preserve">Pick Up Dumpster</source>
+        <target state="translated">Container oppakken</target>
       </trans-unit>
       <trans-unit id="The dumpster module is still busy.">
         <source xml:space="preserve">The dumpster module is still busy.</source>
+        <target state="translated">De containermodule is nog bezig.</target>
       </trans-unit>
       <trans-unit id="Already carrying a container. Set it down first.">
         <source xml:space="preserve">Already carrying a container. Set it down first.</source>
+        <target state="translated">Je vervoert al een container. Zet die eerst neer.</target>
       </trans-unit>
       <trans-unit id="No dumpster or shipping container in range to pick up.">
         <source xml:space="preserve">No dumpster or shipping container in range to pick up.</source>
+        <target state="translated">Geen afvalcontainer of zeecontainer binnen bereik om op te pakken.</target>
       </trans-unit>
       <trans-unit id="You're not authorized to take that container.">
         <source xml:space="preserve">You're not authorized to take that container.</source>
@@ -71868,6 +71891,7 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Pipe network carries multiple fluids ({0}). Output halted — keep each fluid on its own network.">
         <source xml:space="preserve">Pipe network carries multiple fluids (<ph id="0">{0}</ph>). Output halted — keep each fluid on its own network.</source>
+        <target state="translated">Het buizennet bevat meerdere vloeistoffen (<ph id="0">{0}</ph>). Uitvoer gestopt: houd elke vloeistof in een eigen net.</target>
       </trans-unit>
       <trans-unit id="No pipe connected to the {0} output.">
         <source xml:space="preserve">No pipe connected to the <ph id="0">{0}</ph> output.</source>
@@ -72042,9 +72066,11 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Missing {0} — fluid is being relayed through unfiltered.">
         <source xml:space="preserve">Missing <ph id="0">{0}</ph> — fluid is being relayed through unfiltered.</source>
+        <target state="translated"><ph id="0">{0}</ph> ontbreekt: de vloeistof wordt ongefilterd doorgelaten.</target>
       </trans-unit>
       <trans-unit id="Missing {0} — filter stopped, holding the fluid back.">
         <source xml:space="preserve">Missing <ph id="0">{0}</ph> — filter stopped, holding the fluid back.</source>
+        <target state="translated"><ph id="0">{0}</ph> ontbreekt: het filter is gestopt en houdt de vloeistof tegen.</target>
       </trans-unit>
       <trans-unit id="relaying the fluid through unfiltered.">
         <source xml:space="preserve">relaying the fluid through unfiltered.</source>
@@ -73682,6 +73708,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractional composition of the incoming waste, producing mixed Biowaste, Metal Scrap, Construction Scrap and Industrial Waste blocks. A line that received a single material produces that material directly.">
         <source xml:space="preserve">A mechanical sorting system that processes mixed garbage and separates it into primary recycling types. Materials are categorized according to the fractional composition of the incoming waste, producing mixed Biowaste, Metal Scrap, Construction Scrap and Industrial Waste blocks. A line that received a single material produces that material directly.</source>
+        <target state="translated">Een mechanisch sorteersysteem dat gemengd afval verwerkt en scheidt in de belangrijkste soorten voor recycling. Materialen worden ingedeeld naar de samenstelling van het binnenkomende afval. Dat levert blokken gemengd bioafval, metaalschroot, bouwpuin en industrieel afval op. Een lijn die maar één materiaal heeft ontvangen, levert dat materiaal rechtstreeks.</target>
       </trans-unit>
       <trans-unit id="A place to craft and fix up tools. It also recycles salvageable items into mixed garbage, less efficiently than a Recycler.">
         <source xml:space="preserve">A place to craft and fix up tools. It also recycles salvageable items into mixed garbage, less efficiently than a Recycler.</source>
@@ -74053,9 +74080,11 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Set Down Dumpster on Grid">
         <source xml:space="preserve">Set Down Dumpster on Grid</source>
+        <target state="translated">Container op het raster neerzetten</target>
       </trans-unit>
       <trans-unit id="Set Down Dumpster Freely">
         <source xml:space="preserve">Set Down Dumpster Freely</source>
+        <target state="translated">Container vrij neerzetten</target>
       </trans-unit>
       <trans-unit id="Recycled Charcoal Steel">
         <source xml:space="preserve">Recycled Charcoal Steel</source>
@@ -74098,9 +74127,11 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="This recipe produces several kinds of waste, so its garbage always comes out as a mixed block.">
         <source xml:space="preserve">This recipe produces several kinds of waste, so its garbage always comes out as a mixed block.</source>
+        <target state="translated">Dit recept levert meerdere soorten afval op, dus het afval komt er altijd uit als een gemengd blok.</target>
       </trans-unit>
       <trans-unit id="A table that only crafts recipes producing this waste outputs pure blocks, which skip sorting.">
         <source xml:space="preserve">A table that only crafts recipes producing this waste outputs pure blocks, which skip sorting.</source>
+        <target state="translated">Een werkbank waaraan alleen recepten worden gemaakt die dit afval opleveren, levert zuivere blokken. Die hoeven niet gesorteerd te worden.</target>
       </trans-unit>
       <trans-unit id="Click to open its account history.">
         <source xml:space="preserve">Click to open its account history.</source>
@@ -74232,6 +74263,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Sorts a full garbage block every {0} seconds, with no loss.">
         <source xml:space="preserve">Sorts a full garbage block every <ph id="0">{0}</ph> seconds, with no loss.</source>
+        <target state="translated">Sorteert elke <ph id="0">{0}</ph> seconden een vol afvalblok, zonder verlies.</target>
       </trans-unit>
       <trans-unit id="Sorts a full garbage block every {0} seconds. Efficiency {1}: each line recovers that share of its material, the other {2} degrades into its {3}, collected in full along with any already in the input.">
         <source xml:space="preserve">Sorts a full garbage block every <ph id="0">{0}</ph> seconds. Efficiency <ph id="1">{1}</ph>: each line recovers that share of its material, the other <ph id="2">{2}</ph> degrades into its <ph id="3">{3}</ph>, collected in full along with any already in the input.</source>
@@ -75550,9 +75582,11 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="Pending garbage: {0} of a block. Next block: {1}.">
         <source xml:space="preserve">Pending garbage: <ph id="0">{0}</ph> of a block. Next block: <ph id="1">{1}</ph>.</source>
+        <target state="translated">Opgespaard afval: <ph id="0">{0}</ph> van een blok. Volgend blok: <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Mixed because this table produced several kinds of waste. A table that only crafts recipes producing the same waste outputs pure blocks: they skip sorting and its losses, and most of them don't pollute.">
         <source xml:space="preserve">Mixed because this table produced several kinds of waste. A table that only crafts recipes producing the same waste outputs pure blocks: they skip sorting and its losses, and most of them don't pollute.</source>
+        <target state="translated">Gemengd, omdat deze werkbank meerdere soorten afval heeft geproduceerd. Een werkbank waaraan alleen recepten met hetzelfde afval worden gemaakt, levert zuivere blokken: die slaan het sorteren en de verliezen daarvan over, en de meeste vervuilen niet.</target>
       </trans-unit>
       <trans-unit id="{0} is a core part of {1} and cannot be replaced. It can be modified only.">
         <source xml:space="preserve"><ph id="0">{0}</ph> is a core part of <ph id="1">{1}</ph> and cannot be replaced. It can be modified only.</source>
