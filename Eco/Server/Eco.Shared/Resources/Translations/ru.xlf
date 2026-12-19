@@ -26462,11 +26462,11 @@
       </trans-unit>
       <trans-unit id="Vertical" xml:space="preserve">
         <source xml:space="preserve">Vertical</source>
-        <target xml:space="preserve" state="translated">Вертикальный</target>
+        <target xml:space="preserve" state="translated">Вертикально</target>
       </trans-unit>
       <trans-unit id="Horizontal" xml:space="preserve">
         <source xml:space="preserve">Horizontal</source>
-        <target xml:space="preserve" state="translated">Горизонтальный</target>
+        <target xml:space="preserve" state="translated">Горизонтально</target>
       </trans-unit>
       <trans-unit id="You can reset contribution history of this station:" xml:space="preserve">
         <source xml:space="preserve">You can reset contribution history of this station:</source>
@@ -56954,7 +56954,7 @@
       </trans-unit>
       <trans-unit id="Wall Framed Vertical Pattern" xml:space="preserve">
         <source xml:space="preserve">Wall Framed Vertical Pattern</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Вертикальный узор в рамке</target>
+        <target xml:space="preserve" state="translated">Стена в раме Вертикальная</target>
       </trans-unit>
       <trans-unit id="Wall Framed Horizontal Mid" xml:space="preserve">
         <source xml:space="preserve">Wall Framed Horizontal Mid</source>
@@ -77042,10 +77042,12 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="structural">
         <source xml:space="preserve">structural</source>
+        <target state="translated">structural</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Commands for the structural integrity system.">
         <source xml:space="preserve">Commands for the structural integrity system.</source>
+        <target state="translated">Команды чата для системы структурной целостности.</target>
         <note>Help text for chat command /structural</note>
       </trans-unit>
       <trans-unit id="sistatus">
@@ -77174,6 +77176,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Re-measure the structural view map in a radius of chunks around you.">
         <source xml:space="preserve">Re-measure the structural view map in a radius of chunks around you.</source>
+        <target state="translated">Пересчитывает отображение целостности в режиме структуры в указанном радиусе чанков от вас.</target>
         <note>Help text for chat command /bake</note>
       </trans-unit>
       <trans-unit id="simap">
@@ -77182,6 +77185,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Describe the structural view map and chunk cache state around you.">
         <source xml:space="preserve">Describe the structural view map and chunk cache state around you.</source>
+        <target state="translated">Описывает целостность в режиме структуры и статус кеша чанков вокруг вас.</target>
         <note>Help text for chat command /map</note>
       </trans-unit>
       <trans-unit id="stats">
@@ -77363,6 +77367,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural integrity: blocks that must stay connected to the ground, buildings that must hold themselves up, cave-ins and falling objects. Every system is off by default.">
         <source xml:space="preserve">Structural integrity: blocks that must stay connected to the ground, buildings that must hold themselves up, cave-ins and falling objects. Every system is off by default.</source>
+        <target state="translated">Структурная целостность: блоки должны оставаться соединенными с основанием, строения должны сами себя поддерживать, обвалы пещер и падающие без поддержки предметы. Каждая система по умолчанию отключена.</target>
       </trans-unit>
       <trans-unit id="Clears paint in area with radius specified around the player. Max = 50">
         <source xml:space="preserve">Clears paint in area with radius specified around the player. Max = 50</source>
@@ -77474,6 +77479,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="{0} of structural weight piled on it">
         <source xml:space="preserve"><ph id="0">{0}</ph> of structural weight piled on it</source>
+        <target state="translated"><ph id="0">{0}</ph> вес блоков сверху</target>
       </trans-unit>
       <trans-unit id="Loose: piles up {0} blocks high and slides down anything steeper, unless it rests on a rock or masonry ledge or is wedged between two solids. Gives no grip to what is built against it.">
         <source xml:space="preserve">Loose: piles up <ph id="0">{0}</ph> blocks high and slides down anything steeper, unless it rests on a rock or masonry ledge or is wedged between two solids. Gives no grip to what is built against it.</source>
@@ -77924,21 +77930,26 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] world-object support check failed: {0}">
         <source xml:space="preserve">[StructuralIntegrity] world-object support check failed: <ph id="0">{0}</ph></source>
+        <target state="translated">[СтруктурнаяЦелостность] провалена проверка поддержки объектов мира: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] no room for a garbage bag around {0} — {1}x {2} and what follows lost.">
         <source xml:space="preserve">[StructuralIntegrity] no room for a garbage bag around <ph id="0">{0}</ph> — <ph id="1">{1}</ph>x <ph id="2">{2}</ph> and what follows lost.</source>
+        <target state="translated">[СтруктурнаяЦелостность] вокруг нет места для мешков с мусором <ph id="0">{0}</ph> — <ph id="1">{1}</ph>x <ph id="2">{2}</ph> и все следующее утеряно.</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] {0}x {1} doesn't fit an empty garbage bag — lost.">
         <source xml:space="preserve">[StructuralIntegrity] <ph id="0">{0}</ph>x <ph id="1">{1}</ph> doesn't fit an empty garbage bag — lost.</source>
+        <target state="translated">[СтруктурнаяЦелостность] <ph id="0">{0}</ph>x <ph id="1">{1}</ph> не вмещается в пустой мешок мусора - утеряно.</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] bake {0}: {1} constructed">
         <source xml:space="preserve">[StructuralIntegrity] bake <ph id="0">{0}</ph>: <ph id="1">{1}</ph> constructed</source>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] bake {0} failed: {1}">
         <source xml:space="preserve">[StructuralIntegrity] bake <ph id="0">{0}</ph> failed: <ph id="1">{1}</ph></source>
+        <target state="translated">[СтруктурнаяЦелостность] не удалось зафиксировать <ph id="0">{0}</ph> : <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] {0} cells read short waiting — dropped, their readings stand">
         <source xml:space="preserve">[StructuralIntegrity] <ph id="0">{0}</ph> cells read short waiting — dropped, their readings stand</source>
+        <target state="translated">[СтруктурнаяЦелостность] <ph id="0">{0}</ph> показания ячеек при коротком ожидании — сброшены, их показания остаются</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] reach ball cap reached at {0} — remainder re-tests as the collapse cascades">
         <source xml:space="preserve">[StructuralIntegrity] reach ball cap reached at <ph id="0">{0}</ph> — remainder re-tests as the collapse cascades</source>
@@ -78190,11 +78201,13 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural Integrity Effects">
         <source xml:space="preserve">Structural Integrity Effects</source>
+        <target state="translated">Эффекты Структурной Целостности</target>
       </trans-unit>
       <trans-unit id="How much of a structural collapse is shown: cracks, falling blocks and building pieces at once. From Medium up, a collapse comes down layer by layer, each layer cracking until it goes; Low brings it down in a short burst. Unlimited shows everything the server sends.&#10;&#10;Performance impact: Medium">
         <source xml:space="preserve">How much of a structural collapse is shown: cracks, falling blocks and building pieces at once. From Medium up, a collapse comes down layer by layer, each layer cracking until it goes; Low brings it down in a short burst. Unlimited shows everything the server sends.
 
 Performance impact: Medium</source>
+        <target state="translated">Регулирует как много разрушений отображать: трещины, падающие блоки и части зданий за раз. Средний - разрушение слой за слоем, каждый уровень трескается и исчезает; Низкий - обрушение сразу целиком. Безлимитный - показывает все, что сервер показывает. Влияние на производительность: Средняя</target>
       </trans-unit>
       <trans-unit id="Show walking speed">
         <source xml:space="preserve">Show walking speed</source>
@@ -78775,6 +78788,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] bake {0}: {1} cells">
         <source xml:space="preserve">[StructuralIntegrity] bake <ph id="0">{0}</ph>: <ph id="1">{1}</ph> cells</source>
+        <target state="translated">[СтруктурнаяЦелостность] зафиксировать <ph id="0">{0}</ph>: <ph id="1">{1}</ph> ячеек</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] enqueue {0} {1} {2}→{3} (pending={4}){5}">
         <source xml:space="preserve">[StructuralIntegrity] enqueue <ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph>→<ph id="3">{3}</ph> (pending=<ph id="4">{4}</ph>)<ph id="5">{5}</ph></source>
@@ -78805,6 +78819,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] {0} block(s) cracking">
         <source xml:space="preserve">[StructuralIntegrity] <ph id="0">{0}</ph> block(s) cracking</source>
+        <target state="translated">[СтруктурнаяЦелостность] <ph id="0">{0}</ph> блоков трескается</target>
       </trans-unit>
       <trans-unit id="{0} newly placed blocks will be destroyed">
         <source xml:space="preserve"><ph id="0">{0}</ph> newly placed blocks will be destroyed</source>
@@ -79156,12 +79171,14 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Load paths">
         <source xml:space="preserve">Load paths</source>
+        <target state="translated">Показать нагрузки</target>
       </trans-unit>
       <trans-unit id="Vertical and horizontal">
         <source xml:space="preserve">Vertical and horizontal</source>
       </trans-unit>
       <trans-unit id="Integrity numbers">
         <source xml:space="preserve">Integrity numbers</source>
+        <target state="translated">Показать в числах</target>
       </trans-unit>
       <trans-unit id="Collapse warnings">
         <source xml:space="preserve">Collapse warnings</source>
@@ -79231,6 +79248,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] active ({0}{1}, seconds before collapse: disconnected {2}, constructed {3}, natural {4}; blocks break: disconnected {5}, constructed {6}; SecondsBetweenCollapseLayers={7}, MaxBlocksPerCheck={8}, TickMs={9}).">
         <source xml:space="preserve">[StructuralIntegrity] active (<ph id="0">{0}</ph><ph id="1">{1}</ph>, seconds before collapse: disconnected <ph id="2">{2}</ph>, constructed <ph id="3">{3}</ph>, natural <ph id="4">{4}</ph>; blocks break: disconnected <ph id="5">{5}</ph>, constructed <ph id="6">{6}</ph>; SecondsBetweenCollapseLayers=<ph id="7">{7}</ph>, MaxBlocksPerCheck=<ph id="8">{8}</ph>, TickMs=<ph id="9">{9}</ph>).</source>
+        <target state="translated">[СтруктурнаяЦелостность] активно (<ph id="0">{0}</ph><ph id="1">{1}</ph>, секунд до обрушения: без опоры <ph id="2">{2}</ph>, построено <ph id="3">{3}</ph>, природных <ph id="4">{4}</ph>; блоков сломано: без опоры <ph id="5">{5}</ph>, построено <ph id="6">{6}</ph>; SecondsBetweenCollapseLayers=<ph id="7">{7}</ph>, MaxBlocksPerCheck=<ph id="8">{8}</ph>, TickMs=<ph id="9">{9}</ph>).</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] previewing a change failed: {0}">
         <source xml:space="preserve">[StructuralIntegrity] previewing a change failed: <ph id="0">{0}</ph></source>
@@ -79240,6 +79258,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Write what every construction in a cube around you carries to Logs/StructuralDump.csv, to study a building.">
         <source xml:space="preserve">Write what every construction in a cube around you carries to Logs/StructuralDump.csv, to study a building.</source>
+        <target state="translated">Всё, что несут на себе постройки в кубе вокруг вас, будет записано в файл Logs/StructuralDump.csv, для изучения построек.</target>
       </trans-unit>
       <trans-unit id="Build the reference buildings in front of you (toward +x and +z) on a stone pad, each with the best materials of the tier (1 to 5): every material at its limits (Limits), and the shapes those materials hold. Nothing that should fall and no area with the rules off, so anything falling is a bug. Filter by group or name; #number builds that one whatever it does, the cases one past the limit included.">
         <source xml:space="preserve">Build the reference buildings in front of you (toward +x and +z) on a stone pad, each with the best materials of the tier (1 to 5): every material at its limits (Limits), and the shapes those materials hold. Nothing that should fall and no area with the rules off, so anything falling is a bug. Filter by group or name; #number builds that one whatever it does, the cases one past the limit included.</source>
@@ -79252,6 +79271,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] no rules set on this world: Informational preset applied.">
         <source xml:space="preserve">[StructuralIntegrity] no rules set on this world: Informational preset applied.</source>
+        <target state="translated">[СтруктурнаяЦелостность] в этом мире не установлены правила: Применён набор информационных настроек.</target>
       </trans-unit>
       <trans-unit id="Does not rest on the {0} under it, which would not hold: its weight goes by the {1} beside it.">
         <source xml:space="preserve">Does not rest on the <ph id="0">{0}</ph> under it, which would not hold: its weight goes by the <ph id="1">{1}</ph> beside it.</source>
@@ -79342,6 +79362,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Structural integrity">
         <source xml:space="preserve">Structural integrity</source>
+        <target state="translated">Структурная целостность</target>
       </trans-unit>
       <trans-unit id="Vertical load">
         <source xml:space="preserve">Vertical load</source>
@@ -79543,6 +79564,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} rests on this block and would fall. Pick it up first, or allow it in your gameplay settings.">
         <source xml:space="preserve"><ph id="0">{0}</ph> rests on this block and would fall. Pick it up first, or allow it in your gameplay settings.</source>
+        <target state="translated"><ph id="0">{0}</ph> находится на этом блоке и упадёт. Сперва поднимите объект, или измените общие настройки игры.</target>
       </trans-unit>
       <trans-unit id="Set the percent of a destroyed atmosphere.">
         <source xml:space="preserve">Set the percent of a destroyed atmosphere.</source>
@@ -79564,9 +79586,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Allow removing blocks that hold an object">
         <source xml:space="preserve">Allow removing blocks that hold an object</source>
+        <target state="translated">Разрешить поднимать блоки, поддерживающие объекты</target>
       </trans-unit>
       <trans-unit id="Blocks holding up a chest, a table or any other object can be removed; the object then falls into a garbage bag. When off, removing such a block is refused.">
         <source xml:space="preserve">Blocks holding up a chest, a table or any other object can be removed; the object then falls into a garbage bag. When off, removing such a block is refused.</source>
+        <target state="translated">Блоки, поддерживающие сундук или стол, или другой объект мира, могут быть подняты; прикрепленные объекты упадут и станут мусором. При выключении этой опции, поднимать блоки нельзя.</target>
       </trans-unit>
       <trans-unit id="Build Fill&#10;">
         <source xml:space="preserve">Build Fill
@@ -79580,12 +79604,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Structural Integrity Preset:">
         <source xml:space="preserve">Structural Integrity Preset:</source>
+        <target state="translated">Набор настроек Целостности структур:</target>
       </trans-unit>
       <trans-unit id="Structural Integrity Preset">
         <source xml:space="preserve">Structural Integrity Preset</source>
+        <target state="translated">Набор настроек Целостности структур</target>
       </trans-unit>
       <trans-unit id="How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.">
         <source xml:space="preserve">How strict structural integrity is: Informational only shows how buildings hold, Disabling makes the ones that do not hold stop working, Breaking and Hardcore make them fall. Writes its rules into World.eco.</source>
+        <target state="translated">Насколько строгая структурная целостность: в режиме «Информационный» показано, как держатся здания, в режиме «Отключение» те, что превышают лимиты поддержки, перестают работать, в режимах «Разрушение» и «Хардкор» они рушатся. Записывает свои правила в World.eco.</target>
       </trans-unit>
       <trans-unit id="Dig / Take / Deconstruct">
         <source xml:space="preserve">Dig / Take / Deconstruct</source>
