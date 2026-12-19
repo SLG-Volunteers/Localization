@@ -1794,7 +1794,7 @@
       </trans-unit>
       <trans-unit id="Workbench" xml:space="preserve">
         <source xml:space="preserve">Workbench</source>
-        <target xml:space="preserve" state="translated">Рабочий стол</target>
+        <target xml:space="preserve" state="translated">Верстак</target>
       </trans-unit>
       <trans-unit id="Advanced Baking" xml:space="preserve">
         <source xml:space="preserve">Advanced Baking</source>
@@ -16820,7 +16820,7 @@
       </trans-unit>
       <trans-unit id="Has None" xml:space="preserve">
         <source xml:space="preserve">Has None</source>
-        <target xml:space="preserve" state="translated">Не иметь</target>
+        <target xml:space="preserve" state="translated">Не имеет</target>
       </trans-unit>
       <trans-unit id="Destroy" xml:space="preserve">
         <source xml:space="preserve">Destroy</source>
@@ -19807,7 +19807,7 @@
       </trans-unit>
       <trans-unit id="Crafting Table" xml:space="preserve">
         <source xml:space="preserve">Crafting Table</source>
-        <target xml:space="preserve" state="translated">Верстак</target>
+        <target xml:space="preserve" state="translated">Верстаки</target>
       </trans-unit>
       <trans-unit id="{0} is active." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> is active.</source>
@@ -32524,7 +32524,7 @@
       </trans-unit>
       <trans-unit id="The server crashed with error '{0}' and you can't play. Check logs in 'Eco_Data\\Server\\Logs' for more information." xml:space="preserve">
         <source xml:space="preserve">The server crashed with error '<ph id="0">{0}</ph>' and you can't play. Check logs in 'Eco_Data\\Server\\Logs' for more information.</source>
-        <target xml:space="preserve" state="translated">Сбой сервера, вы не можете продолжить играть, ошибка '<ph id="0">{0}</ph>'. Проверьте журнал в 'Eco_Data\\Server\\Logs'для получения более подробной информации.</target>
+        <target xml:space="preserve" state="translated">Сбой сервера, вы не можете продолжить играть, ошибка '<ph id="0">{0}</ph>'. Проверьте записи логов в 'Eco_Data\\Server\\Logs'для получения более подробной информации.</target>
       </trans-unit>
       <trans-unit id="Failed to start the server. Exception was {0}" xml:space="preserve">
         <source xml:space="preserve">Failed to start the server. Exception was <ph id="0">{0}</ph></source>
@@ -35100,7 +35100,7 @@
       </trans-unit>
       <trans-unit id="Randomize Seed" xml:space="preserve">
         <source xml:space="preserve">Randomize Seed</source>
-        <target xml:space="preserve" state="translated">Произвольный Сид</target>
+        <target xml:space="preserve" state="translated">Случайное Семя Мира</target>
       </trans-unit>
       <trans-unit id="Documentation: " xml:space="preserve">
         <source xml:space="preserve">Documentation: </source>
@@ -49770,7 +49770,7 @@
       </trans-unit>
       <trans-unit id="Current Facetracking status:" xml:space="preserve">
         <source xml:space="preserve">Current Facetracking status:</source>
-        <target xml:space="preserve" state="translated">Статус ораспознования лица:</target>
+        <target xml:space="preserve" state="translated">Статус распознования лица:</target>
       </trans-unit>
       <trans-unit id="Culture Wars" xml:space="preserve">
         <source xml:space="preserve">Culture Wars</source>
@@ -53965,7 +53965,7 @@
       </trans-unit>
       <trans-unit id="Enable to have avatar look directly at the camera" xml:space="preserve">
         <source xml:space="preserve">Enable to have avatar look directly at the camera</source>
-        <target xml:space="preserve" state="needs-translation">Включите, чтобы аватар смотрел прямо в камеру</target>
+        <target xml:space="preserve" state="translated">Нажмите, чтобы аватар смотрел прямо в камеру</target>
       </trans-unit>
       <trans-unit id="Expressions" xml:space="preserve">
         <source xml:space="preserve">Expressions</source>
@@ -53977,7 +53977,7 @@
       </trans-unit>
       <trans-unit id="Randomize" xml:space="preserve">
         <source xml:space="preserve">Randomize</source>
-        <target xml:space="preserve" state="translated">Случайный выбор</target>
+        <target xml:space="preserve" state="translated">Случайный</target>
       </trans-unit>
       <trans-unit id="Randomize your avatar's appearance" xml:space="preserve">
         <source xml:space="preserve">Randomize your avatar's appearance</source>
@@ -56938,7 +56938,7 @@
       </trans-unit>
       <trans-unit id="Wall Framed Corner Bottom" xml:space="preserve">
         <source xml:space="preserve">Wall Framed Corner Bottom</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Настенная рама, угловая, нижняя</target>
+        <target xml:space="preserve" state="translated">Низ Угловой стены с рамой</target>
       </trans-unit>
       <trans-unit id="Wall Framed Corner Top" xml:space="preserve">
         <source xml:space="preserve">Wall Framed Corner Top</source>
@@ -56982,7 +56982,7 @@
       </trans-unit>
       <trans-unit id="Wall Framed Top And Bottom" xml:space="preserve">
         <source xml:space="preserve">Wall Framed Top And Bottom</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Верх и низ в рамке</target>
+        <target xml:space="preserve" state="translated">Стена с рамой по верху и низу</target>
       </trans-unit>
       <trans-unit id="Wall Framed With Panel" xml:space="preserve">
         <source xml:space="preserve">Wall Framed With Panel</source>
@@ -56998,7 +56998,7 @@
       </trans-unit>
       <trans-unit id="Wall X Framed Top And Bottom" xml:space="preserve">
         <source xml:space="preserve">Wall X Framed Top And Bottom</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Стена X с рамкой сверху и снизу</target>
+        <target xml:space="preserve" state="translated">Стена X с рамкой сверху и снизу</target>
       </trans-unit>
       <trans-unit id="Wall X Framed Top With Panel" xml:space="preserve">
         <source xml:space="preserve">Wall X Framed Top With Panel</source>
@@ -57018,7 +57018,7 @@
       </trans-unit>
       <trans-unit id="Wall T Framed Top And Bottom" xml:space="preserve">
         <source xml:space="preserve">Wall T Framed Top And Bottom</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Настенная рама сверху и снизу</target>
+        <target xml:space="preserve" state="translated">Т-стена с рамой сверху и снизу</target>
       </trans-unit>
       <trans-unit id="Wall T Framed Top With Panel" xml:space="preserve">
         <source xml:space="preserve">Wall T Framed Top With Panel</source>
@@ -57050,7 +57050,7 @@
       </trans-unit>
       <trans-unit id="Wall Corner Framed Top And Bottom" xml:space="preserve">
         <source xml:space="preserve">Wall Corner Framed Top And Bottom</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Угловая рама сверху и снизу</target>
+        <target xml:space="preserve" state="translated">Угол стены с рамкой сверху и снизу</target>
       </trans-unit>
       <trans-unit id="Wall Corner Framed Top With Panel" xml:space="preserve">
         <source xml:space="preserve">Wall Corner Framed Top With Panel</source>
@@ -67332,8 +67332,8 @@ Guide</source>
       <trans-unit id="Can't start single player.&#10;Hosting a single player Eco server requires a 64-bit system, and you are currently running 32-bits." xml:space="preserve">
         <source xml:space="preserve">Can't start single player.
 Hosting a single player Eco server requires a 64-bit system, and you are currently running 32-bits.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Не удается запустить одиночную игру.
-Для хостинга одиночного сервера Eco требуется 64-битная система, а у тебя сейчас 32-битная.</target>
+        <target xml:space="preserve" state="translated">Не удается запустить одиночную игру.
+Для запуска одиночного сервера Eco требуется 64-битная система, а у вас сейчас 32-битная.</target>
       </trans-unit>
       <trans-unit id="Calibrating {0}.&#13;&#10;Please move your face left/right, open/close mouth, open/close eyes, smile and make a sad face to calibrate" xml:space="preserve" translate="no">
         <source xml:space="preserve">Calibrating <ph id="0">{0}</ph>.
@@ -67860,7 +67860,7 @@ Force Save All Stats:
       <trans-unit id="The server crashed with error:&#10;{0}" xml:space="preserve">
         <source xml:space="preserve">The server crashed with error:
 <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Сервер вылетел с ошибкой:
+        <target xml:space="preserve" state="translated">Сервер вылетел с ошибкой:
 <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Failed to open server GUI. You can run with -nogui to hide this warning. The exception encountered was:&#10;{0}" xml:space="preserve">
@@ -68503,13 +68503,13 @@ Set your avatar portrait here.
 This is how you will appear for other players on the map and various UIs.
 
 You can set the angle and expression of your avatar, as well as choose from various borders and their colors.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Улыбнись!
+        <target xml:space="preserve" state="translated">Улыбнитесь!
 
-Установи здесь портрет своего аватара.
+Здесь вы можете установить портрет своего персонажа.
 
-Именно так ты будешь выглядеть для других игроков на карте и в различных интерфейсах.
+Именно так вы будете выглядеть для других игроков на карте и в различных интерфейсах.
 
-Ты можешь настроить угол наклона и выражение лица своего аватара, а также выбрать из множества рамок и их цветов.</target>
+Вы можете настроить поворот головы и выражение лица своего персонажа, а также выбрать из множества рамок и их цветов.</target>
       </trans-unit>
       <trans-unit id="Edit&#10;" xml:space="preserve">
         <source xml:space="preserve">Edit
@@ -75919,6 +75919,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Loading assets...">
         <source xml:space="preserve">Loading assets...</source>
+        <target state="translated">Загрузка ресурсов...</target>
       </trans-unit>
       <trans-unit id="Smite {0} blocks">
         <source xml:space="preserve">Smite <ph id="0">{0}</ph> blocks</source>
@@ -76838,6 +76839,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="  none">
         <source xml:space="preserve">  none</source>
+        <target state="translated">нет</target>
       </trans-unit>
       <trans-unit id="Subscribed on mod.io as well.">
         <source xml:space="preserve">Subscribed on mod.io as well.</source>
@@ -77271,6 +77273,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Constructed blocks past their horizontal support, or carrying more than they support, break.">
         <source xml:space="preserve">Constructed blocks past their horizontal support, or carrying more than they support, break.</source>
+        <target state="translated">Будут разрушены блоки, превысившие свой предел поддержки по горизонтали, или несущие на себе больше предела поддержки.</target>
       </trans-unit>
       <trans-unit id="How long a constructed block a player left without support cracks before breaking: nothing holds it to the ground any more, or it sticks out past its horizontal support. Putting a support back in time saves it. Blocks pulled down by another collapse do not wait. 0: it breaks at once.">
         <source xml:space="preserve">How long a constructed block a player left without support cracks before breaking: nothing holds it to the ground any more, or it sticks out past its horizontal support. Putting a support back in time saves it. Blocks pulled down by another collapse do not wait. 0: it breaks at once.</source>
@@ -77289,12 +77292,14 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Horizontal Support Multiplier">
         <source xml:space="preserve">Horizontal Support Multiplier</source>
+        <target state="translated">Коэффициент Горизонтальной Поддержки</target>
       </trans-unit>
       <trans-unit id="Multiplies how much weight every constructed block can carry. 2: towers twice as tall.">
         <source xml:space="preserve">Multiplies how much weight every constructed block can carry. 2: towers twice as tall.</source>
       </trans-unit>
       <trans-unit id="Supported Weight Multiplier">
         <source xml:space="preserve">Supported Weight Multiplier</source>
+        <target state="translated">Коэффициент Допустимого Веса</target>
       </trans-unit>
       <trans-unit id="Cave ceilings and overhangs too wide for their rock cave in, and loose ground steeper than its slope slides down.">
         <source xml:space="preserve">Cave ceilings and overhangs too wide for their rock cave in, and loose ground steeper than its slope slides down.</source>
@@ -77478,6 +77483,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Horizontal support">
         <source xml:space="preserve">Horizontal support</source>
+        <target state="translated">Поддержка по горизонтали</target>
       </trans-unit>
       <trans-unit id="Structural Weight">
         <source xml:space="preserve">Structural Weight</source>
@@ -77485,6 +77491,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Supported weight">
         <source xml:space="preserve">Supported weight</source>
+        <target state="translated">Допустимый вес</target>
       </trans-unit>
       <trans-unit id="none, it must rest on what holds it">
         <source xml:space="preserve">none, it must rest on what holds it</source>
@@ -78652,12 +78659,14 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} overlays">
         <source xml:space="preserve"><ph id="0">{0}</ph> overlays</source>
+        <target state="translated"><ph id="0">{0}</ph> наложения</target>
       </trans-unit>
       <trans-unit id="No overlay settings for what you hold">
         <source xml:space="preserve">No overlay settings for what you hold</source>
       </trans-unit>
       <trans-unit id="Overlays">
         <source xml:space="preserve">Overlays</source>
+        <target state="translated">Наложения</target>
       </trans-unit>
       <trans-unit id="Anything">
         <source xml:space="preserve">Anything</source>
@@ -79156,9 +79165,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Collapse warnings">
         <source xml:space="preserve">Collapse warnings</source>
+        <target state="translated">Уведомления о разрушении</target>
       </trans-unit>
       <trans-unit id="Message and overlay">
         <source xml:space="preserve">Message and overlay</source>
+        <target state="translated">Сообщение и наложение</target>
       </trans-unit>
       <trans-unit id="Cracking block signs">
         <source xml:space="preserve">Cracking block signs</source>
@@ -79256,12 +79267,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0}. Falls in {1}.">
         <source xml:space="preserve"><ph id="0">{0}</ph>. Falls in <ph id="1">{1}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph>. Упадёт через <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} sides">
         <source xml:space="preserve"><ph id="0">{0}</ph> sides</source>
+        <target state="translated"><ph id="0">{0}</ph> сторон</target>
       </trans-unit>
       <trans-unit id="Holds nothing through its {0}">
         <source xml:space="preserve">Holds nothing through its <ph id="0">{0}</ph></source>
+        <target state="translated">Не даёт поддержки с <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0}: {1} / {2} = {3}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> / <ph id="2">{2}</ph> = <ph id="3">{3}</ph></source>
@@ -79290,6 +79304,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Broken: too much weight">
         <source xml:space="preserve">Broken: too much weight</source>
+        <target state="translated">Разрушение: слишком большой вес</target>
       </trans-unit>
       <trans-unit id="Broken: too much rock on it">
         <source xml:space="preserve">Broken: too much rock on it</source>
@@ -79305,6 +79320,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Own weight">
         <source xml:space="preserve">Own weight</source>
+        <target state="translated">Собственный вес</target>
       </trans-unit>
       <trans-unit id="floats in water">
         <source xml:space="preserve">floats in water</source>
@@ -79315,9 +79331,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="top">
         <source xml:space="preserve">top</source>
+        <target state="translated">верх</target>
       </trans-unit>
       <trans-unit id="bottom">
         <source xml:space="preserve">bottom</source>
+        <target state="translated">низ</target>
       </trans-unit>
       <trans-unit id="one side">
         <source xml:space="preserve">one side</source>
@@ -79327,10 +79345,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Vertical load">
         <source xml:space="preserve">Vertical load</source>
-        <target state="translated">Вертикальная нагрузка</target>
+        <target state="translated">Несущая способность</target>
       </trans-unit>
       <trans-unit id="Horizontal load">
         <source xml:space="preserve">Horizontal load</source>
+        <target state="translated">Горизонтальная нагрузка</target>
       </trans-unit>
       <trans-unit id="Weight on it">
         <source xml:space="preserve">Weight on it</source>
@@ -79493,6 +79512,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Can't replace a block within another world object.">
         <source xml:space="preserve">Can't replace a block within another world object.</source>
+        <target state="translated">Нельзя разместить блок в пределах другого мирового объекта.</target>
       </trans-unit>
       <trans-unit id="The carried material is missing.">
         <source xml:space="preserve">The carried material is missing.</source>
