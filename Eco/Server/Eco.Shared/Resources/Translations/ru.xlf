@@ -65695,7 +65695,7 @@
       </trans-unit>
       <trans-unit id="Makes animals always choose to attack" xml:space="preserve">
         <source xml:space="preserve">Makes animals always choose to attack</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Заставляет животных всегда выбирать атаку</target>
+        <target xml:space="preserve" state="translated">Животные всегда будут атаковать</target>
       </trans-unit>
       <trans-unit id="Enables debug on the nearest animal, or disables it if already enabled. Destroys other animals and doesnt camera follow. Pauses behavior." xml:space="preserve">
         <source xml:space="preserve">Enables debug on the nearest animal, or disables it if already enabled. Destroys other animals and doesnt camera follow. Pauses behavior.</source>
@@ -76870,9 +76870,11 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Don't Warn When Dropping Garbage on Multiple Blocks">
         <source xml:space="preserve">Don't Warn When Dropping Garbage on Multiple Blocks</source>
+        <target state="translated">Не Предупреждать о Создаваемых Блоках при Выбрасывании Мусора</target>
       </trans-unit>
       <trans-unit id="When checked, will skip the confirmation when a dropped item fills several blocks with garbage bags.">
         <source xml:space="preserve">When checked, will skip the confirmation when a dropped item fills several blocks with garbage bags.</source>
+        <target state="translated">Установите галочку, чтобы пропускать подтверждающее сообщение, о создании несколько боков мусорных мешков при выбрасывании мусора.</target>
       </trans-unit>
       <trans-unit id="Search items...">
         <source xml:space="preserve">Search items...</source>
@@ -76900,6 +76902,7 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Skip warning when dropping garbage on multiple blocks">
         <source xml:space="preserve">Skip warning when dropping garbage on multiple blocks</source>
+        <target state="translated">Не показывать предупреждение, когда выбрасываемый мусор заполняет несколько блоков</target>
       </trans-unit>
       <trans-unit id="Filter Storage Types">
         <source xml:space="preserve">Filter Storage Types</source>
@@ -77001,6 +77004,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Structural Integrity">
         <source xml:space="preserve">Structural Integrity</source>
+        <target state="translated">Структурная целостность</target>
       </trans-unit>
       <trans-unit id="Procedural">
         <source xml:space="preserve">Procedural</source>
@@ -78184,9 +78188,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Show walking speed">
         <source xml:space="preserve">Show walking speed</source>
+        <target state="translated">Отображать скорость перемещения пешком</target>
       </trans-unit>
       <trans-unit id="Shows your current max speed on foot at the bottom right of the screen, with a breakdown of what speeds you up or slows you down. The driving speed is always shown.">
         <source xml:space="preserve">Shows your current max speed on foot at the bottom right of the screen, with a breakdown of what speeds you up or slows you down. The driving speed is always shown.</source>
+        <target state="translated">Отображает вашу максимальную скорость пешком справа внизу экрана, с пометкой, что вас ускоряет или замедляет. Скорость транспорта отображается всегда.</target>
       </trans-unit>
       <trans-unit id="Hook Away/Closer">
         <source xml:space="preserve">Hook Away/Closer</source>
@@ -78248,6 +78254,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Tool Mode (Digging, Crane, Fishing)">
         <source xml:space="preserve">Tool Mode (Digging, Crane, Fishing)</source>
+        <target state="translated">Рабочий режим техники (Копание, Кран, Рыбалка)</target>
       </trans-unit>
       <trans-unit id="Control Scheme / Secondary (Simple/Advanced, Plow Width, Dump)">
         <source xml:space="preserve">Control Scheme / Secondary (Simple/Advanced, Plow Width, Dump)</source>
@@ -78281,12 +78288,14 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Overlay Settings (Hold)">
         <source xml:space="preserve">Overlay Settings (Hold)</source>
+        <target state="translated">Настройки отображения (Удерживайте)</target>
       </trans-unit>
       <trans-unit id="Vehicle Special Action (Flip Bucket, Crane Target Camera, Barge Ramps)">
         <source xml:space="preserve">Vehicle Special Action (Flip Bucket, Crane Target Camera, Barge Ramps)</source>
       </trans-unit>
       <trans-unit id="Overlay Settings">
         <source xml:space="preserve">Overlay Settings</source>
+        <target state="translated">Настройки отображения</target>
       </trans-unit>
       <trans-unit id="Vehicle Special Action">
         <source xml:space="preserve">Vehicle Special Action</source>
@@ -78629,9 +78638,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="With a pipe in hand">
         <source xml:space="preserve">With a pipe in hand</source>
+        <target state="translated">С трубами в руке</target>
       </trans-unit>
       <trans-unit id="Always">
         <source xml:space="preserve">Always</source>
+        <target state="translated">Всегда</target>
       </trans-unit>
       <trans-unit id="No overlay settings for the {0} here">
         <source xml:space="preserve">No overlay settings for the <ph id="0">{0}</ph> here</source>
@@ -79148,6 +79159,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Cracking block signs">
         <source xml:space="preserve">Cracking block signs</source>
+        <target state="translated">Показать трещины</target>
       </trans-unit>
       <trans-unit id="Deconstruct {0}">
         <source xml:space="preserve">Deconstruct <ph id="0">{0}</ph></source>
