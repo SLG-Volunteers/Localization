@@ -51064,7 +51064,7 @@
       </trans-unit>
       <trans-unit id="Picking this up will unclaim {0} {1}." xml:space="preserve">
         <source xml:space="preserve">Picking this up will unclaim <ph id="0">{0}</ph> <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="translated">Освободиться <ph id="0">{0}</ph> <ph id="1">{1}</ph>, если поднять.</target>
+        <target xml:space="preserve" state="translated">При поднятии вы освободите <ph id="0">{0}</ph> <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="plots" xml:space="preserve">
         <source xml:space="preserve">plots</source>
@@ -64072,7 +64072,7 @@
       </trans-unit>
       <trans-unit id="Choose" xml:space="preserve">
         <source xml:space="preserve">Choose</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Выбери</target>
+        <target xml:space="preserve" state="translated">Выберите</target>
       </trans-unit>
       <trans-unit id="Can't place there, blocked by terrain." xml:space="preserve">
         <source xml:space="preserve">Can't place there, blocked by terrain.</source>
@@ -64084,7 +64084,7 @@
       </trans-unit>
       <trans-unit id="Select deconstruction zone" xml:space="preserve">
         <source xml:space="preserve">Select deconstruction zone</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Выбери зону деконструкции</target>
+        <target xml:space="preserve" state="translated">Выберите зону деконструкции</target>
       </trans-unit>
       <trans-unit id="Rotate" xml:space="preserve">
         <source xml:space="preserve">Rotate</source>
@@ -77337,6 +77337,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Block changes processed per tick. More wait for the next tick, so a huge edit (an explosion, a large paste) never freezes the server, at the cost of collapses spreading over a few ticks.">
         <source xml:space="preserve">Block changes processed per tick. More wait for the next tick, so a huge edit (an explosion, a large paste) never freezes the server, at the cost of collapses spreading over a few ticks.</source>
+        <target state="translated">Изменения в просчете блоков рассчитывается каждый серверный такт. Большая часть ждет до следующего такта, чтобы крупные изменения (взрыв, установка чертежа) не вызывало задержки у сервера, ценой становится распределение просчета обрушения на несколько временных отрезков.</target>
       </trans-unit>
       <trans-unit id="Max Block Changes Per Tick">
         <source xml:space="preserve">Max Block Changes Per Tick</source>
@@ -78382,6 +78383,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Wooden Crate">
         <source xml:space="preserve">Wooden Crate</source>
+        <target state="translated">Деревянный ящик</target>
       </trans-unit>
       <trans-unit id="Settlement Wall Flag">
         <source xml:space="preserve">Settlement Wall Flag</source>
@@ -78672,7 +78674,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} overlays">
         <source xml:space="preserve"><ph id="0">{0}</ph> overlays</source>
-        <target state="translated"><ph id="0">{0}</ph> наложения</target>
+        <target state="translated"><ph id="0">{0}</ph>: наложения</target>
       </trans-unit>
       <trans-unit id="No overlay settings for what you hold">
         <source xml:space="preserve">No overlay settings for what you hold</source>
@@ -78801,9 +78803,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Your structure at {0} in {1} no longer holds: {2}. Fix the red blocks in the hammer view to save it.">
         <source xml:space="preserve">Your structure at <ph id="0">{0}</ph> in <ph id="1">{1}</ph> no longer holds: <ph id="2">{2}</ph>. Fix the red blocks in the hammer view to save it.</source>
+        <target state="translated">Ваше строение в координатах <ph id="0">{0}</ph>, владение: <ph id="1">{1}</ph> утратило свою несущую способность: <ph id="2">{2}</ph>. Используйте режимы молотка для исправления блоков, отмеченных красным, чтобы сохранить постройку.</target>
       </trans-unit>
       <trans-unit id="it collapses in {0}">
         <source xml:space="preserve">it collapses in <ph id="0">{0}</ph></source>
+        <target state="translated">оно разрушиться через <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} h">
         <source xml:space="preserve"><ph id="0">{0}</ph> h</source>
