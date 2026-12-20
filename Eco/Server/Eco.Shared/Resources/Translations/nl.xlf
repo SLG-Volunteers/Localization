@@ -105,7 +105,7 @@
       </trans-unit>
       <trans-unit id="No items marked for trade." xml:space="preserve">
         <source xml:space="preserve">No items marked for trade.</source>
-        <target xml:space="preserve" state="translated">Geen artikelen gemarkeerd om te verhandelen.</target>
+        <target xml:space="preserve" state="translated">Geen voorwerpen gemarkeerd om te verhandelen.</target>
       </trans-unit>
       <trans-unit id="Trade failed: {0} doesn't want any more {1}." xml:space="preserve">
         <source xml:space="preserve">Trade failed: <ph id="0">{0}</ph> doesn't want any more <ph id="1">{1}</ph>.</source>
@@ -117,7 +117,7 @@
       </trans-unit>
       <trans-unit id="The owner {0} doesn't have enough currency to cover this trade." xml:space="preserve">
         <source xml:space="preserve">The owner <ph id="0">{0}</ph> doesn't have enough currency to cover this trade.</source>
-        <target xml:space="preserve" state="translated">De eigenaar <ph id="0">{0}</ph> heeft niet genoeg geld voor deze ruil.</target>
+        <target xml:space="preserve" state="translated">De eigenaar <ph id="0">{0}</ph> heeft niet genoeg valuta voor deze transactie.</target>
       </trans-unit>
       <trans-unit id="{0} is now sold out of {1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> is now sold out of <ph id="1">{1}</ph></source>
@@ -3787,7 +3787,7 @@
       </trans-unit>
       <trans-unit id="A container you can store items in." xml:space="preserve">
         <source xml:space="preserve">A container you can store items in.</source>
-        <target xml:space="preserve" state="translated">Een container waarin u artikelen kunt opslaan.</target>
+        <target xml:space="preserve" state="translated">Een container waarin je voorwerpen kunt opslaan.</target>
       </trans-unit>
       <trans-unit id="Allows the selling and trading of items." xml:space="preserve">
         <source xml:space="preserve">Allows the selling and trading of items.</source>
@@ -6650,7 +6650,7 @@
       </trans-unit>
       <trans-unit id="Cannot trade: Desk is not in a valid state. Check the Status tab for more details." xml:space="preserve">
         <source xml:space="preserve">Cannot trade: Desk is not in a valid state. Check the Status tab for more details.</source>
-        <target xml:space="preserve" state="translated">Handelen niet mogelijk: de balie is niet in een geldige staat. Kijk op het tabblad Status voor meer details.</target>
+        <target xml:space="preserve" state="translated">Kan niet handelen: het bureau is niet in een geldige toestand. Kijk op het tabblad Status voor meer details.</target>
       </trans-unit>
       <trans-unit id="Need to give your currency a backing item before you can craft it." xml:space="preserve">
         <source xml:space="preserve">Need to give your currency a backing item before you can craft it.</source>
@@ -8289,7 +8289,7 @@
       </trans-unit>
       <trans-unit id="Calorie Value" xml:space="preserve">
         <source xml:space="preserve">Calorie Value</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Caloriegehalte</target>
+        <target xml:space="preserve" state="translated">Caloriewaarde</target>
       </trans-unit>
       <trans-unit id="Resource Item Type" xml:space="preserve">
         <source xml:space="preserve">Resource Item Type</source>
@@ -11459,11 +11459,11 @@
       </trans-unit>
       <trans-unit id="Since you last logged in {0} ago, you lost {1} calories" xml:space="preserve">
         <source xml:space="preserve">Since you last logged in <ph id="0">{0}</ph> ago, you lost <ph id="1">{1}</ph> calories</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt</target>
+        <target xml:space="preserve" state="translated">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt</target>
       </trans-unit>
       <trans-unit id="Since you last logged in {0} ago, you lost {1} calories and gained {2} XP" xml:space="preserve">
         <source xml:space="preserve">Since you last logged in <ph id="0">{0}</ph> ago, you lost <ph id="1">{1}</ph> calories and gained <ph id="2">{2}</ph> XP</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt en heb je <ph id="2">{2}</ph> XP verdiend</target>
+        <target xml:space="preserve" state="translated">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt en heb je <ph id="2">{2}</ph> XP verdiend</target>
       </trans-unit>
       <trans-unit id="{0:n0} objects" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0:n0}</ph> objects</source>
@@ -14266,7 +14266,7 @@
       </trans-unit>
       <trans-unit id="Spends calories" xml:space="preserve">
         <source xml:space="preserve">Spends calories</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verbrandt calorieën</target>
+        <target xml:space="preserve" state="translated">Verbruikt calorieën</target>
         <note from="developer">Help text for chat command /work</note>
       </trans-unit>
       <trans-unit id="useCalories" translate="no">
@@ -24060,7 +24060,7 @@
       </trans-unit>
       <trans-unit id="Farmers specialize in all aspects of agriculture. The crops they produce are a primary source of the calories needed to perform work." xml:space="preserve">
         <source xml:space="preserve">Farmers specialize in all aspects of agriculture. The crops they produce are a primary source of the calories needed to perform work.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Boeren zijn gespecialiseerd in alle aspecten van de landbouw. De gewassen die ze verbouwen, vormen een primaire bron van de calorieën die nodig zijn om te kunnen werken.</target>
+        <target xml:space="preserve" state="translated">Boeren zijn gespecialiseerd in alle aspecten van de landbouw. De gewassen die ze verbouwen zijn de belangrijkste bron van de calorieën die je nodig hebt om te werken.</target>
       </trans-unit>
       <trans-unit id="Engineers use the materials created by other professions to create cutting edge technology that paves the way for technological advancement." xml:space="preserve">
         <source xml:space="preserve">Engineers use the materials created by other professions to create cutting edge technology that paves the way for technological advancement.</source>
@@ -29173,7 +29173,7 @@
       </trans-unit>
       <trans-unit id="A list of residents on this property. Residents gain points from housing values, and only private property can have residents." xml:space="preserve">
         <source xml:space="preserve">A list of residents on this property. Residents gain points from housing values, and only private property can have residents.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een lijst met bewoners van dit pand. Bewoners verdienen punten op basis van de waarde van hun woning, en alleen privé-eigendommen kunnen bewoners hebben.</target>
+        <target xml:space="preserve" state="translated">Een lijst met bewoners van dit eigendom. Bewoners krijgen punten uit de woningwaarde, en alleen privé-eigendom kan bewoners hebben.</target>
       </trans-unit>
       <trans-unit id="Number of occupants allowed." xml:space="preserve">
         <source xml:space="preserve">Number of occupants allowed.</source>
@@ -29269,7 +29269,7 @@
       </trans-unit>
       <trans-unit id="Housing Value:" xml:space="preserve">
         <source xml:space="preserve">Housing Value:</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Woonwaarde:</target>
+        <target xml:space="preserve" state="translated">Woningwaarde:</target>
       </trans-unit>
       <trans-unit id="Unavailable" xml:space="preserve">
         <source xml:space="preserve">Unavailable</source>
@@ -29297,7 +29297,7 @@
       </trans-unit>
       <trans-unit id="Housing Value" xml:space="preserve">
         <source xml:space="preserve">Housing Value</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Woningwaarde</target>
+        <target xml:space="preserve" state="translated">Woningwaarde</target>
       </trans-unit>
       <trans-unit id="Added {0} residents." xml:space="preserve">
         <source xml:space="preserve">Added <ph id="0">{0}</ph> residents.</source>
@@ -29778,7 +29778,7 @@
       </trans-unit>
       <trans-unit id="Spawn a few rooms with housing value." xml:space="preserve">
         <source xml:space="preserve">Spawn a few rooms with housing value.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak een paar kamers met woonwaarde.</target>
+        <target xml:space="preserve" state="translated">Maak een paar kamers met woningwaarde aan.</target>
       </trans-unit>
       <trans-unit id="Spawn a room for a test user, make us a tenant." xml:space="preserve">
         <source xml:space="preserve">Spawn a room for a test user, make us a tenant.</source>
@@ -30238,7 +30238,7 @@
       </trans-unit>
       <trans-unit id="Calories To Consume" xml:space="preserve">
         <source xml:space="preserve">Calories To Consume</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Te consumeren calorieën</target>
+        <target xml:space="preserve" state="translated">Te verbruiken calorieën</target>
       </trans-unit>
       <trans-unit id="Posted Contract" xml:space="preserve">
         <source xml:space="preserve">Posted Contract</source>
@@ -31340,7 +31340,7 @@
       </trans-unit>
       <trans-unit id="Saved +{0} calories" xml:space="preserve">
         <source xml:space="preserve">Saved +<ph id="0">{0}</ph> calories</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Gered + <ph id="0"> {0}</ph> calorieën</target>
+        <target xml:space="preserve" state="translated">+<ph id="0">{0}</ph> calorieën bespaard</target>
       </trans-unit>
       <trans-unit id="Universal Calorie Efficiency" xml:space="preserve">
         <source xml:space="preserve">Universal Calorie Efficiency</source>
@@ -33197,11 +33197,11 @@
       </trans-unit>
       <trans-unit id="Calories To Teach" xml:space="preserve">
         <source xml:space="preserve">Calories To Teach</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Calorieën om te leren</target>
+        <target xml:space="preserve" state="translated">Calorieën om les te geven</target>
       </trans-unit>
       <trans-unit id="Calories To Learn" xml:space="preserve">
         <source xml:space="preserve">Calories To Learn</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Calorieën om te leren</target>
+        <target xml:space="preserve" state="translated">Calorieën om te leren</target>
       </trans-unit>
       <trans-unit id="Time To Learn Hours" xml:space="preserve">
         <source xml:space="preserve">Time To Learn Hours</source>
@@ -33209,7 +33209,7 @@
       </trans-unit>
       <trans-unit id="Classroom Tier Required" xml:space="preserve">
         <source xml:space="preserve">Classroom Tier Required</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Vereist klasniveau</target>
+        <target xml:space="preserve" state="translated">Vereist niveau van het klaslokaal</target>
       </trans-unit>
       <trans-unit id="Can Be Educated" xml:space="preserve">
         <source xml:space="preserve">Can Be Educated</source>
@@ -33393,11 +33393,11 @@
       </trans-unit>
       <trans-unit id="Increase calorie efficiency for studying by this multiplier in this classroom." xml:space="preserve">
         <source xml:space="preserve">Increase calorie efficiency for studying by this multiplier in this classroom.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhoog de calorie-efficiëntie voor het studeren met deze vermenigvuldigingsfactor in dit klaslokaal.</target>
+        <target xml:space="preserve" state="translated">Verhoogt de calorie-efficiëntie voor het studeren in dit klaslokaal met deze factor.</target>
       </trans-unit>
       <trans-unit id="Increase calorie efficiency for teaching by this multiplier in this classroom." xml:space="preserve">
         <source xml:space="preserve">Increase calorie efficiency for teaching by this multiplier in this classroom.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhoog de calorie-efficiëntie voor het lesgeven met deze vermenigvuldigingsfactor in dit klaslokaal.</target>
+        <target xml:space="preserve" state="translated">Verhoogt de calorie-efficiëntie voor het lesgeven in dit klaslokaal met deze factor.</target>
       </trans-unit>
       <trans-unit id="Stars Used" xml:space="preserve">
         <source xml:space="preserve">Stars Used</source>
@@ -33673,7 +33673,7 @@
       </trans-unit>
       <trans-unit id="Teaching will not begin until this many students are enrolled and have met the calorie requirements for studying.  This is to limit the calorie expenditure of the teacher, which is the same regardless of the number of students being taught." xml:space="preserve">
         <source xml:space="preserve">Teaching will not begin until this many students are enrolled and have met the calorie requirements for studying.  This is to limit the calorie expenditure of the teacher, which is the same regardless of the number of students being taught.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De lessen beginnen pas als er genoeg studenten zijn ingeschreven en ze aan de calorie-eisen voor het studeren voldoen. Dit is om het calorieverbruik van de docent te beperken, dat altijd hetzelfde is, ongeacht het aantal studenten dat les krijgt.</target>
+        <target xml:space="preserve" state="translated">Het lesgeven begint pas als zoveel leerlingen zijn ingeschreven en aan de calorie-eis voor het studeren voldoen. Zo blijft het calorieverbruik van de leraar beperkt; dat is even hoog, hoeveel leerlingen er ook les krijgen.</target>
       </trans-unit>
       <trans-unit id="Teaching requires labor, paid in advance in the form of calories. When students are enrolled and have studied, their queued 'study' calories and the teachers queued 'teaching' calories will tick down together, while their education rises." xml:space="preserve">
         <source xml:space="preserve">Teaching requires labor, paid in advance in the form of calories. When students are enrolled and have studied, their queued 'study' calories and the teachers queued 'teaching' calories will tick down together, while their education rises.</source>
@@ -35263,7 +35263,7 @@
       </trans-unit>
       <trans-unit id="{0} of diet ({1} calories eaten)" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> of diet (<ph id="1">{1}</ph> calories eaten)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> van het dieet (<ph id="1">{1}</ph> calorieën die je eet)</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> van je voeding (<ph id="1">{1}</ph> calorieën gegeten)</target>
       </trans-unit>
       <trans-unit id="ok" xml:space="preserve">
         <source xml:space="preserve">ok</source>
@@ -35291,11 +35291,11 @@
       </trans-unit>
       <trans-unit id="You ate {0} for {1} calories. {2}" xml:space="preserve">
         <source xml:space="preserve">You ate <ph id="0">{0}</ph> for <ph id="1">{1}</ph> calories. <ph id="2">{2}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt <ph id="0">{0}</ph> gegeten voor <ph id="1">{1}</ph> calorieën. <ph id="2">{2}</ph></target>
+        <target xml:space="preserve" state="translated">Je hebt <ph id="0">{0}</ph> gegeten voor <ph id="1">{1}</ph> calorieën. <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="Nutrition now provides {0} skill per day ({1})." xml:space="preserve">
         <source xml:space="preserve">Nutrition now provides <ph id="0">{0}</ph> skill per day (<ph id="1">{1}</ph>).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Voeding levert nu <ph id="0">{0}</ph> vaardigheid per dag (<ph id="1">{1}</ph>).</target>
+        <target xml:space="preserve" state="translated">Voeding levert nu <ph id="0">{0}</ph> vaardigheidspunten per dag op (<ph id="1">{1}</ph>).</target>
       </trans-unit>
       <trans-unit id="Variety Bonus" xml:space="preserve">
         <source xml:space="preserve">Variety Bonus</source>
@@ -35307,7 +35307,7 @@
       </trans-unit>
       <trans-unit id="You've eaten {0} differrent types of food in the last 24 hours of at least {1} calories of each:" xml:space="preserve">
         <source xml:space="preserve">You've eaten <ph id="0">{0}</ph> differrent types of food in the last 24 hours of at least <ph id="1">{1}</ph> calories of each:</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt <ph id="0">{0}</ph> verschillende soorten voedsel gegeten in de afgelopen 24 uur, met elk minstens <ph id="1">{1}</ph> calorieën:</target>
+        <target xml:space="preserve" state="translated">Je hebt in de afgelopen 24 uur <ph id="0">{0}</ph> verschillende soorten voedsel gegeten, van elk minstens <ph id="1">{1}</ph> calorieën:</target>
       </trans-unit>
       <trans-unit id="Bonus: {0}" xml:space="preserve">
         <source xml:space="preserve">Bonus: <ph id="0">{0}</ph></source>
@@ -35383,7 +35383,7 @@
       </trans-unit>
       <trans-unit id="Inventory only accepts clothing items fitting that slot." xml:space="preserve">
         <source xml:space="preserve">Inventory only accepts clothing items fitting that slot.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je inventaris accepteert alleen kledingstukken die in dat vakje passen.</target>
+        <target xml:space="preserve" state="translated">Deze inventaris accepteert alleen kledingstukken die in dat vak passen.</target>
       </trans-unit>
       <trans-unit id="Not enough room in inventory." xml:space="preserve">
         <source xml:space="preserve">Not enough room in inventory.</source>
@@ -35443,7 +35443,7 @@
       </trans-unit>
       <trans-unit id="Classroom Bonuses" xml:space="preserve">
         <source xml:space="preserve">Classroom Bonuses</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Klasbonussen</target>
+        <target xml:space="preserve" state="translated">Bonussen van het klaslokaal</target>
       </trans-unit>
       <trans-unit id="Errors" xml:space="preserve">
         <source xml:space="preserve">Errors</source>
@@ -35471,7 +35471,7 @@
       </trans-unit>
       <trans-unit id="Classroom can teach up Tier {0} subjects." xml:space="preserve">
         <source xml:space="preserve">Classroom can teach up Tier <ph id="0">{0}</ph> subjects.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">In de klas kun je lesgeven in de vakken Tier <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">In dit klaslokaal kan les worden gegeven in vakken tot en met niveau <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0}, can learn tier {1} subjects." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>, can learn tier <ph id="1">{1}</ph> subjects.</source>
@@ -35859,7 +35859,7 @@
       </trans-unit>
       <trans-unit id="Since you last logged in {0} ago, you lost {1} calories and gained {2} {3}." xml:space="preserve">
         <source xml:space="preserve">Since you last logged in <ph id="0">{0}</ph> ago, you lost <ph id="1">{1}</ph> calories and gained <ph id="2">{2}</ph> <ph id="3">{3}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt en heb je <ph id="2">{2}</ph> <ph id="3">{3}</ph> gewonnen.</target>
+        <target xml:space="preserve" state="translated">Sinds je <ph id="0">{0}</ph> geleden voor het laatst hebt ingelogd, ben je <ph id="1">{1}</ph> calorieën kwijtgeraakt en heb je <ph id="2">{2}</ph> <ph id="3">{3}</ph> gekregen.</target>
       </trans-unit>
       <trans-unit id="stars" translate="no">
         <source xml:space="preserve">stars</source>
@@ -35867,11 +35867,11 @@
       </trans-unit>
       <trans-unit id="Lowest Nutrient:" xml:space="preserve">
         <source xml:space="preserve">Lowest Nutrient:</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Laagste voedingswaarde:</target>
+        <target xml:space="preserve" state="translated">Laagste voedingsstof:</target>
       </trans-unit>
       <trans-unit id="Highest Nutrient:" xml:space="preserve">
         <source xml:space="preserve">Highest Nutrient:</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Hoogste voedingswaarde:</target>
+        <target xml:space="preserve" state="translated">Hoogste voedingsstof:</target>
       </trans-unit>
       <trans-unit id="Ratio:" xml:space="preserve">
         <source xml:space="preserve">Ratio:</source>
@@ -35883,7 +35883,7 @@
       </trans-unit>
       <trans-unit id="You receive a bonus for balancing the nutrients in your diet, and if each nutrient is close to the same value the bonus goes up." xml:space="preserve">
         <source xml:space="preserve">You receive a bonus for balancing the nutrients in your diet, and if each nutrient is close to the same value the bonus goes up.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je krijgt een bonus voor het in balans brengen van de voedingsstoffen in je dieet, en als elke voedingsstof ongeveer dezelfde waarde heeft, wordt de bonus hoger.</target>
+        <target xml:space="preserve" state="translated">Je krijgt een bonus voor het in balans brengen van de voedingsstoffen in je voeding, en als alle voedingsstoffen ongeveer even hoog zijn, wordt de bonus hoger.</target>
       </trans-unit>
       <trans-unit id="(where a ratio of {0} is {1} and a ratio of {2} is {3})" xml:space="preserve">
         <source xml:space="preserve">(where a ratio of <ph id="0">{0}</ph> is <ph id="1">{1}</ph> and a ratio of <ph id="2">{2}</ph> is <ph id="3">{3}</ph>)</source>
@@ -35891,7 +35891,7 @@
       </trans-unit>
       <trans-unit id="No nutrients." xml:space="preserve">
         <source xml:space="preserve">No nutrients.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Geen voedingsstoffen.</target>
+        <target xml:space="preserve" state="translated">Geen voedingsstoffen.</target>
       </trans-unit>
       <trans-unit id="You are feeling refreshed and can work again." xml:space="preserve">
         <source xml:space="preserve">You are feeling refreshed and can work again.</source>
@@ -35944,7 +35944,7 @@
       </trans-unit>
       <trans-unit id="You have eaten {0} calories of this food within the last 24 hours." xml:space="preserve">
         <source xml:space="preserve">You have eaten <ph id="0">{0}</ph> calories of this food within the last 24 hours.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt in de afgelopen 24 uur <ph id="0">{0}</ph> calorieën van dit voedsel gegeten.</target>
+        <target xml:space="preserve" state="translated">Je hebt in de afgelopen 24 uur <ph id="0">{0}</ph> calorieën van dit voedsel gegeten.</target>
       </trans-unit>
       <trans-unit id="You have never tried this food before." xml:space="preserve">
         <source xml:space="preserve">You have never tried this food before.</source>
@@ -36076,7 +36076,7 @@
       </trans-unit>
       <trans-unit id="Are you sure you want to stop teaching? You will lose {0} queued teaching calories." xml:space="preserve">
         <source xml:space="preserve">Are you sure you want to stop teaching? You will lose <ph id="0">{0}</ph> queued teaching calories.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Weet je zeker dat je wilt stoppen met lesgeven? Je verliest <ph id="0">{0}</ph> calorieën die je had opgespaard door les te geven.</target>
+        <target xml:space="preserve" state="translated">Weet je zeker dat je wilt stoppen met lesgeven? Je verliest <ph id="0">{0}</ph> calorieën die al klaarstaan voor het lesgeven.</target>
       </trans-unit>
       <trans-unit id="Are you sure you want to stop teaching?" xml:space="preserve">
         <source xml:space="preserve">Are you sure you want to stop teaching?</source>
@@ -36084,7 +36084,7 @@
       </trans-unit>
       <trans-unit id="{0} calories applied to studying.  {1} of calories needed for class have been applied." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> calories applied to studying.  <ph id="1">{1}</ph> of calories needed for class have been applied.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> calorieën besteed aan studeren.  <ph id="1">{1}</ph> calorieën die nodig zijn voor de les zijn verbruikt.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> calorieën besteed aan studeren. <ph id="1">{1}</ph> van de calorieën die nodig zijn voor de les is besteed.</target>
       </trans-unit>
       <trans-unit id="Teaching not started:" xml:space="preserve">
         <source xml:space="preserve">Teaching not started:</source>
@@ -36108,11 +36108,11 @@
       </trans-unit>
       <trans-unit id="You already have the maximum calories you can queue here ({0} classes worth)." xml:space="preserve">
         <source xml:space="preserve">You already have the maximum calories you can queue here (<ph id="0">{0}</ph> classes worth).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt hier al het maximale aantal calorieën dat je in de wachtrij kunt zetten (<ph id="0">{0}</ph>-klassen waard).</target>
+        <target xml:space="preserve" state="translated">Je hebt hier al het maximale aantal calorieën klaargezet (genoeg voor <ph id="0">{0}</ph> lessen).</target>
       </trans-unit>
       <trans-unit id="{0} calories applied to teaching.  Calories queued to teach {1} full classes." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> calories applied to teaching.  Calories queued to teach <ph id="1">{1}</ph> full classes.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> calorieën besteed aan lesgeven.  Calorieën in de wachtrij om les te geven <ph id="1">{1}</ph> volle klassen.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> calorieën besteed aan lesgeven. Er staan calorieën klaar voor <ph id="1">{1}</ph> volledige lessen.</target>
       </trans-unit>
       <trans-unit id="Teaching time queued: {0} ({1} full classes)" xml:space="preserve">
         <source xml:space="preserve">Teaching time queued: <ph id="0">{0}</ph> (<ph id="1">{1}</ph> full classes)</source>
@@ -36597,7 +36597,7 @@
       </trans-unit>
       <trans-unit id="The more balanced the different nutrients are, the higher your balance bonus." xml:space="preserve">
         <source xml:space="preserve">The more balanced the different nutrients are, the higher your balance bonus.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Hoe evenwichtiger de verschillende voedingsstoffen zijn, hoe hoger je evenwichtsbonus.</target>
+        <target xml:space="preserve" state="translated">Hoe evenwichtiger de verschillende voedingsstoffen zijn, hoe hoger je evenwichtsbonus.</target>
       </trans-unit>
       <trans-unit id="Hours played per day:" xml:space="preserve">
         <source xml:space="preserve">Hours played per day:</source>
@@ -37298,7 +37298,7 @@
       </trans-unit>
       <trans-unit id="Spawns Clothing items" xml:space="preserve">
         <source xml:space="preserve">Spawns Clothing items</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kledingitems spawnen</target>
+        <target xml:space="preserve" state="translated">Maakt kledingstukken aan</target>
       </trans-unit>
       <trans-unit id="Craving Satisfied for {0}:" xml:space="preserve" translate="no">
         <source xml:space="preserve">Craving Satisfied for <ph id="0">{0}</ph>:</source>
@@ -37515,7 +37515,7 @@
       </trans-unit>
       <trans-unit id="Warning: Calories at zero, only base XP is being gained!" xml:space="preserve">
         <source xml:space="preserve">Warning: Calories at zero, only base XP is being gained!</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Waarschuwing: geen calorieën, je verdient alleen basis-XP!</target>
+        <target xml:space="preserve" state="translated">Waarschuwing: geen calorieën meer, je krijgt alleen basis-XP!</target>
       </trans-unit>
       <trans-unit id="Warning: Waste at maximum, food digestion stopped and only base XP is being gained!" xml:space="preserve">
         <source xml:space="preserve">Warning: Waste at maximum, food digestion stopped and only base XP is being gained!</source>
@@ -39060,7 +39060,7 @@
       </trans-unit>
       <trans-unit id="The Ecopedia is your go-to source of information. There, you can look up and browse how all the systems work: like climate, nutrition, civics, residency, power, pollution, and much more." xml:space="preserve">
         <source xml:space="preserve">The Ecopedia is your go-to source of information. There, you can look up and browse how all the systems work: like climate, nutrition, civics, residency, power, pollution, and much more.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De Ecopedia is jouw belangrijkste bron van informatie. Daar kun je opzoeken en bekijken hoe alle systemen werken: zoals klimaat, voeding, staatsinrichting, verblijf, macht, vervuiling en nog veel meer.</target>
+        <target xml:space="preserve" state="translated">De Ecopedia is je belangrijkste bron van informatie. Daar kun je opzoeken hoe alle systemen werken, zoals klimaat, voeding, bestuur, ingezetenschap, stroom, vervuiling en nog veel meer.</target>
       </trans-unit>
       <trans-unit id="Find Food" xml:space="preserve">
         <source xml:space="preserve">Find Food</source>
@@ -40446,7 +40446,7 @@
       </trans-unit>
       <trans-unit id="Adding additional nutrients to the soil can improve farming yield or, if overdone, ruin it. Levels up by crafting related recipes." xml:space="preserve">
         <source xml:space="preserve">Adding additional nutrients to the soil can improve farming yield or, if overdone, ruin it. Levels up by crafting related recipes.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Door extra voedingsstoffen aan de bodem toe te voegen, kun je de oogst verbeteren, maar als je het overdrijft, kun je deze ook verpesten. Je stijgt in niveau door gerelateerde recepten te maken.</target>
+        <target xml:space="preserve" state="translated">Door extra voedingsstoffen aan de bodem toe te voegen, kun je de oogst verbeteren, maar als je overdrijft, bederf je hem juist. Je stijgt in niveau door bijbehorende recepten te maken.</target>
       </trans-unit>
       <trans-unit id="The art of planting and cultivating flora. Levels up by crafting related recipes and using the hoe." xml:space="preserve">
         <source xml:space="preserve">The art of planting and cultivating flora. Levels up by crafting related recipes and using the hoe.</source>
@@ -40604,7 +40604,7 @@
       </trans-unit>
       <trans-unit id="An excellent fertilizer that provides a mix of nutrients, but especially potassium." xml:space="preserve">
         <source xml:space="preserve">An excellent fertilizer that provides a mix of nutrients, but especially potassium.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een uitstekende meststof die een mix van voedingsstoffen biedt, maar vooral kalium.</target>
+        <target xml:space="preserve" state="translated">Een uitstekende meststof met een mengsel van voedingsstoffen, vooral kalium.</target>
       </trans-unit>
       <trans-unit id="It just looks cool." xml:space="preserve">
         <source xml:space="preserve">It just looks cool.</source>
@@ -49423,7 +49423,7 @@
       </trans-unit>
       <trans-unit id="Room invalid: Contains {0} objects that prevent housing objects from providing any house value." xml:space="preserve">
         <source xml:space="preserve">Room invalid: Contains <ph id="0">{0}</ph> objects that prevent housing objects from providing any house value.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kamer ongeldig: Bevat <ph id="0">{0}</ph>-objecten die ervoor zorgen dat huisvestingsobjecten geen huiswaarde opleveren.</target>
+        <target xml:space="preserve" state="translated">Kamer ongeldig: bevat <ph id="0">{0}</ph> objecten die ervoor zorgen dat woonobjecten geen woningwaarde opleveren.</target>
       </trans-unit>
       <trans-unit id="Room invalid: All plots under the room must be on a single deed." xml:space="preserve">
         <source xml:space="preserve">Room invalid: All plots under the room must be on a single deed.</source>
@@ -53232,7 +53232,7 @@
       </trans-unit>
       <trans-unit id="Housing Value with Multiple Residents" xml:space="preserve">
         <source xml:space="preserve">Housing Value with Multiple Residents</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Woningwaarde met meerdere bewoners</target>
+        <target xml:space="preserve" state="translated">Woningwaarde met meerdere bewoners</target>
       </trans-unit>
       <trans-unit id="Escrow for {0}" xml:space="preserve">
         <source xml:space="preserve">Escrow for <ph id="0">{0}</ph></source>
@@ -59177,7 +59177,7 @@
       </trans-unit>
       <trans-unit id="Eco is now in offline mode. You can still play on local worlds and servers in offline mode, but you will not be able to connect to servers in online mode until connection has been restored." xml:space="preserve">
         <source xml:space="preserve">Eco is now in offline mode. You can still play on local worlds and servers in offline mode, but you will not be able to connect to servers in online mode until connection has been restored.</source>
-        <target xml:space="preserve" state="translated">Eco is nu in offline modus. Je kan nog steeds op locale werelden en servers spelen in offline modus, maar je kunt geen verbinding maken met servers in de onlinemodus totdat de verbinding is hersteld.</target>
+        <target xml:space="preserve" state="translated">Eco is nu in offlinemodus. Je kunt in offlinemodus nog steeds op lokale werelden en servers spelen, maar je kunt pas weer verbinding maken met servers in onlinemodus als de verbinding is hersteld.</target>
       </trans-unit>
       <trans-unit id="Note: Admins can change exhaustion settings in the escape menu under 'World Settings'." xml:space="preserve">
         <source xml:space="preserve">Note: Admins can change exhaustion settings in the escape menu under 'World Settings'.</source>
@@ -60596,11 +60596,11 @@
       </trans-unit>
       <trans-unit id="Mouse-over an item of food to examine its nutrients." xml:space="preserve">
         <source xml:space="preserve">Mouse-over an item of food to examine its nutrients.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Beweeg je muis over een voedingsmiddel om de voedingsstoffen te bekijken.</target>
+        <target xml:space="preserve" state="translated">Beweeg je muis over een voedingsmiddel om de voedingsstoffen te bekijken.</target>
       </trans-unit>
       <trans-unit id="Mouse-over your nutrition pie chart to see the resulting skill boost." xml:space="preserve">
         <source xml:space="preserve">Mouse-over your nutrition pie chart to see the resulting skill boost.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Beweeg je muis over je voedingscirkeldiagram om de resulterende vaardigheidsboost te zien.</target>
+        <target xml:space="preserve" state="translated">Beweeg je muis over het cirkeldiagram van je voeding om de vaardigheidsbonus te zien die het oplevert.</target>
       </trans-unit>
       <trans-unit id="Skipped {0} hours." xml:space="preserve" translate="no">
         <source xml:space="preserve">Skipped <ph id="0">{0}</ph> hours.</source>
@@ -61042,7 +61042,7 @@
       </trans-unit>
       <trans-unit id="Test painted block housing value by checking current room" xml:space="preserve">
         <source xml:space="preserve">Test painted block housing value by checking current room</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Test de geschatte waarde van de woningen door de huidige kamer te controleren</target>
+        <target xml:space="preserve" state="translated">Test de woningwaarde van geschilderde blokken door de huidige kamer te controleren</target>
         <note from="developer">Help text for chat command /testpaintedroom</note>
       </trans-unit>
       <trans-unit id="paintaround" translate="no">
@@ -61309,7 +61309,7 @@
       </trans-unit>
       <trans-unit id="Increases the nutrient value of fertilizers when applied." xml:space="preserve">
         <source xml:space="preserve">Increases the nutrient value of fertilizers when applied.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Verhoogt de voedingswaarde van meststoffen wanneer deze worden toegepast.</target>
+        <target xml:space="preserve" state="translated">Verhoogt het gehalte aan voedingsstoffen van meststoffen wanneer je ze aanbrengt.</target>
       </trans-unit>
       <trans-unit id="Enriched Soil: Fertilizers" xml:space="preserve">
         <source xml:space="preserve">Enriched Soil: Fertilizers</source>
@@ -62903,7 +62903,7 @@
       </trans-unit>
       <trans-unit id="To determine the amount of culture points a piece of food generaters, the summed nutrition will be multiplied by this value." xml:space="preserve">
         <source xml:space="preserve">To determine the amount of culture points a piece of food generaters, the summed nutrition will be multiplied by this value.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Om te bepalen hoeveel cultuurpunten een stuk voedsel oplevert, wordt de totale voedingswaarde met deze waarde vermenigvuldigd.</target>
+        <target xml:space="preserve" state="translated">Om te bepalen hoeveel cultuurpunten een gerecht oplevert, wordt de totale voedingswaarde met deze waarde vermenigvuldigd.</target>
       </trans-unit>
       <trans-unit id="The multiplier for tastiness at a dinner party for each tastiness preference." xml:space="preserve">
         <source xml:space="preserve">The multiplier for tastiness at a dinner party for each tastiness preference.</source>
@@ -62927,11 +62927,11 @@
       </trans-unit>
       <trans-unit id="Maximum number of finished dinner parties per day that can contribute to a player's nutrition bonus. The highest-value parties on that day are used. Set to 0 or less to count all parties that day." xml:space="preserve">
         <source xml:space="preserve">Maximum number of finished dinner parties per day that can contribute to a player's nutrition bonus. The highest-value parties on that day are used. Set to 0 or less to count all parties that day.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het maximale aantal voltooide etentjes per dag dat kan bijdragen aan de voedingsbonus van een speler. De etentjes met de hoogste waarde van die dag worden gebruikt. Stel dit in op 0 of minder om alle etentjes van die dag mee te tellen.</target>
+        <target xml:space="preserve" state="translated">Het maximale aantal voltooide etentjes per dag dat kan bijdragen aan de voedingsbonus van een speler. De etentjes met de hoogste waarde van die dag worden gebruikt. Stel dit in op 0 of minder om alle etentjes van die dag mee te tellen.</target>
       </trans-unit>
       <trans-unit id="Maps the culture bonus of a citizen's dinner parties to a multiplier for their nutrition value." xml:space="preserve">
         <source xml:space="preserve">Maps the culture bonus of a citizen's dinner parties to a multiplier for their nutrition value.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het koppelt de cultuurbonus van de etentjes van een burger aan een vermenigvuldigingsfactor voor hun voedingswaarde.</target>
+        <target xml:space="preserve" state="translated">Zet de cultuurbonus van de etentjes van een burger om in een vermenigvuldiger voor diens voedingswaarde.</target>
       </trans-unit>
       <trans-unit id="Function that determines how dinner parties decay in value over time, modifiable with code. Default is a linear decay function." xml:space="preserve">
         <source xml:space="preserve">Function that determines how dinner parties decay in value over time, modifiable with code. Default is a linear decay function.</source>
@@ -62961,7 +62961,7 @@
       </trans-unit>
       <trans-unit id="Changes how many dinner parties per day can count toward a user's dinner party nutrition bonus." xml:space="preserve">
         <source xml:space="preserve">Changes how many dinner parties per day can count toward a user's dinner party nutrition bonus.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bepaalt hoeveel etentjes per dag meetellen voor de voedingsbonus van een gebruiker.</target>
+        <target xml:space="preserve" state="translated">Bepaalt hoeveel etentjes per dag meetellen voor de voedingsbonus van een gebruiker.</target>
         <note from="developer">Help text for chat command /allowmultiple</note>
       </trans-unit>
       <trans-unit id="List all dinner parties." xml:space="preserve">
@@ -62995,7 +62995,7 @@
       </trans-unit>
       <trans-unit id="Painted Block Housing Bonus" xml:space="preserve">
         <source xml:space="preserve">Painted Block Housing Bonus</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bonus voor geschilderde blokwoningen</target>
+        <target xml:space="preserve" state="translated">Woningwaardebonus voor geschilderde blokken</target>
       </trans-unit>
       <trans-unit id="Pollution Penalty" xml:space="preserve">
         <source xml:space="preserve">Pollution Penalty</source>
@@ -63011,7 +63011,7 @@
       </trans-unit>
       <trans-unit id="Housing value bonus contributed by painted blocks as a percentage bonus. E.g., 0.2 means means if 100% of walls are painted, the room value is increased by 20%." xml:space="preserve">
         <source xml:space="preserve">Housing value bonus contributed by painted blocks as a percentage bonus. E.g., 0.2 means means if 100% of walls are painted, the room value is increased by 20%.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De bonus op de woningwaarde wordt bijgedragen door geschilderde blokken als een procentuele bonus. Bijvoorbeeld: 0,2 betekent dat als 100% van de muren geschilderd is, de waarde van de kamer met 20% stijgt.</target>
+        <target xml:space="preserve" state="translated">Bonus op de woningwaarde door geschilderde blokken, als percentage. Bijvoorbeeld: 0.2 betekent dat de waarde van de kamer met 20% stijgt als 100% van de muren geschilderd is.</target>
       </trans-unit>
       <trans-unit id="Rooms values are reduced by the average ground pollution percentage of their area" xml:space="preserve">
         <source xml:space="preserve">Rooms values are reduced by the average ground pollution percentage of their area</source>
@@ -63109,7 +63109,7 @@
       </trans-unit>
       <trans-unit id="Sets nutrition to a value split evenly across all nutrients." xml:space="preserve">
         <source xml:space="preserve">Sets nutrition to a value split evenly across all nutrients.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Stelt de voedingswaarde in op een waarde die gelijkmatig over alle voedingsstoffen wordt verdeeld.</target>
+        <target xml:space="preserve" state="translated">Stelt de voeding in op een waarde die gelijk over alle voedingsstoffen wordt verdeeld.</target>
         <note from="developer">Help text for chat command /nutrition</note>
       </trans-unit>
       <trans-unit id="Such a memorable feast could’ve drifted away like autumn leaves. Thankfully this stylish reward keeps the story alive." xml:space="preserve">
@@ -63843,7 +63843,7 @@
       </trans-unit>
       <trans-unit id=" - +{0} housing value bonus if all walls are painted (pro-rated otherwise)" xml:space="preserve">
         <source xml:space="preserve"> - +<ph id="0">{0}</ph> housing value bonus if all walls are painted (pro-rated otherwise)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"> - +<ph id="0">{0}</ph> bonus op de woningwaarde als alle muren zijn geschilderd (anders pro rata)</target>
+        <target xml:space="preserve" state="translated"> - +<ph id="0">{0}</ph> bonus op de woningwaarde als alle muren geschilderd zijn (anders naar verhouding)</target>
       </trans-unit>
       <trans-unit id=" - +{0} tier bonus to painted blocks" xml:space="preserve">
         <source xml:space="preserve"> - +<ph id="0">{0}</ph> tier bonus to painted blocks</source>
@@ -64619,7 +64619,7 @@
       </trans-unit>
       <trans-unit id="Applied fertilizer grants {0} more nutrients." xml:space="preserve">
         <source xml:space="preserve">Applied fertilizer grants <ph id="0">{0}</ph> more nutrients.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Toegepaste meststoffen zorgen ervoor dat <ph id="0">{0}</ph> meer voedingsstoffen krijgt.</target>
+        <target xml:space="preserve" state="translated">Aangebrachte meststof geeft <ph id="0">{0}</ph> meer voedingsstoffen.</target>
       </trans-unit>
       <trans-unit id="Increases yields of grains by {0}." xml:space="preserve">
         <source xml:space="preserve">Increases yields of grains by <ph id="0">{0}</ph>.</source>
@@ -65329,11 +65329,11 @@
       </trans-unit>
       <trans-unit id="Nutrition Value" xml:space="preserve">
         <source xml:space="preserve">Nutrition Value</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Voedingswaarde</target>
+        <target xml:space="preserve" state="translated">Voedingswaarde</target>
       </trans-unit>
       <trans-unit id="Nutrition Bonus" xml:space="preserve">
         <source xml:space="preserve">Nutrition Bonus</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Voedingsbonus</target>
+        <target xml:space="preserve" state="translated">Voedingsbonus</target>
       </trans-unit>
       <trans-unit id="Hosted" xml:space="preserve">
         <source xml:space="preserve">Hosted</source>
@@ -65465,7 +65465,7 @@
       </trans-unit>
       <trans-unit id="Set nutrition to {0} ({1} per nutrient). Skill rate: {2:0.0} per day." xml:space="preserve">
         <source xml:space="preserve">Set nutrition to <ph id="0">{0}</ph> (<ph id="1">{1}</ph> per nutrient). Skill rate: <ph id="2">{2:0.0}</ph> per day.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Stel de voeding in op <ph id="0">{0}</ph> (<ph id="1">{1}</ph> per voedingsstof). Vaardigheidssnelheid: <ph id="2">{2:0.0}</ph> per dag.</target>
+        <target xml:space="preserve" state="translated">Voeding ingesteld op <ph id="0">{0}</ph> (<ph id="1">{1}</ph> per voedingsstof). Vaardigheidstempo: <ph id="2">{2:0.0}</ph> per dag.</target>
       </trans-unit>
       <trans-unit id="Dinner Party fresh!{0}({1} remaining)" xml:space="preserve">
         <source xml:space="preserve">Dinner Party fresh!<ph id="0">{0}</ph>(<ph id="1">{1}</ph> remaining)</source>
@@ -65930,7 +65930,7 @@
       </trans-unit>
       <trans-unit id="Craft an article of clothing." xml:space="preserve">
         <source xml:space="preserve">Craft an article of clothing.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak een kledingstuk.</target>
+        <target xml:space="preserve" state="translated">Maak een kledingstuk.</target>
       </trans-unit>
       <trans-unit id="Fashionable" xml:space="preserve">
         <source xml:space="preserve">Fashionable</source>
@@ -65938,7 +65938,7 @@
       </trans-unit>
       <trans-unit id="Craft 10 types of clothing." xml:space="preserve">
         <source xml:space="preserve">Craft 10 types of clothing.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak 10 soorten kleding.</target>
+        <target xml:space="preserve" state="translated">Maak 10 soorten kleding.</target>
       </trans-unit>
       <trans-unit id="Fashion Icon" xml:space="preserve">
         <source xml:space="preserve">Fashion Icon</source>
@@ -65946,7 +65946,7 @@
       </trans-unit>
       <trans-unit id="Craft 25 types of clothing." xml:space="preserve">
         <source xml:space="preserve">Craft 25 types of clothing.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Maak 25 soorten kleding.</target>
+        <target xml:space="preserve" state="translated">Maak 25 soorten kleding.</target>
       </trans-unit>
       <trans-unit id="How to Cook a Wolf" xml:space="preserve">
         <source xml:space="preserve">How to Cook a Wolf</source>
@@ -66397,7 +66397,7 @@
       </trans-unit>
       <trans-unit id="Dinner parties generate culture, boost nutrition, and earn skill points!" xml:space="preserve">
         <source xml:space="preserve">Dinner parties generate culture, boost nutrition, and earn skill points!</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Etentjes zorgen voor cultuur, verbeteren je voeding en leveren vaardigheidspunten op!</target>
+        <target xml:space="preserve" state="translated">Etentjes leveren cultuur op, verbeteren je voeding en geven vaardigheidspunten!</target>
       </trans-unit>
       <trans-unit id="Not enough stars to learn this talent. You need {0} but have {1}." xml:space="preserve">
         <source xml:space="preserve">Not enough stars to learn this talent. You need <ph id="0">{0}</ph> but have <ph id="1">{1}</ph>.</source>
@@ -68728,8 +68728,8 @@ Let op: dit kan alleen worden gewijzigd als er geen bewoners zijn.</target>
       <trans-unit id="A list of residents on this property. &#10;Residents gain points from housing values, and only private property can have residents." xml:space="preserve">
         <source xml:space="preserve">A list of residents on this property. 
 Residents gain points from housing values, and only private property can have residents.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een lijst met bewoners van dit terrein. 
-Bewoners verdienen punten op basis van de waarde van hun woning, en alleen privé-eigendommen kunnen bewoners hebben.</target>
+        <target xml:space="preserve" state="translated">Een lijst met bewoners van dit eigendom.
+Bewoners krijgen punten uit de woningwaarde, en alleen privé-eigendom kan bewoners hebben.</target>
       </trans-unit>
       <trans-unit id="Click to set rent on the property.&#10;&#10;Rent is locked in when a citizen becomes a resident, and rent changes will not be applied unless they leave residency and return.&#10;&#10;Owners are not subjected to rent or move-in fee." xml:space="preserve">
         <source xml:space="preserve">Click to set rent on the property.
@@ -70769,7 +70769,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Cannot remove this clothing while the extra inventory slots it provides contain items. Empty them first." xml:space="preserve">
         <source xml:space="preserve">Cannot remove this clothing while the extra inventory slots it provides contain items. Empty them first.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Je kunt deze kleding niet uittrekken zolang de extra inventarisvakken die het biedt nog items bevatten. Maak ze eerst leeg.</target>
+        <target state="translated">Je kunt deze kleding niet uittrekken zolang er voorwerpen in de extra inventarisvakken liggen die ze geeft. Maak die eerst leeg.</target>
       </trans-unit>
       <trans-unit id="Nothing to move." xml:space="preserve">
         <source xml:space="preserve">Nothing to move.</source>
@@ -70968,11 +70968,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Cannot swap clothing: not enough empty backpack slots. Empty them first." xml:space="preserve">
         <source xml:space="preserve">Cannot swap clothing: not enough empty backpack slots. Empty them first.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen kleding wisselen: er zijn niet genoeg vrije vakjes in je rugzak. Maak ze eerst leeg.</target>
+        <target state="translated">Je kunt geen kleding wisselen: er zijn niet genoeg lege vakken in je rugzak. Maak ze eerst leeg.</target>
       </trans-unit>
       <trans-unit id="Cannot swap clothing: not enough empty carried slots. Empty them first." xml:space="preserve">
         <source xml:space="preserve">Cannot swap clothing: not enough empty carried slots. Empty them first.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Je kunt geen kleding wisselen: er zijn niet genoeg vrije vakjes in je inventaris. Maak ze eerst leeg.</target>
+        <target state="translated">Je kunt geen kleding wisselen: er zijn niet genoeg lege draagvakken. Maak ze eerst leeg.</target>
       </trans-unit>
       <trans-unit id="You are not authorized to modify this block." xml:space="preserve">
         <source xml:space="preserve">You are not authorized to modify this block.</source>
