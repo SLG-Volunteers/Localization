@@ -60315,7 +60315,7 @@
       </trans-unit>
       <trans-unit id="Any mods registered and approved by Strange Loop will receive up to {0} in total, split between mod creators (split is based on the admin-determined size of the mod)." xml:space="preserve">
         <source xml:space="preserve">Any mods registered and approved by Strange Loop will receive up to <ph id="0">{0}</ph> in total, split between mod creators (split is based on the admin-determined size of the mod).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Любые моды, зарегистрированные и одобренные Strange Loop, получат в общей сложности до <ph id="0">{0}</ph>, которые будут распределены между создателями модов (распределение зависит от размера мода, определяемого администрацией).</target>
+        <target xml:space="preserve" state="translated">Любые моды, зарегистрированные и одобренные Strange Loop, получат в общей сложности до <ph id="0">{0}</ph>, которые будут распределены между создателями модов (распределение зависит от размера мода, определяемого администрацией).</target>
       </trans-unit>
       <trans-unit id="Mods in This World:" xml:space="preserve">
         <source xml:space="preserve">Mods in This World:</source>
@@ -67603,7 +67603,7 @@ sec</source>
 Please change your username or contact the server administrator to connect to this server.</source>
         <target xml:space="preserve" state="translated">Сервер отказал в подключении, так как Ваш никнейм содержит слова, занесенные в его фильтр нецензурной лексики.
 
-Пожалуйста, измени свой никнейм или свяжись с администратором сервера, чтобы подключиться к этому серверу.</target>
+Пожалуйста, измените свой никнейм или свяжитесь с администратором сервера, чтобы подключиться к этому серверу.</target>
       </trans-unit>
       <trans-unit id="Error when loading main string tables:&#10;{0}" xml:space="preserve">
         <source xml:space="preserve">Error when loading main string tables:
@@ -74926,7 +74926,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Select the only tags and items this storage should accept, or Select All and untick what it should refuse. A tag ticks or unticks all its items with it. A full or empty selection restores the storage's normal rules.">
         <source xml:space="preserve">Select the only tags and items this storage should accept, or Select All and untick what it should refuse. A tag ticks or unticks all its items with it. A full or empty selection restores the storage's normal rules.</source>
-        <target state="translated">Выберите только те теги и элементы, которые должно принимать это хранилище, или выберите «Все» и снимите галочки с тех, которые оно должно отклонять. При выборе тега все связанные с ним элементы также отмечаются или снимаются с отметки. При полном или пустом выборе восстанавливаются стандартные правила хранилища.</target>
+        <target state="translated">Выберите только те группы и элементы, которые должно принимать это хранилище, или выберите «Все» и снимите галочки с тех, которые оно должно отклонять. При выборе группы все связанные с ним элементы также отмечаются или снимаются с отметки. Если не выбрано ничего или выбрано всё - восстанавливаются стандартные правила хранилища.</target>
       </trans-unit>
       <trans-unit id="Items currently inside stay accepted no matter the selection.">
         <source xml:space="preserve">Items currently inside stay accepted no matter the selection.</source>
@@ -76436,6 +76436,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Copied link settings for {0} shared storages. {1} kept their accepted-items rules: they hold items the copied rules refuse.">
         <source xml:space="preserve">Copied link settings for <ph id="0">{0}</ph> shared storages. <ph id="1">{1}</ph> kept their accepted-items rules: they hold items the copied rules refuse.</source>
+        <target state="translated">Скопированы настройки связей для <ph id="0">{0}</ph> хранилищ. <ph id="1">{1}</ph> сохранили свои настройки хранения, т.к. в них хранятся предметы противоречащие скопированным правилам.</target>
       </trans-unit>
       <trans-unit id="{0}&#10;Moving: it only applies once parked {1} in the same spot.">
         <source xml:space="preserve"><ph id="0">{0}</ph>
@@ -76969,6 +76970,7 @@ Recovery</source>
       </trans-unit>
       <trans-unit id="Minimum Balance">
         <source xml:space="preserve">Minimum Balance</source>
+        <target state="translated">Минимальный остаток средств</target>
       </trans-unit>
       <trans-unit id="The amount this store always keeps in its bank account.&#10;&#10;Buy offers only spend the money above it: once paying for an item would take the account below this amount, the store stops buying and customers can no longer sell to it, until the balance goes back up. Sales are not affected.&#10;&#10;Use it to keep money aside for wages, taxes or anything else paid from the same account. Customers only see how much the store can still pay.&#10;&#10;0 means no minimum: the store can spend its whole balance.">
         <source xml:space="preserve">The amount this store always keeps in its bank account.
@@ -76978,12 +76980,15 @@ Buy offers only spend the money above it: once paying for an item would take the
 Use it to keep money aside for wages, taxes or anything else paid from the same account. Customers only see how much the store can still pay.
 
 0 means no minimum: the store can spend its whole balance.</source>
+        <target state="translated">Миниамльное количество денег, которое магазин будет оставлять на банковском счете. Ваши заказы на покупку будут тратить средства только свыше этого лимита, если баланс от закупки снизиться ниже этого минимума, магазин перестанет закупать товары, пока баланс снвоа не станет выше этого лимита. Не влияет на продажи. Используйте это для накопления денег на другие статьи затрат: расходы по аренде, налоги или что-то еще. Покупателям будет виден только остаток средств магазина выше лимита. 0 значит без минимального ограничения: магазин может потратить все деньги с указанного банковского счета.</target>
       </trans-unit>
       <trans-unit id="Visible Storages">
         <source xml:space="preserve">Visible Storages</source>
+        <target state="translated">Отображаемые хранилища</target>
       </trans-unit>
       <trans-unit id="Customize Accepted Items">
         <source xml:space="preserve">Customize Accepted Items</source>
+        <target state="translated">Настроить принимаемые предметы</target>
       </trans-unit>
       <trans-unit id="Choose which of the items this storage normally accepts it should refuse. The storage must be empty to change this, and it can never accept more than its normal rules allow.">
         <source xml:space="preserve">Choose which of the items this storage normally accepts it should refuse. The storage must be empty to change this, and it can never accept more than its normal rules allow.</source>
@@ -78654,6 +78659,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Blocked by a reviewer. Click to upload another one.">
         <source xml:space="preserve">Blocked by a reviewer. Click to upload another one.</source>
+        <target state="translated">Не прошло одобрение модератора. Нажмите чтобы загрузить другое.</target>
       </trans-unit>
       <trans-unit id="Waiting for a reviewer's approval.">
         <source xml:space="preserve">Waiting for a reviewer's approval.</source>
