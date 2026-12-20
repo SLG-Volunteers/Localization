@@ -23583,7 +23583,7 @@
       </trans-unit>
       <trans-unit id="rShift" xml:space="preserve">
         <source xml:space="preserve">rShift</source>
-        <target xml:space="preserve" state="translated">пШифт</target>
+        <target xml:space="preserve" state="translated">rShift</target>
       </trans-unit>
       <trans-unit id="Help" xml:space="preserve">
         <source xml:space="preserve">Help</source>
@@ -73604,11 +73604,11 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="LINKABLE INVENTORIES (SHARED)">
         <source xml:space="preserve">LINKABLE INVENTORIES (SHARED)</source>
-        <target state="translated">СВЯЗАННЫЕ ИНВЕНТАРИЗАЦИИ (ОБЩИЕ)</target>
+        <target state="translated">СВЯЗАННЫЕ ХРАНИЛИЩА (ОБЩИЕ)</target>
       </trans-unit>
       <trans-unit id="LINKABLE INVENTORIES (PERSONAL)">
         <source xml:space="preserve">LINKABLE INVENTORIES (PERSONAL)</source>
-        <target state="translated">СВЯЗАННЫЕ ИНВЕНТАРИЗАЦИИ (ЛИЧНЫЕ)</target>
+        <target state="translated">СВЯЗАННЫЕ ХРАНИЛИЩА (ЛИЧНЫЕ)</target>
       </trans-unit>
       <trans-unit id="Shared: these link settings belong to the object and are common to every user with full access rights on it — any of them edits the same settings for all." xml:space="preserve">
         <source xml:space="preserve">Shared: these link settings belong to the object and are common to every user with full access rights on it — any of them edits the same settings for all.</source>
@@ -76908,9 +76908,11 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Filter Storage Types">
         <source xml:space="preserve">Filter Storage Types</source>
+        <target state="translated">Фильтр по типам хранилищ</target>
       </trans-unit>
       <trans-unit id="Choose which storage types are listed. Hiding is display-only: hidden storages stay linked and keep their settings, but master toggles and consolidation skip them.">
         <source xml:space="preserve">Choose which storage types are listed. Hiding is display-only: hidden storages stay linked and keep their settings, but master toggles and consolidation skip them.</source>
+        <target state="translated">Выберите какие типы хранилищ отображать. Они будут скрыты только из этого списка, они всё еще будут связаны и сохранят свои настройки, но при включении фильтра вы не увидите их тут.</target>
       </trans-unit>
       <trans-unit id="+0 matching items in hidden storages. Click to show them.">
         <source xml:space="preserve">+0 matching items in hidden storages. Click to show them.</source>
@@ -76985,6 +76987,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Choose which of the items this storage normally accepts it should refuse. The storage must be empty to change this, and it can never accept more than its normal rules allow.">
         <source xml:space="preserve">Choose which of the items this storage normally accepts it should refuse. The storage must be empty to change this, and it can never accept more than its normal rules allow.</source>
+        <target state="translated">Выберите какие предметы и блоки это хранилище не будет принимать. Для изменения настроек хранилище должно быть пустым, вне зависимости от настроек оно не будет вмещать больше, чем может.</target>
       </trans-unit>
       <trans-unit id="Every transaction of the accounts you can use, read together as one wallet.">
         <source xml:space="preserve">Every transaction of the accounts you can use, read together as one wallet.</source>
