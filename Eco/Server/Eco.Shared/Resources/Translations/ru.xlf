@@ -20907,7 +20907,7 @@
       </trans-unit>
       <trans-unit id="Crafting Fee" xml:space="preserve">
         <source xml:space="preserve">Crafting Fee</source>
-        <target xml:space="preserve" state="translated">Налог на изготовление</target>
+        <target xml:space="preserve" state="translated">Оплата за изготовление</target>
       </trans-unit>
       <trans-unit id="Escrow Storing" xml:space="preserve">
         <source xml:space="preserve">Escrow Storing</source>
@@ -62473,7 +62473,7 @@
       </trans-unit>
       <trans-unit id="How old records can be grouped. It means it will try to process all last X days of records to group them. Usually you want to have this number low (1-2) in order to avoid process already processed records, but you can set high value (by example world age) in order to process at once all records from some old save with disabled grouping." xml:space="preserve">
         <source xml:space="preserve">How old records can be grouped. It means it will try to process all last X days of records to group them. Usually you want to have this number low (1-2) in order to avoid process already processed records, but you can set high value (by example world age) in order to process at once all records from some old save with disabled grouping.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Как можно группировать старые записи. Это означает, что игра будет пытаться обработать все записи за последние X дней, чтобы сгруппировать их. Обычно лучше установить небольшое значение (1–2), чтобы не обрабатывать уже обработанные записи, но можно задать высокое значение (например, возраст мира), чтобы сразу обработать все записи из старого сохранения с отключенной группировкой.</target>
+        <target xml:space="preserve" state="translated">Как можно группировать старые записи. Это означает, что игра будет пытаться обработать все записи за последние X дней, чтобы сгруппировать их. Обычно лучше установить небольшое значение (1–2), чтобы не обрабатывать уже обработанные записи, но можно задать высокое значение (например, возраст мира), чтобы сразу обработать все записи из старого сохранения с отключенной группировкой.</target>
       </trans-unit>
       <trans-unit id="Path Region Type" xml:space="preserve">
         <source xml:space="preserve">Path Region Type</source>
@@ -62836,7 +62836,7 @@
       </trans-unit>
       <trans-unit id="Maps the culture bonus of a property's architecture to a multiplier for the value of that property, for Residential property type." xml:space="preserve">
         <source xml:space="preserve">Maps the culture bonus of a property's architecture to a multiplier for the value of that property, for Residential property type.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Отображает бонус к культуре, связанный с архитектурой объекта недвижимости, в виде множителя к стоимости этого объекта для жилой недвижимости.</target>
+        <target xml:space="preserve" state="translated">Отображает бонус к культуре от архитектурной ценности Владения, в виде множителя к очкам жилища, только для Владений категории "Жилище".</target>
       </trans-unit>
       <trans-unit id="Determines how long prepared food is considered fresh for dinner parties." xml:space="preserve">
         <source xml:space="preserve">Determines how long prepared food is considered fresh for dinner parties.</source>
@@ -68262,7 +68262,7 @@ Citizen Credit (which that citizen can create infinite amounts of) and Backed Cu
       <trans-unit id="Output&#10;" xml:space="preserve">
         <source xml:space="preserve">Output
 </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Результат
+        <target xml:space="preserve" state="translated">Выдача
 </target>
       </trans-unit>
       <trans-unit id="Invited&#10;" xml:space="preserve">
@@ -74870,7 +74870,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Click to open its account history.">
         <source xml:space="preserve">Click to open its account history.</source>
-        <target state="translated">Нажмите, чтобы открыть историю его аккаунта.</target>
+        <target state="translated">Нажмите, чтобы открыть историю аккаунта.</target>
       </trans-unit>
       <trans-unit id="(Admin information)">
         <source xml:space="preserve">(Admin information)</source>
@@ -75243,6 +75243,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="out">
         <source xml:space="preserve">out</source>
+        <target state="translated">отдача</target>
       </trans-unit>
       <trans-unit id="net">
         <source xml:space="preserve">net</source>
@@ -75520,6 +75521,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Account History: {0}">
         <source xml:space="preserve">Account History: <ph id="0">{0}</ph></source>
+        <target state="translated">История счета: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Account History: {0} accounts">
         <source xml:space="preserve">Account History: <ph id="0">{0}</ph> accounts</source>
@@ -75542,12 +75544,14 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Account History">
         <source xml:space="preserve">Account History</source>
+        <target state="translated">История Счёта</target>
       </trans-unit>
       <trans-unit id="Tick an account above to see what it did.">
         <source xml:space="preserve">Tick an account above to see what it did.</source>
       </trans-unit>
       <trans-unit id="Filter by Transfer Type">
         <source xml:space="preserve">Filter by Transfer Type</source>
+        <target state="translated">Фильтр по типам переводов</target>
       </trans-unit>
       <trans-unit id="Types">
         <source xml:space="preserve">Types</source>
@@ -75591,45 +75595,58 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="How many movements this account saw over the selected period.">
         <source xml:space="preserve">How many movements this account saw over the selected period.</source>
+        <target state="translated">Сколько всего сделок произведено с этого счета за указанный период.</target>
       </trans-unit>
       <trans-unit id="Net per day">
         <source xml:space="preserve">Net per day</source>
+        <target state="translated">Чистый доход в день</target>
       </trans-unit>
       <trans-unit id="best day">
         <source xml:space="preserve">best day</source>
+        <target state="translated">лучший день</target>
       </trans-unit>
       <trans-unit id="Average daily gain or loss over the period, and the single best day in it.">
         <source xml:space="preserve">Average daily gain or loss over the period, and the single best day in it.</source>
+        <target state="translated">Средний ежедневный доход или убыток за период, а также лучший день за период.</target>
       </trans-unit>
       <trans-unit id="Tax paid">
         <source xml:space="preserve">Tax paid</source>
+        <target state="translated">Оплата налогов</target>
       </trans-unit>
       <trans-unit id="of what left the account">
         <source xml:space="preserve">of what left the account</source>
+        <target state="translated">от остатка на счете</target>
       </trans-unit>
       <trans-unit id="What settlements levied on this account over the period.">
         <source xml:space="preserve">What settlements levied on this account over the period.</source>
+        <target state="translated">Какие поселения взимали налоги со счета за период.</target>
       </trans-unit>
       <trans-unit id="While you were away">
         <source xml:space="preserve">While you were away</source>
+        <target state="translated">Пока вас не было</target>
       </trans-unit>
       <trans-unit id="of income">
         <source xml:space="preserve">of income</source>
+        <target state="translated">дохода</target>
       </trans-unit>
       <trans-unit id="movements">
         <source xml:space="preserve">movements</source>
+        <target state="translated">транзакций</target>
       </trans-unit>
       <trans-unit id="Money that landed while you were logged out, from your own play sessions.">
         <source xml:space="preserve">Money that landed while you were logged out, from your own play sessions.</source>
+        <target state="translated">Деньги, поступившие на счет пока вас не было в мире, во время ваших игровых сессий.</target>
       </trans-unit>
       <trans-unit id="Records">
         <source xml:space="preserve">Records</source>
+        <target state="translated">Рекорды</target>
       </trans-unit>
       <trans-unit id="biggest single gain and spend">
         <source xml:space="preserve">biggest single gain and spend</source>
       </trans-unit>
       <trans-unit id="The largest single credit and the largest single debit of the period.">
         <source xml:space="preserve">The largest single credit and the largest single debit of the period.</source>
+        <target state="translated">Наибольшее разовое поступление и отдача средств за период.</target>
       </trans-unit>
       <trans-unit id="Between your accounts">
         <source xml:space="preserve">Between your accounts</source>
@@ -75637,6 +75654,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Money moved from one of the accounts you are reading to another. It never entered or left them, so it counts as neither income nor spending.">
         <source xml:space="preserve">Money moved from one of the accounts you are reading to another. It never entered or left them, so it counts as neither income nor spending.</source>
+        <target state="translated">Деньги переведены с одного из просматриваемых вами счетов на другой. Они не поступали на них извне и не покидали их, поэтому эта операция не считается ни доходом, ни расходом.</target>
       </trans-unit>
       <trans-unit id="Unnamed tax">
         <source xml:space="preserve">Unnamed tax</source>
@@ -75791,6 +75809,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="The account history of {0} is private.">
         <source xml:space="preserve">The account history of <ph id="0">{0}</ph> is private.</source>
+        <target state="translated">Банковский счет <ph id="0">{0}</ph> имеет приватные настройки истории.</target>
       </trans-unit>
       <trans-unit id="{0} cannot be renamed.">
         <source xml:space="preserve"><ph id="0">{0}</ph> cannot be renamed.</source>
@@ -75850,12 +75869,14 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Economy journal: '{0}' is from 0.14.2, but this build can't read it; the history restarts from the accounts' ledgers.">
         <source xml:space="preserve">Economy journal: '<ph id="0">{0}</ph>' is from 0.14.2, but this build can't read it; the history restarts from the accounts' ledgers.</source>
+        <target state="translated">Журнал экономики: '<ph id="0">{0}</ph>' из версии 0.14.2, но текущая сборка клиента не может его прочитать; история будет записана заново на основе счетов покупателей.</target>
       </trans-unit>
       <trans-unit id="Economy journal: carried {0} trade lines and {1} transactions over from '{2}' in {3:0.0} s.">
         <source xml:space="preserve">Economy journal: carried <ph id="0">{0}</ph> trade lines and <ph id="1">{1}</ph> transactions over from '<ph id="2">{2}</ph>' in <ph id="3">{3:0.0}</ph> s.</source>
       </trans-unit>
       <trans-unit id="Economy journal: couldn't read '{0}'; the history restarts from the accounts' ledgers.">
         <source xml:space="preserve">Economy journal: couldn't read '<ph id="0">{0}</ph>'; the history restarts from the accounts' ledgers.</source>
+        <target state="translated">Журнал экономики: не читается '<ph id="0">{0}</ph>'; история записей будет перезаписана со счетов покупателей.</target>
       </trans-unit>
       <trans-unit id="Economy journal tables could not be opened in the stats database; the journal is disabled for this session.">
         <source xml:space="preserve">Economy journal tables could not be opened in the stats database; the journal is disabled for this session.</source>
@@ -76744,6 +76765,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="Sign out">
         <source xml:space="preserve">Sign out</source>
+        <target state="translated">Отписаться</target>
       </trans-unit>
       <trans-unit id="Sign in...">
         <source xml:space="preserve">Sign in...</source>
@@ -76896,12 +76918,14 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Who you pay">
         <source xml:space="preserve">Who you pay</source>
+        <target state="translated">Кому вы заплатили</target>
       </trans-unit>
       <trans-unit id="from">
         <source xml:space="preserve">from</source>
       </trans-unit>
       <trans-unit id="Who pays you">
         <source xml:space="preserve">Who pays you</source>
+        <target state="translated">Кто заплатил вам</target>
       </trans-unit>
       <trans-unit id="Skip warning when dropping garbage on multiple blocks">
         <source xml:space="preserve">Skip warning when dropping garbage on multiple blocks</source>
@@ -76929,6 +76953,7 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Activity per day">
         <source xml:space="preserve">Activity per day</source>
+        <target state="translated">Активность по дням</target>
       </trans-unit>
       <trans-unit id="Day -1">
         <source xml:space="preserve">Day -1</source>
@@ -76938,6 +76963,7 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="By transfer type">
         <source xml:space="preserve">By transfer type</source>
+        <target state="translated">По типам переводов</target>
       </trans-unit>
       <trans-unit id="What gets bought the most">
         <source xml:space="preserve">What gets bought the most</source>
@@ -77429,6 +77455,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Sea levels start rising once the global temperature has risen more than this many degrees.">
         <source xml:space="preserve">Sea levels start rising once the global temperature has risen more than this many degrees.</source>
+        <target state="translated">Уровень моря начнет подниматься после того, как глобальный уровень температуры поднимется на столько градусов.</target>
       </trans-unit>
       <trans-unit id="For every X degrees of warming over the base 'SeaLevelRisesAtTemperatureDelta' value, the sea level will rise 1 meter.">
         <source xml:space="preserve">For every X degrees of warming over the base 'SeaLevelRisesAtTemperatureDelta' value, the sea level will rise 1 meter.</source>
@@ -78173,6 +78200,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Build a town of everyday buildings (cabins, houses, a barn, a tower, a shop...) in front of you on a stone pad, in the forms players build with and the best materials of the tier (1 to 5), and report which stand. Filter by number (#104) or name.">
         <source xml:space="preserve">Build a town of everyday buildings (cabins, houses, a barn, a tower, a shop...) in front of you on a stone pad, in the forms players build with and the best materials of the tier (1 to 5), and report which stand. Filter by number (#104) or name.</source>
+        <target state="translated">Строит город из постоянно используемых зданий (хижины, дома, амбар, башня, магазин...) прямо перед вами на каменной поверхности, по форме построек игроков и наилучших материалов (1-5), и даёт отчет какие установлены. Фильтр по номеру (#104) или имени.</target>
       </trans-unit>
       <trans-unit id="Take down the test bench's buildings (the stone pad stays).">
         <source xml:space="preserve">Take down the test bench's buildings (the stone pad stays).</source>
@@ -78632,6 +78660,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Outdoors">
         <source xml:space="preserve">Outdoors</source>
+        <target state="translated">Снаружи</target>
       </trans-unit>
       <trans-unit id="Architecture">
         <source xml:space="preserve">Architecture</source>
@@ -79094,9 +79123,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Architecture Bonus:">
         <source xml:space="preserve">Architecture Bonus:</source>
+        <target state="translated">Бонус Архитектуры:</target>
       </trans-unit>
       <trans-unit id="Culture Generated:">
         <source xml:space="preserve">Culture Generated:</source>
+        <target state="translated">Культурная ценность:</target>
       </trans-unit>
       <trans-unit id="Nobody lives here, so its housing value brings no culture.">
         <source xml:space="preserve">Nobody lives here, so its housing value brings no culture.</source>
@@ -79121,6 +79152,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No votes on this property yet.">
         <source xml:space="preserve">No votes on this property yet.</source>
+        <target state="translated">Пока что нет отзывов об этом Владении.</target>
       </trans-unit>
       <trans-unit id="As a Cultural Property, the {0} points from each room add to the culture of the owning Settlement ({1}), which grows its influence.">
         <source xml:space="preserve">As a Cultural Property, the <ph id="0">{0}</ph> points from each room add to the culture of the owning Settlement (<ph id="1">{1}</ph>), which grows its influence.</source>
@@ -79432,6 +79464,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Culture dropped: stakes and papers follow on {0} if it has not risen back.">
         <source xml:space="preserve">Culture dropped: stakes and papers follow on <ph id="0">{0}</ph> if it has not risen back.</source>
+        <target state="translated">Культура снизилась: колышки и квитанции, относящиеся к <ph id="0">{0}</ph> если уровень культуры не поднимется на прежний уровень.</target>
       </trans-unit>
       <trans-unit id="Citizens: {0}">
         <source xml:space="preserve">Citizens: <ph id="0">{0}</ph></source>
