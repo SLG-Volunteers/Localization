@@ -36175,15 +36175,15 @@
       </trans-unit>
       <trans-unit id="{0} unlocked the achievement {1}!" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> unlocked the achievement <ph id="1">{1}</ph>!</source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 達成<ph id="1">{1}</ph>をアンロックしました!</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> 達成 <ph id="1">{1}</ph> をアンロックしました!</target>
       </trans-unit>
       <trans-unit id="Achievement {0} given to {1}" xml:space="preserve">
         <source xml:space="preserve">Achievement <ph id="0">{0}</ph> given to <ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="translated">功績は <ph id="0">{0}</ph> に贈られます<ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">功績は <ph id="0">{0}</ph> に贈られます <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Removed achievement of type '{0}' from {1}" xml:space="preserve">
         <source xml:space="preserve">Removed achievement of type '<ph id="0">{0}</ph>' from <ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph>からタイプ' <ph id="0">{0}</ph> 'の達成が削除されました</target>
+        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph> からタイプ' <ph id="0">{0}</ph> 'の達成が削除されました</target>
       </trans-unit>
       <trans-unit id="Given by {0}: {1}" xml:space="preserve">
         <source xml:space="preserve">Given by <ph id="0">{0}</ph>: <ph id="1">{1}</ph></source>
@@ -36278,7 +36278,7 @@
       </trans-unit>
       <trans-unit id="You have access to {0} here, but placement would not overlap another {1}." xml:space="preserve">
         <source xml:space="preserve">You have access to <ph id="0">{0}</ph> here, but placement would not overlap another <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="translated">こちらではご <ph id="0">{0}</ph> にアクセスできますが、配置は他の場所と重なる<ph id="1">{1}</ph>はありません。</target>
+        <target xml:space="preserve" state="translated">あなたは <ph id="0">{0}</ph> にアクセス可能ですが、他の <ph id="1">{1}</ph> と重なることはできません。</target>
       </trans-unit>
       <trans-unit id="Location overlaps {0} but the plot is unowned.  Claim the plot first to place here." xml:space="preserve">
         <source xml:space="preserve">Location overlaps <ph id="0">{0}</ph> but the plot is unowned.  Claim the plot first to place here.</source>
@@ -36322,7 +36322,7 @@
       </trans-unit>
       <trans-unit id="{0} of {1} plots claimed." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> of <ph id="1">{1}</ph> plots claimed.</source>
-        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph>区画の <ph id="0">{0}</ph> が主張されました。</target>
+        <target xml:space="preserve" state="translated"><ph id="1">{1}</ph> 区画の <ph id="0">{0}</ph> が主張されました。</target>
       </trans-unit>
       <trans-unit id="Day {0} - {1} online" xml:space="preserve">
         <source xml:space="preserve">Day <ph id="0">{0}</ph> - <ph id="1">{1}</ph> online</source>
@@ -36587,7 +36587,7 @@
       </trans-unit>
       <trans-unit id="{0}m {1}s" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>m <ph id="1">{1}</ph>s</source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph>m <ph id="1">{1}</ph>s</target>
       </trans-unit>
       <trans-unit id="When checked, exhaustion limit will have no effect on server matching in the server browser." xml:space="preserve">
         <source xml:space="preserve">When checked, exhaustion limit will have no effect on server matching in the server browser.</source>
@@ -37325,7 +37325,7 @@
       </trans-unit>
       <trans-unit id="{0} still owes {1} a total amount of {2}. Debt can be paid in the Economy Viewer." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> still owes <ph id="1">{1}</ph> a total amount of <ph id="2">{2}</ph>. Debt can be paid in the Economy Viewer.</source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> はまだ<ph id="1">{1}</ph>総額の未払い<ph id="2">{2}</ph>です。借金はエコノミービューアで返済可能です。</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> はまだ <ph id="1">{1}</ph> 総額の未払い <ph id="2">{2}</ph> です。借金はエコノミービューアで返済可能です。</target>
       </trans-unit>
       <trans-unit id="Force a given number of players to be active, creating the users if there are not enough" xml:space="preserve">
         <source xml:space="preserve">Force a given number of players to be active, creating the users if there are not enough</source>
