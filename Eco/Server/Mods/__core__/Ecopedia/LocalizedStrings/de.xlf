@@ -3333,13 +3333,13 @@ Rohe Lebensmittel dürfen dagegen deutlich älter sein und zählen trotzdem. Wie
     - Tastier food. The tastier a guest finds a course, the more it is worth.
     - Cultural venue. A dinner party held in a home counts half as much as one held on a 'Cultural' property.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    Der Wert einer Dinnerparty lässt sich so steigern:
-- Mehr Gäste: Je mehr Gäste mitfeiern, desto höher der mögliche Bonus.
-- Gäste aus mehreren Siedlungen: Ein Essen mit Bürgern ohne Siedlung oder nur aus einer einzigen Siedlung bringt wenig Kultur. Für einen ordentlichen Dinnerparty-Bonus brauchst du Gäste aus mehreren Siedlungen.
-- Durchschnittlicher Nährwert: Der durchschnittliche Nährwert des Essens wird über einen Multiplikator (siehe unten) in Kulturpunkte umgerechnet.
-- Leckereres Essen: Der Wert jedes Gangs hängt von den persönlichen Geschmacksboni jedes Bürgers ab. Je besser es ihm schmeckt, desto größer der Bonus.
-- Schönerer Ort: Der Grundstückswert der Besitzurkunde, auf der die Dinnerparty stattfindet, bestimmt den Höchstbonus.
+        <target xml:space="preserve" state="translated">
+    Jeder Gast bringt den Nährwert dessen mit, was er gegessen hat, gewichtet danach, wie sehr es ihm geschmeckt hat.  Der Wert der Dinnerparty lässt sich nach diesen Leitlinien steigern:
+    - Mehr Gäste. Jeder Gast trägt zur Party bei.
+    - Gäste aus vielen Siedlungen. Gäste werden nach der Siedlung gruppiert, deren Bürger sie sind: Die Gäste einer Siedlung zählen bis zu einer Schwelle voll, darüber nur die Quadratwurzel des Überschusses.  Eine Party unter den Bürgern einer einzigen Siedlung wird gebremst; lade Gäste aus vielen Siedlungen ein.  Gäste ohne Siedlung zählen immer voll.
+    - Besseres Essen. Der durchschnittliche Nährwert jedes Gangs wird über einen Multiplikator (unten) in Kultur umgerechnet.
+    - Leckereres Essen. Je leckerer ein Gast einen Gang findet, desto mehr ist er wert.
+    - Kultureller Ort. Eine Dinnerparty in einem Zuhause zählt halb so viel wie eine auf einem „kulturellen“ Grundstück.
   </target>
       </trans-unit>
       <trans-unit id="384" xml:space="preserve">
@@ -3351,10 +3351,9 @@ Rohe Lebensmittel dürfen dagegen deutlich älter sein und zählen trotzdem. Wie
  - Personal Nutrition Bonus Your nutrition multiplier will be increased based on the dinner parties you've recently attended.
  - Settlement Culture Dinner parties held on any property of a settlement count in the Activity of its culture.
 </source>
-        <target xml:space="preserve" state="needs-translation">
+        <target xml:space="preserve" state="translated">
  - Persönlicher Ernährungsbonus: Dein Ernährungsmultiplikator steigt je nach den Dinnerpartys, an denen du kürzlich teilgenommen hast.
-- Kulturbonus für die Siedlung: Die Siedlung bekommt Kultur für Dinnerpartys auf ihrem Grundbesitz.
-- Einflussbonus für die Siedlung: Findet die Dinnerparty auf einem Grundstück der Art „Kulturell“ statt, zählt ihr Kulturwert zum gesamten Kulturwert und steigert so den Einfluss.
+ - Kultur der Siedlung: Dinnerpartys auf einem beliebigen Grundstück einer Siedlung zählen zur Aktivität ihrer Kultur.
 </target>
       </trans-unit>
       <trans-unit id="386" xml:space="preserve">
@@ -3461,13 +3460,17 @@ Spieler mit einer bestehenden Heimstätte, die {HomesteadSupportClaimPaperItem} 
     - Activity: players spending time and shopping in the settlement, and the dinner parties held on its properties.
     Each source counts in full up to the balance level, the average of the two weakest sources, then only the square root of what exceeds it, so a settlement grows fastest when its three sources are even.  A country or federation adds the sources of its members to its own, source by source, and balances them again at its level.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    Kultur entsteht, wenn Bürger kreative Werke erschaffen, historische Artefakte entdecken (kommt bald), Veranstaltungen und Feste ausrichten (kommt bald) und Siedlungen gründen. Kultur wird immer einer Siedlung zugerechnet, und je mehr Kultur eine Siedlung hat, desto weiter reicht ihr {Einfluss|Influence}.
+        <target xml:space="preserve" state="translated">
+    Kultur wird immer einer Siedlung zugeordnet: Je mehr Kultur eine Siedlung hat, desto weiter reicht ihr {Einfluss|Influence} und desto mehr Absteckpflöcke und Anspruchspapiere stellt sie bereit.  Die Kultur einer Siedlung ruht auf drei Quellen:
+    - Bürger: die Kultur ihrer Bürger, die sie durch das Ansehen erwerben, das andere Spieler ihnen geben.
+    - Gebäude: ihre kulturellen Grundstücke, die Kunstwerke zeigen, und ihre bewohnten Häuser.
+    - Aktivität: Spieler, die Zeit in der Siedlung verbringen und dort einkaufen, und die Dinnerpartys auf ihren Grundstücken.
+    Jede Quelle zählt bis zum Ausgleichsniveau voll, dem Durchschnitt der beiden schwächsten Quellen, darüber nur die Quadratwurzel des Überschusses, sodass eine Siedlung am schnellsten wächst, wenn ihre drei Quellen ausgeglichen sind.  Ein Land oder eine Föderation addiert die Quellen seiner Mitglieder zu seinen eigenen, Quelle für Quelle, und gleicht sie auf seiner Ebene erneut aus.
   </target>
       </trans-unit>
       <trans-unit id="418" xml:space="preserve">
         <source xml:space="preserve">Counting Support</source>
-        <target xml:space="preserve" state="needs-translation">Kultur durch die Siedlungsgründung</target>
+        <target xml:space="preserve" state="translated">Unterstützung zählen</target>
       </trans-unit>
       <trans-unit id="419" xml:space="preserve">
         <source xml:space="preserve">
@@ -3475,7 +3478,11 @@ Spieler mit einer bestehenden Heimstätte, die {HomesteadSupportClaimPaperItem} 
 
     Each inhabited home brings a share of its housing value as culture.  Once a day, a player spending some time in a settlement brings it a share of their own culture, and buying something there brings another share, with or without the visit; each fades over the following days.  The Cultural Settings below give every share and duration of this server.
   </source>
-        <target xml:space="preserve" state="needs-translation">Eine gegründete Siedlung erzeugt für ihr Grundstück eine feste Grundmenge an Kultur, die einen Grundeinfluss sichert. Um den Einfluss weiter auszubauen und auch von anderen Grundstücken aus zu wirken, braucht es andere Kulturquellen.</target>
+        <target xml:space="preserve" state="translated">
+    Ansehen, Dinnergäste und Besucher werden alle auf dieselbe Weise gezählt.  Jeder Spieler zählt die Quadratwurzel der Punkte, die er gegeben hat, sodass viele Unterstützer mehr wert sind als ein großzügiger.  Die Unterstützer werden dann nach der Siedlung gruppiert, deren Bürger sie sind: Eine Siedlung zählt bis zu einer Schwelle voll, der Summe der Quadratwurzeln der Unterstützung jeder Siedlung, und darüber nur die Quadratwurzel des Überschusses.  Auf viele Siedlungen verteilte Unterstützung zählt am meisten, und Unterstützer ohne Siedlung zählen immer voll.
+
+    Jedes bewohnte Zuhause bringt einen Anteil seines Wohnwerts als Kultur.  Einmal am Tag bringt ein Spieler, der einige Zeit in einer Siedlung verbringt, ihr einen Anteil seiner eigenen Kultur, und wer dort etwas kauft, bringt einen weiteren Anteil, mit oder ohne Besuch; jeder verblasst über die folgenden Tage.  Die Kultureinstellungen unten nennen jeden Anteil und jede Dauer dieses Servers.
+  </target>
       </trans-unit>
       <trans-unit id="420" xml:space="preserve">
         <source xml:space="preserve">Culture from Works of Art</source>
@@ -3489,10 +3496,12 @@ Spieler mit einer bestehenden Heimstätte, die {HomesteadSupportClaimPaperItem} 
 
     In a home, a picture is a furnishing worth a share of its culture.  The architecture of a home adds the same culture per point to its housing value, at most a quarter of it.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    Wenn Bürger mit einer {EaselItem}, einer {HandheldCameraItem} oder einer {TripodCameraItem} ein Bild erstellen, kann es gerahmt an die Wand gehängt werden und bringt dem Grundstück Kulturpunkte. Wie viel Kultur entsteht, hängt vom Ansehen des Bildes und des Künstlers ab. Betrachter werden gebeten, die Bilder zu bewerten, die sie ansehen, was das Ansehen weiter steigert. Je höher diese Werte, desto mehr Kultur entsteht, bis zu einer Obergrenze. Der Kulturbonus durch Bürger derselben Siedlung wird allerdings um 90 % verringert, sodass der Großteil des Werts von Bürgern anderer Siedlungen stammt, die das Ansehen des Werks verbreiten. Es lohnt sich also, ein Werk in einer Siedlung bekannt zu machen und es dann an eine andere Siedlung zu verkaufen oder weiterzugeben, wo es viel mehr wert ist, weil es von woanders stammt.
+        <target xml:space="preserve" state="translated">
+    Wenn Bürger mit einer {EaselItem}, einer {HandheldCameraItem} oder einer {TripodCameraItem} ein Bild erstellen, lassen sich diese Bilder in einem Rahmen auf einem kulturellen Grundstück ausstellen.  Ein Bild ist so viel wert wie die Unterstützung, die sein Ansehen gesammelt hat, plus ein Anteil an der eigenen Kultur seines Künstlers, höchstens aber ein Vielfaches der Kultur des Künstlers.  Künstler mit dem Talent Meisterkünstler schaffen wertvollere Bilder.
 
-Innerhalb einer Galerie bringt jedes weitere Bild desselben Künstlers auf dem gesamten Grundstück weniger. Zeig stattdessen lieber eine Sammlung vieler verschiedener Künstler.
+    Ein kulturelles Grundstück zählt seine Werke Raum für Raum.  Die Kunst eines Raums wird von der Stufe des Raums begrenzt, Dekoration, Sitzgelegenheiten und Beleuchtung bringen einen Bonus, gestrichene Wände mehr, und Bodenverschmutzung senkt sie, so wie sie den Wohnwert senkt.  Jeder weitere Raum des Grundstücks zählt halb so viel wie der vorherige, und jedes weitere Werk desselben Künstlers auf dem Grundstück zählt halb so viel wie das vorherige, zeige also eine Sammlung vieler Künstler.  Im Freien ausgestellte Werke werden durch die Zahl der Parzellen begrenzt.  Das Ansehen des Grundstücks selbst (seine Architektur) bringt Kultur pro Punkt, höchstens die Hälfte dessen, was seine Räume und das Freie ergeben.  Ein kulturelles Grundstück ohne Kunstwerke bringt keine Kultur.
+
+    In einem Zuhause ist ein Bild ein Einrichtungsgegenstand, der einen Anteil seiner Kultur wert ist.  Die Architektur eines Zuhauses bringt dieselbe Kultur pro Punkt zu seinem Wohnwert, höchstens ein Viertel davon.
   </target>
       </trans-unit>
       <trans-unit id="422" xml:space="preserve">
@@ -3650,19 +3659,17 @@ Konkurrieren zwei Siedlungen derselben Art um Einfluss, drängt die nähere weit
 
     Its very important for Settlements to keep their culture up to prevent a shortfall, and it is wise to hold some Stakes and Papers in reserve and not immediately use them, or to adjust when culture starts to drop.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    Eine Eigentumskrise tritt ein, wenn die Zahl der Bürger einer Siedlung so weit sinkt, dass nicht mehr genug Bürger da sind, um die verwendeten Absteckpflöcke und Anspruchspapiere zu tragen.
+        <target xml:space="preserve" state="translated">
+    Eine Eigentumskrise tritt ein, wenn die {Kultur|Culture} einer Siedlung so weit sinkt, dass sie die Zahl der verwendeten Absteckpflöcke und Anspruchspapiere nicht mehr trägt.
 
-Siedlungen erzeugen Absteckpflöcke und Anspruchspapiere, wenn Bürger beitreten, und entfernen sie wieder, wenn sie gehen. Verlassen Bürger die Siedlung, während im Gründungsobjekt keine freien Absteckpflöcke oder Papiere zum Entfernen liegen, entsteht eine Eigentumskrise. Dann startet ein Timer. Bis zu dessen Ablauf müssen die Bürger die nötige Anzahl Absteckpflöcke und Papiere ins Gründungsobjekt zurückbringen, indem sie Land freigeben oder sie sonst irgendwie einsammeln. Werden während einer Eigentumskrise Absteckpflöcke und Papiere ins Gründungsobjekt gelegt, verschwinden sie sofort. Ist das Defizit gedeckt, endet die Krise umgehend.
+    Weil Siedlungen Absteckpflöcke und Papiere erzeugen, wenn ihre Kultur wächst, und sie wieder entfernen, wenn sie sinkt, kann ein Kulturverlust eine Eigentumskrise auslösen, wenn am Gründungsobjekt der Siedlung keine freien Pflöcke oder Papiere zum Entfernen vorhanden sind.  Dann startet ein Timer, bis zu dessen Ablauf die Bürger die nötige Anzahl Pflöcke und Papiere ins Gründungsobjekt zurückbringen müssen, indem sie Land freigeben oder sie sonst irgendwie einsammeln.  Werden während einer Eigentumskrise Pflöcke und Ansprüche in ein Gründungsobjekt gelegt, verschwinden sie sofort, und ist das Defizit gedeckt, endet die Krise umgehend.
 
-Können oder wollen die Bürger die nötigen Absteckpflöcke und Papiere nicht vor Ablauf des Timers zurückbringen, werden sie zerstört, wo auch immer sie sich befinden. Beim Auflösen einer Eigentumskrise wird in dieser Reihenfolge eingezogen:
-- Zuerst werden Anspruchspapiere und Absteckpflöcke zerstört, die gerade nicht genutzt werden (etwa im Rucksack eines Bürgers).
-- Danach werden genutzte Absteckpflöcke und Papiere zerstört, falls das Defizit noch nicht gedeckt ist.
-In beiden Schritten trifft es zuerst die Ansprüche verlassener Bürger.
+    Können oder wollen die Bürger die nötigen Pflöcke und Papiere nicht vor Ablauf des Timers zurückbringen, werden sie zerstört, wo auch immer sie sich befinden. Wird eine Eigentumskrise aufgelöst, wird in dieser Reihenfolge eingezogen:
+    - Zuerst werden Ansprüche und Pflöcke zerstört, die nicht genutzt werden (etwa im Rucksack eines Bürgers).
+    - Danach werden genutzte Pflöcke und Ansprüche zerstört, falls das Defizit noch nicht gedeckt ist.
+    In beiden Schritten werden zuerst die Ansprüche verlassener Bürger zerstört.
 
-Für Siedlungen ist es sehr wichtig, ihre Bürgerzahl sorgfältig im Blick zu behalten, um Engpässe zu vermeiden. Es ist klug, einige Absteckpflöcke und Papiere in Reserve zu halten, statt sie sofort zu verwenden, oder gegenzusteuern, sobald Bürger gehen.
-
-Bürger, die in die {Bevölkerungsgruppe|Demographic} „Verlassen“ fallen, zählen ebenfalls nicht mehr für die erzeugten Absteckpflöcke und Papiere, was ebenfalls eine Eigentumskrise auslösen kann.
+    Für Siedlungen ist es sehr wichtig, ihre Kultur hochzuhalten, um einen Engpass zu vermeiden, und es ist klug, einige Pflöcke und Papiere in Reserve zu halten und nicht sofort zu verwenden oder gegenzusteuern, sobald die Kultur zu sinken beginnt.
   </target>
       </trans-unit>
       <trans-unit id="440" xml:space="preserve">
@@ -3677,12 +3684,12 @@ Bürger, die in die {Bevölkerungsgruppe|Demographic} „Verlassen“ fallen, z�
 
     If the culture drops, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    Je mehr Bürger einer Siedlung beitreten, desto mehr {Grundbesitz|Property} kann sie beanspruchen, und zwar mit den Absteckpflöcken und Anspruchspapieren der Siedlung.
+        <target xml:space="preserve" state="translated">
+    Wächst die {Kultur|Culture} einer Siedlung, kann mehr {Grundbesitz|Property} beansprucht werden, mit den Absteckpflöcken und Anspruchspapieren der Siedlung.  Jeder Kulturpunkt liefert Anspruchspapiere und Absteckpflöcke (Mengen unten).  Ein Land oder eine Föderation zählt auch die Kultur seiner Mitglieder: Die Quellen jedes Mitglieds steigen zu ihm auf und werden auf seiner Ebene erneut ausgeglichen, sodass jede Ebene ihre eigenen Papiere und Pflöcke bekommt.
 
-Die Siedlung erzeugt diese Objekte je nach ihrer Stufe, als {TownClaimStakeItem}, {CountryClaimStakeItem} oder {FederationClaimStakeItem}. Diese beanspruchen Grundbesitz im Namen der zugehörigen Siedlung und lassen sich mit {ClaimPaperItem} verstärken, um mehr Parzellen zu beanspruchen. Dazu legst du die Papiere ins Inventar des Absteckpflocks.
+    Die Siedlung erzeugt diese Objekte je nach ihrer Stufe, mit Absteckpflöcken der Arten {TownClaimStakeItem}, {CountryClaimStakeItem} und {FederationClaimStakeItem}.  Diese beanspruchen Grundbesitz im Namen der zugehörigen Siedlung und lassen sich mit {ClaimPaperItem} verstärken, um mehr Parzellen zu beanspruchen, indem man sie ins Inventar des Absteckpflocks legt.
 
-Verlassen Bürger die Siedlung, sinkt die erlaubte Höchstzahl an Anspruchspapieren und Absteckpflöcken, und sie werden aus dem Inventar des Gründungsobjekts entfernt. Sind alle in Gebrauch und können nicht zurückgegeben werden, kommt es zu einer {Eigentumskrise|Property Crisis}.
+    Sinkt die Kultur, sinkt die erlaubte Höchstzahl an Anspruchspapieren und Absteckpflöcken, und sie werden aus dem Inventar des Gründungsobjekts der Siedlung entfernt.  Sind alle in Gebrauch und nicht zurückzugeben, kommt es zu einer {Eigentumskrise|Property Crisis}.
   </target>
       </trans-unit>
       <trans-unit id="442" xml:space="preserve">
@@ -3794,7 +3801,7 @@ Polluting waste carried in a vehicle only pollutes once the vehicle has stayed t
       </trans-unit>
       <trans-unit id="459">
         <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Most constructed blocks that fall come back as their items in garbage bags where they land, to be picked back up; the others turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...). Natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
-        <target state="needs-translation">Jeder Block, den du baust, muss bis hinunter zum Boden getragen werden. Jedes Material hat drei Werte, die im Tooltip jedes Blocks stehen: seinen seitlichen Halt (wie weit er von einer Säule herausragen kann), sein statisches Gewicht und seine Tragfähigkeit, also wie viel statisches Gewicht er auf sich tragen kann. Gebaute Blöcke, die fallen, werden zu Müll, meist gemischt, dazu einige Blöcke der Reste, aus denen sie bestehen (Holzreste, Eisenschrott...). Natürliche Blöcke fallen, wie sie sind. Auf dem Boden abgelegte Gegenstandsstapel fallen unverändert gerade nach unten, wenn nichts unter ihnen ist. Rohre fallen nie und halten nichts: Was fällt, geht durch sie hindurch, und ein Rohr, das durch einen Block verlegt ist, bricht mit ihm.</target>
+        <target state="translated">Jeder Block, den du baust, muss bis zum Boden hinunter getragen werden. Jedes Material hat drei Werte, die im Tooltip jedes Blocks stehen: seinen seitlichen Halt (wie weit er von einer Säule herausragt), sein statisches Gewicht und das tragbare Gewicht, also das auf ihm lastende statische Gewicht, das er tragen kann. Die meisten gebauten Blöcke, die fallen, kommen dort, wo sie landen, als ihre Gegenstände in Müllsäcken zurück und lassen sich wieder aufheben; die übrigen werden zu Müll, meist gemischt, mit einigen Blöcken der Reste, aus denen sie bestehen (Holzreste, Eisenschrott ...). Natürliche Blöcke fallen, wie sie sind. Auf dem Boden abgelegte Gegenstandsstapel fallen unverändert gerade nach unten, wenn nichts unter ihnen ist. Rohre fallen nie und halten nichts: Was fällt, geht durch sie hindurch, und ein Rohr, das durch einen Block verlegt ist, bricht mit ihm.</target>
       </trans-unit>
       <trans-unit id="460">
         <source xml:space="preserve">The rules</source>
@@ -3841,7 +3848,7 @@ A bridge held at both ends spans twice its horizontal support. Long floors need 
       </trans-unit>
       <trans-unit id="467">
         <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do, even where they touch the ground beside it: a field on a roof or a heap on a deck weighs on it, and holds nothing built out of it.</source>
-        <target state="needs-translation">Natürliches Gelände verankert alles, was darauf gebaut wird: Ein Block, der an irgendeiner Seite Fels berührt, wird gehalten wie einer, der auf dem Boden ruht. In einem Raum, der in einen Hügel gegraben ist, kannst du also Regale und Balken an die Wände hängen. Fels neben einem Block nimmt auch sein Gewicht auf: Eine Säule an der Wand einer Grube trägt nichts bis zu ihrem Fuß hinunter, und erst was über den Fels hinausragt, lastet wieder. Lockerer Boden (Erde, Sand, Ton, Kies) gibt keinen solchen Halt und hält, was daran gebaut ist, nur dort, wo er durchgehend auf Fels steht. Müll und Schrott halten nie etwas außer dem, was auf ihnen liegt. Gelände lastet nie auf Gebäuden, aber natürliche Blöcke auf einem Gebäude schon: Ein Feld auf einem Dach lastet darauf und hält nichts, was daraus herausgebaut wird.</target>
+        <target state="translated">Natürliches Gelände verankert alles, was darauf gebaut wird: Ein Block, der an irgendeiner Seite Fels berührt, wird gehalten wie einer, der auf dem Boden ruht. In einem Raum, der in einen Hügel gegraben ist, kannst du also Regale und Balken an die Wände hängen. Fels neben einem Block nimmt auch sein Gewicht auf: Eine Säule an der Wand einer Grube trägt nichts bis zu ihrem Fuß hinunter, und erst was über den Fels hinausragt, lastet wieder. Lockerer Boden (Erde, Sand, Ton, Kies) gibt keinen solchen Halt und hält, was daran gebaut ist, nur dort, wo er durchgehend auf Fels steht. Müll und Schrott halten nie etwas außer dem, was auf ihnen liegt. Gelände lastet nie auf Gebäuden, aber natürliche Blöcke auf einem Gebäude schon, auch dort, wo sie den Boden daneben berühren: Ein Feld auf einem Dach oder ein Haufen auf einem Deck lastet darauf und hält nichts, was daraus herausgebaut wird.</target>
       </trans-unit>
       <trans-unit id="468">
         <source xml:space="preserve">Mines and cave-ins</source>
@@ -3849,7 +3856,7 @@ A bridge held at both ends spans twice its horizontal support. Long floors need 
       </trans-unit>
       <trans-unit id="469">
         <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. A prop carries the rock hanging from it: too much for its material and it cracks, then the ceiling caves in. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
-        <target state="needs-translation">Wenn Einstürze an sind, folgt Fels über einem Loch der Regel für seitlichen Halt: Eine Decke überspannt das Doppelte des seitlichen Halts ihres Gesteins, etwa 10 Blöcke in weichem Sandstein und Schiefer, 14 in normalem Stein, 18 in Granit, Basalt und Gneis, egal wie tief der Tunnel ist. Grab breiter und lass Pfeiler stehen, oder stütze die Decke mit einer Konstruktion ab, die selbst bis zum Boden reicht, etwa eine Säule auf dem Tunnelboden. Ein unter die Decke geklemmtes Brett zählt nicht. Lockerer Boden hat keinen seitlichen Halt: Er rieselt herunter, sobald ihn nichts von unten hält, und bildet eine Böschung. Ein frei stehender Haufen ist höchstens 2 hoch und rutscht von allem Steileren ab, außer er liegt auf einem Fels- oder Mauervorsprung oder ist zwischen zwei festen Blöcken eingeklemmt. Gefallener Fels bleibt Fels.</target>
+        <target state="translated">Wenn Einstürze an sind, folgt Fels über einem Loch der Regel für seitlichen Halt: Eine Decke überspannt das Doppelte des seitlichen Halts ihres Gesteins, etwa 10 Blöcke in weichem Sandstein und Schiefer, 14 in normalem Stein, 18 in Granit, Basalt und Gneis, egal wie tief der Tunnel ist. Grab breiter und lass Pfeiler stehen, oder stütze die Decke mit einer Konstruktion ab, die selbst bis zum Boden reicht, etwa eine Säule auf dem Tunnelboden. Ein unter die Decke geklemmtes Brett zählt nicht. Eine Stütze trägt den Fels, der an ihr hängt: Ist es zu viel für ihr Material, reißt sie, und dann bricht die Decke ein. Lockerer Boden hat keinen seitlichen Halt: Er rieselt herunter, sobald ihn nichts von unten hält, und bildet eine Böschung. Ein frei stehender Haufen ist höchstens 2 hoch und rutscht von allem Steileren ab, außer er liegt auf einem Fels- oder Mauervorsprung oder ist zwischen zwei festen Blöcken eingeklemmt. Gefallener Fels bleibt Fels.</target>
       </trans-unit>
       <trans-unit id="470">
         <source xml:space="preserve">Seeing the weight</source>
@@ -3869,7 +3876,7 @@ When something you build or remove overloads a block, it cracks for a while befo
       </trans-unit>
       <trans-unit id="473">
         <source xml:space="preserve">Each of these rules can be turned on or off by the server, set to only show what would not hold without breaking anything, given its own delay before blocks fall, and turned off in some claims or districts.</source>
-        <target state="needs-translation">Jede dieser Regeln kann vom Server an- oder ausgeschaltet und auf einzelnen Grundstücken oder in Bezirken abgeschaltet werden.</target>
+        <target state="translated">Jede dieser Regeln kann vom Server an- oder ausgeschaltet werden, sich so einstellen lassen, dass sie nur anzeigt, was nicht halten würde, ohne etwas zu zerstören, eine eigene Verzögerung haben, bevor Blöcke fallen, und auf einzelnen Grundstücken oder in Bezirken abgeschaltet werden.</target>
       </trans-unit>
       <trans-unit id="474">
         <source xml:space="preserve">Exclaves and Embassies</source>
