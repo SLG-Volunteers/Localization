@@ -3873,6 +3873,7 @@ When something you build or remove overloads a block, it cracks for a while befo
       </trans-unit>
       <trans-unit id="474">
         <source xml:space="preserve">Exclaves and Embassies</source>
+        <target state="translated">Exklaven und Botschaften</target>
       </trans-unit>
       <trans-unit id="475">
         <source xml:space="preserve">
@@ -3880,6 +3881,7 @@ When something you build or remove overloads a block, it cracks for a while befo
 
     The land of an exclave is the territory of its settlement and follows its laws, and its properties count for the settlement's culture, but an exclave never casts influence.  Exclaves grow with the settlement's {Homestead Support Claims|HomesteadSupportClaimPaperItem}, not with regular claim papers.  If the culture drops, exclave stakes are taken back like any other stake during a {Property Crisis}.
   </source>
+        <target state="translated">Eine Siedlung mit ausreichend Kultur erzeugt auch Exklaven-Pflöcke ({TownExclaveStakeItem}, {CountryExclaveStakeItem}, {FederationExclaveStakeItem}), einen je hundert Kulturpunkte. Eine Exklave beansprucht für die Siedlung Land außerhalb ihres Einflusses: in der Wildnis, im Gebiet des eigenen Landes oder der eigenen Föderation außerhalb jeder anderen Siedlung oder innerhalb einer anderen Siedlung, deren Einwanderungspolitik Botschaften erlaubt. Sie kann nicht im Einflussbereich der eigenen Siedlung platziert werden, wo normale Grundstückspflöcke verwendet werden, und nimmt nie Land von ihren Mitgliedssiedlungen. Eine bereits platzierte Botschaft bleibt bestehen, wenn der Gastgeber Botschaften nicht mehr erlaubt, kann aber nicht mehr wachsen. Das Land einer Exklave ist Gebiet ihrer Siedlung und unterliegt deren Gesetzen, und ihre Grundstücke zählen für die Kultur der Siedlung, doch eine Exklave übt nie Einfluss aus. Exklaven wachsen mit den {Heimstätten-Unterstützungspapiere|HomesteadSupportClaimPaperItem} der Siedlung, nicht mit normalen Anspruchspapieren. Sinkt die Kultur, werden Exklaven-Pflöcke wie alle anderen Pflöcke während einer {Eigentumskrise|Property Crisis} zurückgenommen.</target>
       </trans-unit>
     </body>
   </file>
