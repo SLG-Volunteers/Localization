@@ -48,23 +48,23 @@ Contracts have a set time length they must be completed within, determined when 
 
 Any payment offered for a contract will be held in a special Escrow {Bank Account|Bank Accounts} while the contract is active.  If the contract is completed successfully, that payment will be transferred to the contractor, and if it fails it will be refunded to the client.  A deposit can also be collected by the contractor, which will be held in escrow and refunded to the contractor upon successful completion, or given to the client upon failure.
   </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">
+        <target state="translated">
 Egy szerződés közzétételekor a záradékok száma tetszés szerint változtatható, és minden egyes záradék úgy konfigurálható, hogy leírja a kért feladatot.  A szerződés csak akkor tekinthető teljesítettnek, ha minden záradéknak eleget tettek.
 
 Ha az „Automatikus elfogadás” opció be van jelölve, a rendszer automatikusan észleli a szerződések teljesítését.  Például, ha egy szerződés két pont közötti út építésére vonatkozik, a munkát végző vállalkozó megnyithatja a szerződést az oldalsó menüben, és megnyomhatja a „Munkavégzés befejezve” gombot, ami elindít egy ellenőrzést, hogy a munka valóban befejeződött-e. Ha igen, a szerződés a megállapodásnak megfelelően kifizetésre kerül, és automatikusan lezárul.
 
-Az „Egyéni feltétel” egy speciális záradék, amely lehetővé teszi a játékosok számára, hogy szavakkal leírják, mit szeretnének elvégezni. Ha egy szerződés tartalmaz ilyen záradékot, azt a megrendelőnek manuálisan kell jóváhagynia (az „automatikus elfogadás” jelölőnégyzetet nem szabad bejelölni), mivel az automatikus felismerés nem tudja megállapítani, mikor fejeződött be a munka.
+Az „Egyéni feltétel” egy speciális záradék, amely lehetővé teszi a játékosok számára, hogy szavakkal leírják, mit szeretnének elvégeztetni. Ha egy szerződés tartalmaz ilyen záradékot, azt a megrendelőnek manuálisan kell jóváhagynia (az „automatikus elfogadás” jelölőnégyzetet nem szabad bejelölni), mivel az automatikus felismerés nem tudja megállapítani, mikor fejeződött be a munka.
   
-Ha az automatikus felismerés nincs bejelölve, a vállalkozó akkor kattint a „Feladat befejezve” gombra, amikor úgy véli, hogy a feladat elkészült, majd a vállalkozó elfogadja vagy elutasítja a befejezést. Az automatikus elfogadás nélküli szerződések nagyobb bizalmat igényelnek a polgárok között, mivel nincs garancia arra, hogy a vállalkozó őszintén elfogadja a befejezett feladatot. A polgároknak javasoljuk, hogy ilyen helyzetekben a {Hírnév} értékét használják a bizalom megállapításához.
+Ha az automatikus felismerés nincs bejelölve, a megbízó akkor kattint a „Feladat befejezve” gombra, amikor úgy véli, hogy a feladat elkészült, majd a megbízó elfogadhatja vagy elutasíthatja a befejezést. Az automatikus elfogadás nélküli szerződések nagyobb bizalmat igényelnek a polgárok között, mivel nincs garancia arra, hogy a megbízó őszintén elfogadja a befejezett feladatot. A polgároknak javasoljuk, hogy ilyen helyzetekben a {Hírnév} értékét használják a megbízhatóság megállapításához.
 
-A szerződéseknek van egy meghatározott időtartamuk, amelyen belül be kell fejezni őket; ezt a szerződés közzétételekor határozzák meg. Ezen felül a szerződéseket úgy is beállíthatják, hogy ismétlődő munkák esetén megismétlődjenek. Ha ez engedélyezve van, a szerződés minden elfogadásakor az ismétlési számláló értéke eggyel csökken.
+A szerződéseknek van egy meghatározott időtartamuk, amelyen belül be kell fejezni őket; ezt a szerződés közzétételekor határozzák meg. Ezen felül a szerződéseket úgy is beállíthatják, hogy ismétlődő munkák esetén ismétlődjenek. Ha ez engedélyezve van, a szerződés minden elfogadásakor az ismétlési számláló értéke eggyel csökken.
 
 A szerződésért felajánlott bármely fizetést a szerződés érvényességi ideje alatt egy speciális letéti {bankszámlán|bankszámlákon} tartják.  Ha a szerződés sikeresen teljesül, a fizetést átutalják a vállalkozónak, ha pedig nem sikerül, azt visszatérítik az ügyfélnek.  A vállalkozó előleget is kérhet, amelyet letétben tartanak, és a sikeres teljesítés esetén visszatérítenek a vállalkozónak, vagy a sikertelenség esetén az ügyfélnek adják át.
   </target>
       </trans-unit>
       <trans-unit id="7" xml:space="preserve">
         <source xml:space="preserve">Work Parties</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Munkacsoportok</target>
+        <target state="needs-translation">Munkacsoportok</target>
       </trans-unit>
       <trans-unit id="8" xml:space="preserve">
         <source xml:space="preserve">
@@ -74,8 +74,8 @@ After posting a work party, Laborers can join the project at the Contract Board.
 
 When setting the Work desired, the poster of the work party can decide to hire for labor, resources, or both. Any citizen who contributes to the work party will receive a share of the payment based on the amount of work they provided. By assigning additional Weight to a particular job in a work party, that job will receive a higher share of the payment.
 </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">
-A {munkacsoportok} szintén kihirdethetők a Szerződésfalon, ami lehetővé teszi olyan feladatok létrehozását, amelyeket több más polgár is elvégezhet, ellentétben a szerződésekkel, amelyek kizárólag két fél közötti megállapodást jelentenek. Mielőtt egy munkacsoportot kihirdetne, a polgárnak el kell indítania egy munkamegbízást a saját kézműves asztalán.
+        <target state="translated">
+A {munkacsoportok} szintén kihirdethetők a Szerződésfalon, ami lehetővé teszi olyan feladatok létrehozását, amelyeket több polgár is elvégezhet, ellentétben a szerződésekkel, amelyek kizárólag két fél közötti megállapodást jelentenek. Mielőtt egy munkacsoportot kihirdetne, a polgárnak el kell indítania egy munkamegbízást a saját kézműves asztalán.
 
 A munkacsoport közzététele után a munkások csatlakozhatnak a projekthez a szerződésfalon. Alapértelmezés szerint bárki csatlakozhat a munkacsoporthoz munkásként, de meghatározhatók egyedi szerepkörökre vonatkozó követelmények, illetve általános feltételek a csatlakozáshoz. Ha be van jelölve a „Szerepkörök bővítése teljesség esetén” opció, akkor automatikusan hely szabadul fel új munkások számára, amikor minden szerepkör betöltődik.
 
@@ -94,7 +94,7 @@ There are a variety of Payment options for a work party, and multiple payment op
 
 - When granting a {Title|Titles} as payment, the citizen posting the contract must be a title manager for the title being offered. All citizens who contribute the minimum amount will be granted the new title. The Access Type determines if they will become a title manager or title user.
 </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">
+        <target state="needs-translation">
 A munkacsoportok számára számos fizetési lehetőség áll rendelkezésre, és egy adott munkacsoport számára többféle fizetési lehetőség is felajánlható.
 
 - Ha {Pénznem} fizetést ajánlasz fel, akkor választhatod a „Pay as you Go” (Fizess menet közben) opciót, amelynek keretében a munkások munkájuk elvégzése után azonnal megkapják a fizetésüket, ahelyett, hogy a szerződés lejártakor egyösszegű kifizetést kapnának.
@@ -108,12 +108,12 @@ A munkacsoportok számára számos fizetési lehetőség áll rendelkezésre, é
       </trans-unit>
       <trans-unit id="10" xml:space="preserve">
         <source xml:space="preserve">The Contract Board Component allows citizens to post or accept contracts and work party offers.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">A Szerződéses Tábla komponens segítségével a polgárok szerződéseket és munkalehetőségeket tehetnek közzé, illetve fogadhatnak el.</target>
+        <target state="needs-translation">A Szerződéses Tábla komponens segítségével a polgárok szerződéseket és munkalehetőségeket tehetnek közzé, illetve fogadhatnak el.</target>
       </trans-unit>
       <trans-unit id="11" xml:space="preserve">
         <source xml:space="preserve">The Credit Component allows citizens to set the currency and bank account for all transactions on an object they own.
   </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">A Credit Component segítségével a polgárok meghatározhatják a pénznemet és a bankszámlát minden olyan tranzakcióhoz, amely egy általuk birtokolt objektummal kapcsolatos.
+        <target state="needs-translation">A Credit Component segítségével a polgárok meghatározhatják a pénznemet és a bankszámlát minden olyan tranzakcióhoz, amely egy általuk birtokolt objektummal kapcsolatos.
   </target>
       </trans-unit>
       <trans-unit id="12" xml:space="preserve">
