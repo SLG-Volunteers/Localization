@@ -72534,553 +72534,729 @@ To play here you need to switch to a different game branch, check our discord fo
       </trans-unit>
       <trans-unit id="Create a heavy rain storm, for you only.">
         <source xml:space="preserve">Create a heavy rain storm, for you only.</source>
+        <target state="translated">为你一人，制造一场暴雨。</target>
         <note>Help text for chat command /heavyrain</note>
       </trans-unit>
       <trans-unit id="Create some clouds, for you only.">
         <source xml:space="preserve">Create some clouds, for you only.</source>
+        <target state="translated">为你一人，制造几朵云。</target>
         <note>Help text for chat command /cloudy</note>
       </trans-unit>
       <trans-unit id="Create some fog, for you only.">
         <source xml:space="preserve">Create some fog, for you only.</source>
+        <target state="translated">为你一人制造一片薄雾。</target>
         <note>Help text for chat command /foggy</note>
       </trans-unit>
       <trans-unit id="Put your weather back on the shared server weather.">
         <source xml:space="preserve">Put your weather back on the shared server weather.</source>
+        <target state="translated">将您的天气数据恢复到共享服务器 weather 上。</target>
         <note>Help text for chat command /reset</note>
       </trans-unit>
       <trans-unit id="The catalyst this filter consumes: how many are stocked in the linked inventories, and the charge left on the loaded one.">
         <source xml:space="preserve">The catalyst this filter consumes: how many are stocked in the linked inventories, and the charge left on the loaded one.</source>
+        <target state="translated">该过滤器消耗的催化剂：链接的库存中存有多少，以及已装载的催化剂还剩多少电量。</target>
       </trans-unit>
       <trans-unit id="Catalyst">
         <source xml:space="preserve">Catalyst</source>
+        <target state="translated">催化剂</target>
       </trans-unit>
       <trans-unit id="Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.">
         <source xml:space="preserve">Solid byproducts captured by this filter: each fills up as fluid is processed and is emitted as a block when full.</source>
+        <target state="translated">该过滤器捕获的固体副产品：随着流体的处理，每个容器会逐渐填满，并会在装满后以块状形式排出。</target>
       </trans-unit>
       <trans-unit id="Squash Population Threshold">
         <source xml:space="preserve">Squash Population Threshold</source>
+        <target state="translated">粉碎人口阈值</target>
       </trans-unit>
       <trans-unit id="Squash Max Deferral Hours">
         <source xml:space="preserve">Squash Max Deferral Hours</source>
+        <target state="translated">最大可压缩延迟时长（小时）</target>
       </trans-unit>
       <trans-unit id="Skip the hourly stats squash while online player count exceeds this, since the LiteDB churn it causes competes with live gameplay for GC time. Set to 0 to disable.">
         <source xml:space="preserve">Skip the hourly stats squash while online player count exceeds this, since the LiteDB churn it causes competes with live gameplay for GC time. Set to 0 to disable.</source>
       </trans-unit>
       <trans-unit id="Even if the server stays busy, force a squash after this many hours so the backlog can't grow unbounded.">
         <source xml:space="preserve">Even if the server stays busy, force a squash after this many hours so the backlog can't grow unbounded.</source>
+        <target state="translated">即使服务器一直处于繁忙状态，也应在经过这几个小时后强制进行合并，以防止积压任务无限增长。</target>
       </trans-unit>
       <trans-unit id="Sets a pollution layer value (soil/heavymineral/chemical/acidrain), on your claim or on every claim within a radius.">
         <source xml:space="preserve">Sets a pollution layer value (soil/heavymineral/chemical/acidrain), on your claim or on every claim within a radius.</source>
+        <target state="translated">在您的矿权地或半径范围内的所有矿权地上设置污染层值（土壤/重矿物/化学物质/酸雨）。</target>
         <note>Help text for chat command /set</note>
       </trans-unit>
       <trans-unit id="Removes all pollution of one layer (soil/heavymineral/chemical/acidrain), on your claim or within a radius.">
         <source xml:space="preserve">Removes all pollution of one layer (soil/heavymineral/chemical/acidrain), on your claim or within a radius.</source>
+        <target state="translated">清除您所拥有的矿区或其一定半径范围内某一层（土壤/重矿物/化学物质/酸雨）的所有污染。</target>
         <note>Help text for chat command /clear</note>
       </trans-unit>
       <trans-unit id="Queues decontamination of a pollution layer (soil/heavymineral/chemical), on your claim or within a radius.">
         <source xml:space="preserve">Queues decontamination of a pollution layer (soil/heavymineral/chemical), on your claim or within a radius.</source>
+        <target state="translated">对您矿权区或其周边一定半径范围内的污染层（土壤/重矿物/化学物质）进行清除处理。</target>
         <note>Help text for chat command /decon</note>
       </trans-unit>
       <trans-unit id="setdecon">
         <source xml:space="preserve">setdecon</source>
+        <target state="translated">设置去污</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Sets the queued decontamination (soil/heavymineral/chemical), on your claim or within a radius.">
         <source xml:space="preserve">Sets the queued decontamination (soil/heavymineral/chemical), on your claim or within a radius.</source>
+        <target state="translated">在您的矿区或指定半径范围内，设置待处理的净化任务（土壤/重矿物/化学物质）。</target>
         <note>Help text for chat command /setdecon</note>
       </trans-unit>
       <trans-unit id="Waste product from concentrating ore. When stored improperly the run-off will create heavy mineral pollution; killing nearby plants and seeping into the water supply. Burying it does nothing; only sealed containment holds it back.">
         <source xml:space="preserve">Waste product from concentrating ore. When stored improperly the run-off will create heavy mineral pollution; killing nearby plants and seeping into the water supply. Burying it does nothing; only sealed containment holds it back.</source>
+        <target state="translated">选矿过程中的废料。若储存不当，渗滤液会造成重金属污染，导致附近植物死亡，并渗入供水系统。将其掩埋毫无作用；只有密封的储存设施才能有效控制其扩散。</target>
       </trans-unit>
       <trans-unit id="A heap of generic, worthless leftovers — none of it valuable enough to recover. Unsightly and a source of soil pollution; burying it does nothing, store it in proper garbage containment to hold the effect back.">
         <source xml:space="preserve">A heap of generic, worthless leftovers — none of it valuable enough to recover. Unsightly and a source of soil pollution; burying it does nothing, store it in proper garbage containment to hold the effect back.</source>
+        <target state="translated">一堆普通且毫无价值的残渣——其中没有任何东西值得回收。既影响美观，又是土壤污染的来源；掩埋毫无作用，应将其存放在适当的垃圾储存设施中以控制其影响。</target>
       </trans-unit>
       <trans-unit id="Abundant: Advanced Baking">
         <source xml:space="preserve">Abundant: Advanced Baking</source>
+        <target state="translated">丰盛：高级烘焙</target>
       </trans-unit>
       <trans-unit id="Carbon Enrichment: Advanced Smelting">
         <source xml:space="preserve">Carbon Enrichment: Advanced Smelting</source>
+        <target state="translated">碳富集：高级冶炼</target>
       </trans-unit>
       <trans-unit id="Coastal Rock: Advanced Masonry">
         <source xml:space="preserve">Coastal Rock: Advanced Masonry</source>
+        <target state="translated">海岸岩：高级砌体</target>
       </trans-unit>
       <trans-unit id="Crude Refining: Oil Drilling">
         <source xml:space="preserve">Crude Refining: Oil Drilling</source>
+        <target state="translated">原油炼制：石油钻探</target>
       </trans-unit>
       <trans-unit id="Deeper Pockets: Self Improvement">
         <source xml:space="preserve">Deeper Pockets: Self Improvement</source>
+        <target state="translated">更充裕的钱包：自我提升</target>
       </trans-unit>
       <trans-unit id="Focused Workflow: Paper Milling">
         <source xml:space="preserve">Focused Workflow: Paper Milling</source>
+        <target state="translated">重点工作流程：造纸</target>
       </trans-unit>
       <trans-unit id="Focused Workflow: Cutting Edge Cooking">
         <source xml:space="preserve">Focused Workflow: Cutting Edge Cooking</source>
+        <target state="translated">高效工作流程：尖端烹饪技艺</target>
       </trans-unit>
       <trans-unit id="Frugal Workspace: Paper Milling">
         <source xml:space="preserve">Frugal Workspace: Paper Milling</source>
+        <target state="translated">节俭的工作空间：造纸</target>
       </trans-unit>
       <trans-unit id="Frugal Workspace: Cutting Edge Cooking">
         <source xml:space="preserve">Frugal Workspace: Cutting Edge Cooking</source>
+        <target state="translated">节俭的工作空间：前沿烹饪</target>
       </trans-unit>
       <trans-unit id="Fruit Centric: Advanced Baking">
         <source xml:space="preserve">Fruit Centric: Advanced Baking</source>
+        <target state="translated">以水果为主题：高级烘焙</target>
       </trans-unit>
       <trans-unit id="Fuel Focus: Oil Drilling">
         <source xml:space="preserve">Fuel Focus: Oil Drilling</source>
+        <target state="translated">能源聚焦：石油钻探</target>
       </trans-unit>
       <trans-unit id="Fully Staffed: Advanced Cooking">
         <source xml:space="preserve">Fully Staffed: Advanced Cooking</source>
+        <target state="translated">师资齐备：高级烹饪</target>
       </trans-unit>
       <trans-unit id="Glutton: Self Improvement">
         <source xml:space="preserve">Glutton: Self Improvement</source>
+        <target state="translated">大胃袋：自我提升</target>
       </trans-unit>
       <trans-unit id="Improved Extraction: Oil Drilling">
         <source xml:space="preserve">Improved Extraction: Oil Drilling</source>
+        <target state="translated">增产采油：石油钻探</target>
       </trans-unit>
       <trans-unit id="Ina Bowl: Advanced Cooking">
         <source xml:space="preserve">Ina Bowl: Advanced Cooking</source>
+        <target state="translated">一碗料理：高级烹饪</target>
       </trans-unit>
       <trans-unit id="Lavish Workspace: Paper Milling">
         <source xml:space="preserve">Lavish Workspace: Paper Milling</source>
+        <target state="translated">奢华的工作空间：造纸</target>
       </trans-unit>
       <trans-unit id="Lavish Workspace: Cutting Edge Cooking">
         <source xml:space="preserve">Lavish Workspace: Cutting Edge Cooking</source>
+        <target state="translated">奢华工作空间：前沿烹饪</target>
       </trans-unit>
       <trans-unit id="Metallurgy Improvements: Advanced Smelting">
         <source xml:space="preserve">Metallurgy Improvements: Advanced Smelting</source>
+        <target state="translated">冶金技术改进：高级冶炼</target>
       </trans-unit>
       <trans-unit id="Nature Adventurer: Self Improvement">
         <source xml:space="preserve">Nature Adventurer: Self Improvement</source>
+        <target state="translated">自然探险家：自我提升</target>
       </trans-unit>
       <trans-unit id="Parallel Processing: Paper Milling">
         <source xml:space="preserve">Parallel Processing: Paper Milling</source>
+        <target state="translated">并行处理：造纸</target>
       </trans-unit>
       <trans-unit id="Parallel Processing: Cutting Edge Cooking">
         <source xml:space="preserve">Parallel Processing: Cutting Edge Cooking</source>
+        <target state="translated">并行处理：前沿烹饪</target>
       </trans-unit>
       <trans-unit id="Refined Scraps: Advanced Cooking">
         <source xml:space="preserve">Refined Scraps: Advanced Cooking</source>
+        <target state="translated">精致剩菜：高级烹饪</target>
       </trans-unit>
       <trans-unit id="Roadworks: Basic Engineering">
         <source xml:space="preserve">Roadworks: Basic Engineering</source>
+        <target state="translated">道路施工：基础工程</target>
       </trans-unit>
       <trans-unit id="Roasted: Campfire Cooking">
         <source xml:space="preserve">Roasted: Campfire Cooking</source>
+        <target state="translated">烘烤：篝火烹饪</target>
       </trans-unit>
       <trans-unit id="Rolling Steel: Advanced Smelting">
         <source xml:space="preserve">Rolling Steel: Advanced Smelting</source>
+        <target state="translated">轧制钢：高级冶炼</target>
       </trans-unit>
       <trans-unit id="Sharp Blades: Advanced Masonry">
         <source xml:space="preserve">Sharp Blades: Advanced Masonry</source>
+        <target state="translated">锋利刀刃：高级砌体</target>
       </trans-unit>
       <trans-unit id="Side Dishes: Campfire Cooking">
         <source xml:space="preserve">Side Dishes: Campfire Cooking</source>
+        <target state="translated">配菜：篝火烹饪</target>
       </trans-unit>
       <trans-unit id="Smooth Stone: Advanced Masonry">
         <source xml:space="preserve">Smooth Stone: Advanced Masonry</source>
+        <target state="translated">光滑石材：高级砌体</target>
       </trans-unit>
       <trans-unit id="Steel Processing: Advanced Smelting">
         <source xml:space="preserve">Steel Processing: Advanced Smelting</source>
+        <target state="translated">钢铁加工：高级冶炼</target>
       </trans-unit>
       <trans-unit id="Stew Gourmand: Campfire Cooking">
         <source xml:space="preserve">Stew Gourmand: Campfire Cooking</source>
+        <target state="translated">美食炖锅：篝火烹饪</target>
       </trans-unit>
       <trans-unit id="Stuff It: Advanced Baking">
         <source xml:space="preserve">Stuff It: Advanced Baking</source>
+        <target state="translated">填馅：高级烘焙</target>
       </trans-unit>
       <trans-unit id="Sub Terrain Sourced: Advanced Masonry">
         <source xml:space="preserve">Sub Terrain Sourced: Advanced Masonry</source>
+        <target state="translated">地下取材：高级砌体</target>
       </trans-unit>
       <trans-unit id="Synthetic Materials: Oil Drilling">
         <source xml:space="preserve">Synthetic Materials: Oil Drilling</source>
+        <target state="translated">合成材料：石油钻探</target>
       </trans-unit>
       <trans-unit id="Take Out: Advanced Cooking">
         <source xml:space="preserve">Take Out: Advanced Cooking</source>
+        <target state="translated">打包外带：高级烹饪</target>
       </trans-unit>
       <trans-unit id="Top It: Advanced Baking">
         <source xml:space="preserve">Top It: Advanced Baking</source>
+        <target state="translated">加顶料：高级烘焙</target>
       </trans-unit>
       <trans-unit id="Urban Traveller: Self Improvement">
         <source xml:space="preserve">Urban Traveller: Self Improvement</source>
+        <target state="translated">都市旅行者：自我提升</target>
       </trans-unit>
       <trans-unit id="Using Scraps: Campfire Cooking">
         <source xml:space="preserve">Using Scraps: Campfire Cooking</source>
+        <target state="translated">物尽其用：篝火烹饪</target>
       </trans-unit>
       <trans-unit id="Vehicular Design: Basic Engineering">
         <source xml:space="preserve">Vehicular Design: Basic Engineering</source>
+        <target state="translated">车辆设计：基础工程</target>
       </trans-unit>
       <trans-unit id="Wateristheway: Basic Engineering">
         <source xml:space="preserve">Wateristheway: Basic Engineering</source>
+        <target state="translated">水到渠成：基础工程</target>
       </trans-unit>
       <trans-unit id="Windequalsenergy: Basic Engineering">
         <source xml:space="preserve">Windequalsenergy: Basic Engineering</source>
+        <target state="translated">御风为能：基础工程</target>
       </trans-unit>
       <trans-unit id="A mix of electronic scrap, requires further processing through a recycler to retrieve precious minerals.">
         <source xml:space="preserve">A mix of electronic scrap, requires further processing through a recycler to retrieve precious minerals.</source>
+        <target state="translated">这是一种电子废料的混合物，需要由回收企业进行进一步处理，才能提取其中的贵重矿物。</target>
       </trans-unit>
       <trans-unit id="Can you carry as much as a bear! Not really, but it helps you carry more.">
         <source xml:space="preserve">Can you carry as much as a bear! Not really, but it helps you carry more.</source>
+        <target state="translated">你能像熊一样背那么多东西吗？其实不能，但这确实能帮你背更多东西。</target>
       </trans-unit>
       <trans-unit id="A survival backpack that offers more support than the basic backpack.">
         <source xml:space="preserve">A survival backpack that offers more support than the basic backpack.</source>
+        <target state="translated">一款比普通背包提供更多支撑的生存背包。</target>
       </trans-unit>
       <trans-unit id="Snug work boots with side zippers.">
         <source xml:space="preserve">Snug work boots with side zippers.</source>
+        <target state="translated">侧面带拉链的合脚工作靴。</target>
       </trans-unit>
       <trans-unit id="Also called chapeau a bec, or Billed Hat in France due to its bird-beak like appearance.">
         <source xml:space="preserve">Also called chapeau a bec, or Billed Hat in France due to its bird-beak like appearance.</source>
+        <target state="translated">因其外形酷似鸟喙，它在法国也被称为 chapeau à bec，即“喙帽”（Billed Hat）。</target>
       </trans-unit>
       <trans-unit id="A steel hardhat with a light source for the darkest places.">
         <source xml:space="preserve">A steel hardhat with a light source for the darkest places.</source>
+        <target state="translated">一款带光源的钢盔，专为最黑暗的地方设计。</target>
       </trans-unit>
       <trans-unit id="Boots with rubber soles and thermal insulation for comfort while staying durable.">
         <source xml:space="preserve">Boots with rubber soles and thermal insulation for comfort while staying durable.</source>
+        <target state="translated">这款靴子采用橡胶鞋底，并具有保暖功能，既舒适又耐用。</target>
       </trans-unit>
       <trans-unit id="Waterproof rubber sole boots with synthetic lining that provides protection against the elements when working in the fields.">
         <source xml:space="preserve">Waterproof rubber sole boots with synthetic lining that provides protection against the elements when working in the fields.</source>
+        <target state="translated">这款防水橡胶底靴内衬合成材料，可在田间作业时抵御恶劣天气。</target>
       </trans-unit>
       <trans-unit id="A wide-brimmed straw hat designed to provide protection from the sun.">
         <source xml:space="preserve">A wide-brimmed straw hat designed to provide protection from the sun.</source>
+        <target state="translated">一款宽檐草帽，专为防晒而设计。</target>
       </trans-unit>
       <trans-unit id="An iron hardhat with a light source for the darkest places.">
         <source xml:space="preserve">An iron hardhat with a light source for the darkest places.</source>
+        <target state="translated">一款带光源的铁制安全帽，专为最黑暗的地方设计。</target>
       </trans-unit>
       <trans-unit id="Basic footwear that helps reduce the strain of walking longer distances.">
         <source xml:space="preserve">Basic footwear that helps reduce the strain of walking longer distances.</source>
+        <target state="translated">一款基础款鞋履，有助于减轻长距离行走带来的疲劳。</target>
       </trans-unit>
       <trans-unit id="Comfortable sandals with extra traction to avoid slipping.">
         <source xml:space="preserve">Comfortable sandals with extra traction to avoid slipping.</source>
+        <target state="translated">舒适的凉鞋，具有额外的防滑性能，可防止打滑。</target>
       </trans-unit>
       <trans-unit id="A thick leather apron that provides protection from the occasional chunk of flying metal when hammering on an anvil.">
         <source xml:space="preserve">A thick leather apron that provides protection from the occasional chunk of flying metal when hammering on an anvil.</source>
+        <target state="translated">一条厚实的皮质围裙，在铁砧上敲打时，可防备偶尔飞溅的金属块。</target>
       </trans-unit>
       <trans-unit id="Heavy duty steel-toed boots.">
         <source xml:space="preserve">Heavy duty steel-toed boots.</source>
+        <target state="translated">重型钢头靴。</target>
       </trans-unit>
       <trans-unit id="Two-toned suede shoes.">
         <source xml:space="preserve">Two-toned suede shoes.</source>
+        <target state="translated">双色麂皮鞋。</target>
       </trans-unit>
       <trans-unit id="A lighter pack with outside straps that keep spare tools within easy reach.">
         <source xml:space="preserve">A lighter pack with outside straps that keep spare tools within easy reach.</source>
+        <target state="translated">一款更轻便的背包，配有外部绑带，可将备用工具固定在触手可及之处。</target>
       </trans-unit>
       <trans-unit id="Agriculture Research Paper Basic">
         <source xml:space="preserve">Agriculture Research Paper Basic</source>
+        <target state="translated">基础农业研究论文</target>
       </trans-unit>
       <trans-unit id="Gathering Research Paper Advanced">
         <source xml:space="preserve">Gathering Research Paper Advanced</source>
+        <target state="translated">高级采集研究论文</target>
       </trans-unit>
       <trans-unit id="Layout Defaults Applied">
         <source xml:space="preserve">Layout Defaults Applied</source>
+        <target state="translated">已应用版式默认设置</target>
       </trans-unit>
       <trans-unit id="Your weather is back on the shared server weather.">
         <source xml:space="preserve">Your weather is back on the shared server weather.</source>
+        <target state="translated">您的天气功能已恢复到共享服务器上的“天气”栏目。</target>
       </trans-unit>
       <trans-unit id="Weather set to {0} for you only. Use /myweather reset to rejoin everyone.">
         <source xml:space="preserve">Weather set to <ph id="0">{0}</ph> for you only. Use /myweather reset to rejoin everyone.</source>
+        <target state="translated">天气已为您单独设置为 <ph id="0">{0}</ph> . 使用 /myweather reset 命令即可重新加入大家。</target>
       </trans-unit>
       <trans-unit id="light rain">
         <source xml:space="preserve">light rain</source>
+        <target state="translated">小雨</target>
       </trans-unit>
       <trans-unit id="a heavy rain storm">
         <source xml:space="preserve">a heavy rain storm</source>
+        <target state="translated">一场暴雨</target>
       </trans-unit>
       <trans-unit id="clouds">
         <source xml:space="preserve">clouds</source>
+        <target state="translated">云</target>
       </trans-unit>
       <trans-unit id="fog">
         <source xml:space="preserve">fog</source>
+        <target state="translated">雾</target>
       </trans-unit>
       <trans-unit id="MyWeather">
         <source xml:space="preserve">MyWeather</source>
+        <target state="translated">我的天气</target>
       </trans-unit>
       <trans-unit id="Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone.">
         <source xml:space="preserve">Sun stopped for you only. Use /mytime resume to start it moving again, or /mytime reset to rejoin everyone.</source>
+        <target state="translated">太阳只为你停下。使用 /mytime resume 命令让它重新开始移动，或使用 /mytime reset 命令重新加入大家。</target>
       </trans-unit>
       <trans-unit id="Your sun is moving again.">
         <source xml:space="preserve">Your sun is moving again.</source>
+        <target state="translated">你的太阳又开始移动了。</target>
       </trans-unit>
       <trans-unit id="Your sky is back on the shared world time.">
         <source xml:space="preserve">Your sky is back on the shared world time.</source>
+        <target state="translated">您的“天空”已恢复为共享世界时间。</target>
       </trans-unit>
       <trans-unit id="Sun moved to {0:0.#}h for you only, and keeps moving from there. Use /mytime reset to rejoin everyone.">
         <source xml:space="preserve">Sun moved to <ph id="0">{0:0.#}</ph>h for you only, and keeps moving from there. Use /mytime reset to rejoin everyone.</source>
+        <target state="translated">太阳已仅为你个人移动到 <ph id="0">{0:0.#}</ph>h，并会从该时间继续运行。使用 /mytime reset 可重新与大家同步。</target>
       </trans-unit>
       <trans-unit id="MyTime">
         <source xml:space="preserve">MyTime</source>
+        <target state="translated">我的时间</target>
       </trans-unit>
       <trans-unit id="Building dimensions must be between 1 and {0}.">
         <source xml:space="preserve">Building dimensions must be between 1 and <ph id="0">{0}</ph>.</source>
+        <target state="translated">建筑尺寸必须在 1 到 <ph id="0">{0}</ph> 之间。</target>
       </trans-unit>
       <trans-unit id="Stories must be between 1 and {0}.">
         <source xml:space="preserve">Stories must be between 1 and <ph id="0">{0}</ph>.</source>
+        <target state="translated">故事的字数必须在1到 <ph id="0">{0}</ph> 之间.</target>
       </trans-unit>
       <trans-unit id="Building would exceed the world height.">
         <source xml:space="preserve">Building would exceed the world height.</source>
+        <target state="translated">该建筑的高度将超过世界最高纪录。</target>
       </trans-unit>
       <trans-unit id="Sun stopped at {0:0}h for every player. Use /time resume to start it moving again.">
         <source xml:space="preserve">Sun stopped at <ph id="0">{0:0}</ph>h for every player. Use /time resume to start it moving again.</source>
+        <target state="translated">太阳对每位玩家都暂停了 <ph id="0">{0:0}</ph>小时。使用 /time resume 命令使其继续运行。</target>
       </trans-unit>
       <trans-unit id="Sun moving again from {0:0}h, for every player.">
         <source xml:space="preserve">Sun moving again from <ph id="0">{0:0}</ph>h, for every player.</source>
+        <target state="translated">太阳再次从 <ph id="0">{0:0}</ph>h 处移动，适用于每位玩家。</target>
       </trans-unit>
       <trans-unit id="Sky back on the world clock at {0:0}h, for every player.">
         <source xml:space="preserve">Sky back on the world clock at <ph id="0">{0:0}</ph>h, for every player.</source>
+        <target state="translated">所有玩家的世界时间均将恢复为 <ph id="0">{0:0}</ph>时。</target>
       </trans-unit>
       <trans-unit id="Sun moved to {0:0}h, still stopped for every player.">
         <source xml:space="preserve">Sun moved to <ph id="0">{0:0}</ph>h, still stopped for every player.</source>
+        <target state="translated">太阳移到了 <ph id="0">{0:0}</ph>h处，但仍然会为每位玩家停下。</target>
       </trans-unit>
       <trans-unit id="Sun moved to {0:0}h for every player, and keeps moving from there.">
         <source xml:space="preserve">Sun moved to <ph id="0">{0:0}</ph>h for every player, and keeps moving from there.</source>
+        <target state="translated">对于每位玩家，太阳都会移动到 <ph id="0">{0:0}</ph>h 处，并从那里继续移动。</target>
       </trans-unit>
       <trans-unit id="Apply tag config to other recipes">
         <source xml:space="preserve">Apply tag config to other recipes</source>
+        <target state="translated">将标签配置应用到其他配方中</target>
       </trans-unit>
       <trans-unit id="Synthetic Phosphate Fertilizer">
         <source xml:space="preserve">Synthetic Phosphate Fertilizer</source>
+        <target state="translated">合成磷酸盐肥料</target>
       </trans-unit>
       <trans-unit id="Dendrology Research Paper Advanced Hull Planks">
         <source xml:space="preserve">Dendrology Research Paper Advanced Hull Planks</source>
+        <target state="translated">树木学研究论文：《高级船体板》</target>
       </trans-unit>
       <trans-unit id="Cancelled — collect the remaining items to remove it from the table.">
         <source xml:space="preserve">Cancelled — collect the remaining items to remove it from the table.</source>
+        <target state="translated">已取消——收集剩余的物品，将其从桌上移走。</target>
       </trans-unit>
       <trans-unit id="Alternative Recipes">
         <source xml:space="preserve">Alternative Recipes</source>
+        <target state="translated">其他食谱</target>
       </trans-unit>
       <trans-unit id="(does not apply to crafting labor)">
         <source xml:space="preserve">(does not apply to crafting labor)</source>
       </trans-unit>
       <trans-unit id="Carry Weight: {0}">
         <source xml:space="preserve">Carry Weight: <ph id="0">{0}</ph></source>
+        <target state="translated">负重： <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Max Calories: {0}">
         <source xml:space="preserve">Max Calories: <ph id="0">{0}</ph></source>
+        <target state="translated">最大卡路里： <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Calorie Cost: {0} {1}">
         <source xml:space="preserve">Calorie Cost: <ph id="0">{0}</ph> <ph id="1">{1}</ph></source>
+        <target state="translated">卡路里消耗：<ph id="0">{0}</ph> <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Movement Speed: {0}">
         <source xml:space="preserve">Movement Speed: <ph id="0">{0}</ph></source>
+        <target state="translated">移动速度：<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Animal Detection Range: {0}">
         <source xml:space="preserve">Animal Detection Range: <ph id="0">{0}</ph></source>
+        <target state="translated">动物探测范围：<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Backpack Slots: {0}">
         <source xml:space="preserve">Backpack Slots: <ph id="0">{0}</ph></source>
+        <target state="translated">背包槽位：<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Carried Slots: {0}">
         <source xml:space="preserve">Carried Slots: <ph id="0">{0}</ph></source>
+        <target state="translated">已开通的插槽：<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Effects When Worn">
         <source xml:space="preserve">Effects When Worn</source>
+        <target state="translated">佩戴时的效果</target>
       </trans-unit>
       <trans-unit id="Nothing to Sort">
         <source xml:space="preserve">Nothing to Sort</source>
+        <target state="translated">无待分类项</target>
       </trans-unit>
       <trans-unit id="&#10;This is an official Eco server provided by Strange Loop Games.&#10;&#10;This server runs an unstable development build that likely contains bugs and technical issues. To play here, you need to switch your game to the same build.">
         <source xml:space="preserve">
 This is an official Eco server provided by Strange Loop Games.
 
 This server runs an unstable development build that likely contains bugs and technical issues. To play here, you need to switch your game to the same build.</source>
+        <target state="translated">这是一个由Strange Loop Games提供的官方Eco服务器。 该服务器运行的是一个不稳定的开发版本，其中可能存在漏洞和技术问题。若要在此处游玩，您需要将游戏切换至相同的版本。</target>
       </trans-unit>
       <trans-unit id="To do so, please right click Eco in Steam, choose 'Properties', go to 'Betas' and select the branch that contains the required build. If you need help to find the correct branch, please ask on our official discord community.">
         <source xml:space="preserve">To do so, please right click Eco in Steam, choose 'Properties', go to 'Betas' and select the branch that contains the required build. If you need help to find the correct branch, please ask on our official discord community.</source>
+        <target state="translated">要这样做，请在 Steam 中右键点击《Eco》，选择“属性”，进入“测试版”选项卡，然后选择包含所需构建版本的分支。如果您需要帮助来找到正确的分支，请在我们的官方 Discord 社区中提问。</target>
       </trans-unit>
       <trans-unit id="To do so, please download the required build from https://play.eco. If you need help to find the correct build, please ask on our official discord community.">
         <source xml:space="preserve">To do so, please download the required build from https://play.eco. If you need help to find the correct build, please ask on our official discord community.</source>
+        <target state="translated">如需操作，请从 https://play.eco 下载所需的构建版本。如果您在查找正确构建版本时需要帮助，请在我们的官方 Discord 社区中提问。</target>
       </trans-unit>
       <trans-unit id="&#10;This is an official Eco server provided by Strange Loop Games.">
         <source xml:space="preserve">
 This is an official Eco server provided by Strange Loop Games.</source>
+        <target state="translated">这是一个由Strange Loop Games提供的官方Eco服务器。</target>
       </trans-unit>
       <trans-unit id="This server runs an unstable development build that likely contains bugs and technical issues. To play here, you need to switch your game to the same build.">
         <source xml:space="preserve">This server runs an unstable development build that likely contains bugs and technical issues. To play here, you need to switch your game to the same build.</source>
+        <target state="translated">该服务器运行的是一个不稳定的开发版本，其中可能存在漏洞和技术问题。若要在此处游玩，您需要将游戏切换至相同的版本。</target>
       </trans-unit>
       <trans-unit id="This server is running a different version. You are running {0} but the server is running {1}.">
         <source xml:space="preserve">This server is running a different version. You are running <ph id="0">{0}</ph> but the server is running <ph id="1">{1}</ph>.</source>
+        <target state="translated">该服务器运行的是另一个版本。您正在运行 <ph id="0">{0}</ph>，但服务器运行的是 <ph id="1">{1}</ph>。</target>
       </trans-unit>
       <trans-unit id="Fly: On">
         <source xml:space="preserve">Fly: On</source>
+        <target state="translated">飞行：开启</target>
       </trans-unit>
       <trans-unit id="Fly: Off">
         <source xml:space="preserve">Fly: Off</source>
+        <target state="translated">飞行：关闭</target>
       </trans-unit>
       <trans-unit id="machine">
         <source xml:space="preserve">machine</source>
+        <target state="translated">机器</target>
       </trans-unit>
       <trans-unit id="Used as Catalyst in">
         <source xml:space="preserve">Used as Catalyst in</source>
+        <target state="translated">用作催化剂用于</target>
       </trans-unit>
       <trans-unit id="Pumping {0}   {1}   {2}">
         <source xml:space="preserve">Pumping <ph id="0">{0}</ph>   <ph id="1">{1}</ph>   <ph id="2">{2}</ph></source>
+        <target state="translated">抽水 <ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} {1} {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="(at {0}%)">
         <source xml:space="preserve">(at <ph id="0">{0}</ph>%)</source>
+        <target state="translated">（占 <ph id="0">{0}</ph>%）</target>
       </trans-unit>
       <trans-unit id="Salinity">
         <source xml:space="preserve">Salinity</source>
+        <target state="translated">盐度</target>
       </trans-unit>
       <trans-unit id="The container's load wouldn't fit back in and is still on the loader.">
         <source xml:space="preserve">The container's load wouldn't fit back in and is still on the loader.</source>
+        <target state="translated">集装箱里的货物无法装回，目前仍堆放在装载机上。</target>
       </trans-unit>
       <trans-unit id="Use the loader's controls to pick up and set down containers.">
         <source xml:space="preserve">Use the loader's controls to pick up and set down containers.</source>
+        <target state="translated">使用装载机的操控装置来拾取和放下集装箱。</target>
       </trans-unit>
       <trans-unit id="{0} pollution set to {1:0.00} on {2} claim(s).">
         <source xml:space="preserve"><ph id="0">{0}</ph> pollution set to <ph id="1">{1:0.00}</ph> on <ph id="2">{2}</ph> claim(s).</source>
+        <target state="translated"><ph id="0">{0}</ph> 污染值设定为 <ph id="1">{1:0.00}</ph>，涉及 <ph id="2">{2}</ph> 项索赔。</target>
       </trans-unit>
       <trans-unit id="{0} decontamination pending set to {1:0.00} on {2} claim(s).">
         <source xml:space="preserve"><ph id="0">{0}</ph> decontamination pending set to <ph id="1">{1:0.00}</ph> on <ph id="2">{2}</ph> claim(s).</source>
+        <target state="translated"><ph id="0">{0}</ph> 待处理的去污操作已设置为 <ph id="1">{1:0.00}</ph>，涉及 <ph id="2">{2}</ph> 项索赔。</target>
       </trans-unit>
       <trans-unit id="Unknown pollution type '{0}'. Use soil, heavymineral, chemical or acidrain.">
         <source xml:space="preserve">Unknown pollution type '<ph id="0">{0}</ph>'. Use soil, heavymineral, chemical or acidrain.</source>
+        <target state="translated">未知污染类型“<ph id="0">{0}</ph>”。请使用“土壤”、“重矿物”、“化学物质”或“酸雨”。</target>
       </trans-unit>
       <trans-unit id="{0} pollution cannot be decontaminated.">
         <source xml:space="preserve"><ph id="0">{0}</ph> pollution cannot be decontaminated.</source>
+        <target state="translated"><ph id="0">{0}</ph> 污染物无法进行去污处理。</target>
       </trans-unit>
       <trans-unit id="Increases Blast Furnace Pollution by {0}.">
         <source xml:space="preserve">Increases Blast Furnace Pollution by <ph id="0">{0}</ph>.</source>
+        <target state="translated">高炉污染增加量为 <ph id="0">{0}</ph>。</target>
       </trans-unit>
       <trans-unit id="It still holds {0} L of {1}, which will spill on the spot — a polluting fluid applies its ground pollution immediately.">
         <source xml:space="preserve">It still holds <ph id="0">{0}</ph> L of <ph id="1">{1}</ph>, which will spill on the spot — a polluting fluid applies its ground pollution immediately.</source>
+        <target state="translated">其中仍存有 <ph id="0">{0}</ph> 升的 <ph id="1">{1}</ph>，一旦泄漏就会当场洒出——这种污染性液体会立即造成地面污染。</target>
       </trans-unit>
       <trans-unit id=" ({0} yield)">
         <source xml:space="preserve"> (<ph id="0">{0}</ph> yield)</source>
+        <target state="translated">(<ph id="0">{0}</ph> 产量)</target>
       </trans-unit>
       <trans-unit id="{0} Output{1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> Output<ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> 输出<ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="{0} is leaking from {1} uncapped pipe end(s), taking flow from the machines on this line — cap them or connect them.">
         <source xml:space="preserve"><ph id="0">{0}</ph> is leaking from <ph id="1">{1}</ph> uncapped pipe end(s), taking flow from the machines on this line — cap them or connect them.</source>
+        <target state="translated"><ph id="0">{0}</ph> 正从 <ph id="1">{1}</ph> 的未封堵管口处泄漏，导致该生产线上的设备流量减少——请将管口封堵或进行连接。</target>
       </trans-unit>
       <trans-unit id="Output {0}: {1} / {2} liters/s{3}">
         <source xml:space="preserve">Output <ph id="0">{0}</ph>: <ph id="1">{1}</ph> / <ph id="2">{2}</ph> liters/s<ph id="3">{3}</ph></source>
+        <target state="translated">输出 <ph id="0">{0}</ph>：<ph id="1">{1}</ph> / <ph id="2">{2}</ph> 升/秒<ph id="3">{3}</ph></target>
       </trans-unit>
       <trans-unit id="Output {0}: {1} liters/s{2}">
         <source xml:space="preserve">Output <ph id="0">{0}</ph>: <ph id="1">{1}</ph> liters/s<ph id="2">{2}</ph></source>
+        <target state="translated">输出 <ph id="0">{0}</ph>：<ph id="1">{1}</ph> 升/秒<ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} supply is the bottleneck: running at {1} of the demanded {2}/s. Feed it more — a stronger or extra pump, or a shorter pipe run — to reach full speed.">
         <source xml:space="preserve"><ph id="0">{0}</ph> supply is the bottleneck: running at <ph id="1">{1}</ph> of the demanded <ph id="2">{2}</ph>/s. Feed it more — a stronger or extra pump, or a shorter pipe run — to reach full speed.</source>
+        <target state="translated"><ph id="0">{0}</ph> 供应是瓶颈：当前运行速度仅为需求量 <ph id="2">{2}</ph>/s 的 <ph id="1">{1}</ph>。增加供应量——例如使用更强劲或额外的泵，或者缩短管道长度——即可达到满负荷运行。</target>
       </trans-unit>
       <trans-unit id="Its intake buffer still holds {0} L of {1}, which will spill on the spot — a polluting fluid applies its ground pollution immediately.">
         <source xml:space="preserve">Its intake buffer still holds <ph id="0">{0}</ph> L of <ph id="1">{1}</ph>, which will spill on the spot — a polluting fluid applies its ground pollution immediately.</source>
+        <target state="translated">其进料缓冲罐中仍存有 <ph id="0">{0}</ph> 升的 <ph id="1">{1}</ph>，这些液体将当场溢出——这种污染性液体会立即造成地面污染。</target>
       </trans-unit>
       <trans-unit id="Buffer: {0} / {1} L">
         <source xml:space="preserve">Buffer: <ph id="0">{0}</ph> / <ph id="1">{1}</ph> L</source>
+        <target state="translated">缓冲区：<ph id="0">{0}</ph> / <ph id="1">{1}</ph> L</target>
       </trans-unit>
       <trans-unit id="Buffer: {0} / {1} L {2}">
         <source xml:space="preserve">Buffer: <ph id="0">{0}</ph> / <ph id="1">{1}</ph> L <ph id="2">{2}</ph></source>
+        <target state="translated">缓冲区：<ph id="0">{0}</ph> / <ph id="1">{1}</ph> L <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="{0} output is blocked — halted until it can drain. Connect its pipe, free room downstream, or check the receiving machine accepts {1}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> output is blocked — halted until it can drain. Connect its pipe, free room downstream, or check the receiving machine accepts <ph id="1">{1}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph> 的输出被阻塞——已暂停，直至能够排空。请连接其管道、腾出下游空间，或检查接收设备是否接受 <ph id="1">{1}</ph>。</target>
       </trans-unit>
       <trans-unit id="{0} pipe is disconnected — running on the buffered {1} L.">
         <source xml:space="preserve"><ph id="0">{0}</ph> pipe is disconnected — running on the buffered <ph id="1">{1}</ph> L.</source>
+        <target state="translated"><ph id="0">{0}</ph> 管道已断开——正在缓冲的 <ph id="1">{1}</ph> L 上运行。</target>
       </trans-unit>
       <trans-unit id="{0} buffer is empty — waiting for supply to arrive.">
         <source xml:space="preserve"><ph id="0">{0}</ph> buffer is empty — waiting for supply to arrive.</source>
+        <target state="translated"><ph id="0">{0}</ph> 缓冲区为空——正在等待补给到达。</target>
       </trans-unit>
       <trans-unit id="{0} supply is below {1} of the demanded {2} L/s — halted, nothing is being consumed. Feed it more with a stronger or extra pump, or a shorter pipe run.">
         <source xml:space="preserve"><ph id="0">{0}</ph> supply is below <ph id="1">{1}</ph> of the demanded <ph id="2">{2}</ph> L/s — halted, nothing is being consumed. Feed it more with a stronger or extra pump, or a shorter pipe run.</source>
+        <target state="translated"><ph id="0">{0}</ph> 的供水量低于 <ph id="1">{1}</ph> 的需求量 <ph id="2">{2}</ph> L/s —— 已停止，目前没有任何消耗。请通过使用更强力的泵或额外的水泵，或者缩短管道长度来增加供水量。</target>
       </trans-unit>
       <trans-unit id="Consuming {0} at {1} of the demanded {2} L/s.">
         <source xml:space="preserve">Consuming <ph id="0">{0}</ph> at <ph id="1">{1}</ph> of the demanded <ph id="2">{2}</ph> L/s.</source>
+        <target state="translated">消耗 <ph id="0">{0}</ph>，占所需 <ph id="2">{2}</ph> L/s 的 <ph id="1">{1}</ph>。</target>
       </trans-unit>
       <trans-unit id="{0}{1}{2} Fresh{3}({4} remaining)">
         <source xml:space="preserve"><ph id="0">{0}</ph><ph id="1">{1}</ph><ph id="2">{2}</ph> Fresh<ph id="3">{3}</ph>(<ph id="4">{4}</ph> remaining)</source>
+        <target state="translated"><ph id="0">{0}</ph><ph id="1">{1}</ph><ph id="2">{2}</ph> 新品<ph id="3">{3}</ph>(<ph id="4">{4}</ph> 剩余)</target>
       </trans-unit>
       <trans-unit id="Approximate value: {0} of the salvage cost of the ingredients actually consumed.">
         <source xml:space="preserve">Approximate value: <ph id="0">{0}</ph> of the salvage cost of the ingredients actually consumed.</source>
+        <target state="translated">近似值：<ph id="0">{0}</ph>，即实际消耗的原料的残值。</target>
       </trans-unit>
       <trans-unit id="Plugin modules are permanent once installed -- destroy the workbench or use /admin clearmodules to clear them.">
         <source xml:space="preserve">Plugin modules are permanent once installed -- destroy the workbench or use /admin clearmodules to clear them.</source>
+        <target state="translated">插件模块一旦安装即为永久性——需销毁工作台或使用 /admin clearmodules 命令才能清除它们。</target>
       </trans-unit>
       <trans-unit id="Interactions: proxied {0} installed-component interaction(s) onto module items.">
         <source xml:space="preserve">Interactions: proxied <ph id="0">{0}</ph> installed-component interaction(s) onto module items.</source>
+        <target state="translated">交互：将 <ph id="0">{0}</ph> 个已安装组件的交互代理到模块项上。</target>
       </trans-unit>
       <trans-unit id="Rejected game value {0} for {1}: not compatible with {2}.">
         <source xml:space="preserve">Rejected game value <ph id="0">{0}</ph> for <ph id="1">{1}</ph>: not compatible with <ph id="2">{2}</ph>.</source>
+        <target state="translated">拒绝了 <ph id="1">{1}</ph> 的游戏值 <ph id="0">{0}</ph>：与 <ph id="2">{2}</ph> 不兼容。</target>
       </trans-unit>
       <trans-unit id="{0} chance of {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> chance of <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> 出现 <ph id="1">{1}</ph> 的概率</target>
       </trans-unit>
       <trans-unit id=" except with {0}">
         <source xml:space="preserve"> except with <ph id="0">{0}</ph></source>
+        <target state="translated">但 <ph id="0">{0}</ph> 除外</target>
       </trans-unit>
       <trans-unit id="Install modules below to apply bonuses to this workbench.">
         <source xml:space="preserve">Install modules below to apply bonuses to this workbench.</source>
+        <target state="translated">安装以下模块，即可为该工作台应用加成效果。</target>
       </trans-unit>
       <trans-unit id="Can't stack more than {0} objects on top of each other.">
         <source xml:space="preserve">Can't stack more than <ph id="0">{0}</ph> objects on top of each other.</source>
+        <target state="translated">无法将超过 <ph id="0">{0}</ph> 个物体堆叠在一起。</target>
       </trans-unit>
       <trans-unit id="No Access">
         <source xml:space="preserve">No Access</source>
+        <target state="translated">无法访问</target>
       </trans-unit>
       <trans-unit id="Limited Storage">
         <source xml:space="preserve">Limited Storage</source>
+        <target state="translated">存储空间有限</target>
       </trans-unit>
       <trans-unit id="The store can't fit everything it wants to buy.">
         <source xml:space="preserve">The store can't fit everything it wants to buy.</source>
+        <target state="translated">这家店无法容纳它想买的所有东西。</target>
       </trans-unit>
       <trans-unit id="Limited Funds">
         <source xml:space="preserve">Limited Funds</source>
+        <target state="translated">资金有限</target>
       </trans-unit>
       <trans-unit id="The store can't afford everything it wants to buy.">
         <source xml:space="preserve">The store can't afford everything it wants to buy.</source>
+        <target state="translated">这家店买不起它想买的所有东西。</target>
       </trans-unit>
       <trans-unit id="In-World Sale">
         <source xml:space="preserve">In-World Sale</source>
+        <target state="translated">游戏内销售</target>
       </trans-unit>
       <trans-unit id="A placed object sold where it stands, rather than goods sold through a store.">
         <source xml:space="preserve">A placed object sold where it stands, rather than goods sold through a store.</source>
+        <target state="translated">指在原地直接售出的商品，而非通过商店销售的商品。</target>
       </trans-unit>
       <trans-unit id="Copied {0} to clipboard.">
         <source xml:space="preserve">Copied <ph id="0">{0}</ph> to clipboard.</source>
+        <target state="translated">已将 <ph id="0">{0}</ph> 复制到剪贴板。</target>
       </trans-unit>
       <trans-unit id="Cannot paste {0} into a list of {1}.">
         <source xml:space="preserve">Cannot paste <ph id="0">{0}</ph> into a list of <ph id="1">{1}</ph>.</source>
+        <target state="translated">无法将 <ph id="0">{0}</ph> 粘贴到 <ph id="1">{1}</ph> 的列表中。</target>
       </trans-unit>
       <trans-unit id="There is nothing to copy in this entry.">
         <source xml:space="preserve">There is nothing to copy in this entry.</source>
+        <target state="translated">此条目中没有需要复制的内容。</target>
       </trans-unit>
       <trans-unit id="Your clipboard is empty.">
         <source xml:space="preserve">Your clipboard is empty.</source>
+        <target state="translated">您的剪贴板为空。</target>
       </trans-unit>
       <trans-unit id="{0}: ignoring a {1} target of {2} slots, keeping the current inventory size.">
         <source xml:space="preserve"><ph id="0">{0}</ph>: ignoring a <ph id="1">{1}</ph> target of <ph id="2">{2}</ph> slots, keeping the current inventory size.</source>
+        <target state="translated"><ph id="0">{0}</ph>：忽略 <ph id="1">{1}</ph> 目标的 <ph id="2">{2}</ph> 个插槽，保持当前背包容量不变。</target>
       </trans-unit>
       <trans-unit id="Slow world object {0}: {1} took {2:F0}ms (Pos: {3}, Owner: {4})">
         <source xml:space="preserve">Slow world object <ph id="0">{0}</ph>: <ph id="1">{1}</ph> took <ph id="2">{2:F0}</ph>ms (Pos: <ph id="3">{3}</ph>, Owner: <ph id="4">{4}</ph>)</source>
+        <target state="translated">慢速世界对象 <ph id="0">{0}</ph>：<ph id="1">{1}</ph> 耗时 <ph id="2">{2:F0}</ph>毫秒（位置：<ph id="3">{3}</ph>，所有者：<ph id="4">{4}</ph>）</target>
       </trans-unit>
       <trans-unit id="Attempt interact on missing component type {0} '{1}'.">
         <source xml:space="preserve">Attempt interact on missing component type <ph id="0">{0}</ph> '<ph id="1">{1}</ph>'.</source>
+        <target state="translated">尝试与缺失的组件类型 <ph id="0">{0}</ph> ‘<ph id="1">{1}</ph>’ 进行交互。</target>
       </trans-unit>
       <trans-unit id="Raises the table's required room tier by {0}. Installing is blocked unless the room already meets the raised requirement.">
         <source xml:space="preserve">Raises the table's required room tier by <ph id="0">{0}</ph>. Installing is blocked unless the room already meets the raised requirement.</source>
+        <target state="translated">将该桌所需的房间等级提高 <ph id="0">{0}</ph> 级。除非房间已满足提高后的要求，否则无法安装。</target>
       </trans-unit>
       <trans-unit id="Table '{0}' references unregistered module slot tag(s): {1}. These slots are skipped.">
         <source xml:space="preserve">Table '<ph id="0">{0}</ph>' references unregistered module slot tag(s): <ph id="1">{1}</ph>. These slots are skipped.</source>
+        <target state="translated">表“<ph id="0">{0}</ph>”引用了未注册的模块插槽标签：<ph id="1">{1}</ph>。这些插槽将被跳过。</target>
       </trans-unit>
       <trans-unit id="{0} was cancelled, collect its items instead.">
         <source xml:space="preserve"><ph id="0">{0}</ph> was cancelled, collect its items instead.</source>
+        <target state="translated"><ph id="0">{0}</ph> 已被取消，请改为收集其中的物品。</target>
       </trans-unit>
       <trans-unit id="Module slot '{0}' of {1} is no longer registered (mod removed?). Its module is preserved but hidden until the slot is registered again.">
         <source xml:space="preserve">Module slot '<ph id="0">{0}</ph>' of <ph id="1">{1}</ph> is no longer registered (mod removed?). Its module is preserved but hidden until the slot is registered again.</source>
       </trans-unit>
       <trans-unit id="Select a shape to swap this block to.">
         <source xml:space="preserve">Select a shape to swap this block to.</source>
+        <target state="translated">选择一个形状，将此方块切换为该形状。</target>
       </trans-unit>
       <trans-unit id="{0} of a block">
         <source xml:space="preserve"><ph id="0">{0}</ph> of a block</source>
+        <target state="translated"><ph id="0">{0}</ph> 块</target>
       </trans-unit>
       <trans-unit id="- {0}, as contamination">
         <source xml:space="preserve">- <ph id="0">{0}</ph>, as contamination</source>
+        <target state="translated">- <ph id="0">{0}</ph>，作为污染物</target>
       </trans-unit>
       <trans-unit id="May Contain">
         <source xml:space="preserve">May Contain</source>
+        <target state="translated">可能含有</target>
       </trans-unit>
       <trans-unit id="You must hold an elected title that grants 'Can Set Treasury Taxes' to change treasury taxes.">
         <source xml:space="preserve">You must hold an elected title that grants 'Can Set Treasury Taxes' to change treasury taxes.</source>
