@@ -957,7 +957,7 @@ Skill books are some of the most difficult items to create, and citizens will ty
       <trans-unit id="132" xml:space="preserve">
         <source xml:space="preserve">Todo
 </source>
-        <target xml:space="preserve" state="needs-translation">待办事项
+        <target xml:space="preserve" state="translated">待办事项
 </target>
       </trans-unit>
       <trans-unit id="133" xml:space="preserve">
@@ -1211,8 +1211,10 @@ As citizens burn fuel to cook or generate power, smelt metals, process sewage, a
 
 To ensure the survival of ecosystems and preserve resources like soil and water, players have to manage and contain the sources of pollution their civilization creates. Some spills and dangerous concentrations are inevitable, and when they happen containment, storage and remediation are what return the land to an unharmed state.
 </source>
-        <target xml:space="preserve" state="needs-translation">
-当公民燃烧燃料做饭或发电，冶炼金属，处理污水以及从事无数其他必要的工业活动时，常见的副产品是污染。污染是指任何引入到环境中都可能充当污染物或毒物的物质。在“《生态物语》”中，污染的来源很多，种类也多种多样，其中有些比其他污染更有效。重金属会污染土壤，影响土壤中可用的养分以及动植物的健康。水可以迅速传播污染物并增加其影响的规模。炉灶或发电厂会无形地或明显地倒入空气污染，这会增加温室气体并影响空气质量，并因酸雨而倒入地下。为了确保生态系统的生存并保护土壤和水等资源，参与者将不得不管理和控制其文明所造成的污染源。在某些情况下，不可避免地会发生泄漏或致命的集中，然后补救和储存可能是使土地恢复未受破坏状态的唯一选择。 
+        <target xml:space="preserve" state="translated">
+当公民燃烧燃料用于烹饪或发电、冶炼金属、处理污水以及从事无数其他必要的工业活动时，污染便成为一种常见的副产品。污染是指任何一旦重新进入环境便会起到污染物或毒物作用的物质。在《Eco》中，污染来源众多且种类繁多，其中某些污染物的危害性比其他更强。重金属会污染土壤，影响土壤中可利用的养分，并危害栖息于土壤中或其上的动植物的健康。水会迅速扩散污染物，从而扩大其影响范围。空气污染可能以肉眼可见或不可见的形式从炉灶或发电厂中排放出来，不仅会增加温室气体的排放并影响空气质量，还会以酸雨的形式降落回地面。
+
+为了确保生态系统的生存并保护土壤和水等资源，玩家必须管理并控制其文明产生的污染源。某些泄漏和危险浓度是不可避免的，一旦发生，只有通过控制、储存和修复，才能使土地恢复到未受损害的状态。
 </target>
       </trans-unit>
       <trans-unit id="168" xml:space="preserve">
@@ -1227,8 +1229,12 @@ Mixed waste fresh out of a crafting table is granted a day of grace in storage b
 
 The Ground Pollution map you can call up shows the sum of the four layers, spread outward from every contaminated claim. Plumes fall off with the square of the distance and they add together, so three neighbouring claims at 100% read, from a distance, exactly like a single claim at 300%. Their reach grows with the square root of the value: ten times the pollution carries about three times as far. A poisoned claim is never a private problem for long.
 </source>
-        <target xml:space="preserve" state="needs-translation">
-一旦释放到土壤和地下水位中，地面污染物就不容易停止或清除。 《生态物语》中的各种材料都是地面污染的来源，最主要的是采矿产生的尾矿以及手工艺和其他玩家活动产生的垃圾。如果污染物的来源保持不变或增加，则污染会随着浓度的增加而逐渐增加。当污染物源与地面接触时，其污染会随着时间的流逝而扩散和消散。
+        <target xml:space="preserve" state="translated">
+地面污染按每个矿区逐一追踪，分为四个独立层级：土壤、重矿物、化学物质和酸雨。世界中残留的每个污染方块都会使其所属层级的数值固定增加0.1，因此，如果一个矿区内有十个{尾矿物品}方块，该矿区的重矿物污染值将达到100%。各污染层不会立即跳至该数值，而是会在大约三天内逐渐趋近该数值，因此泄漏需要时间才能显现其全部影响，处理完毕后也需要时间才能逐渐消退。只有废物的水平位置会产生影响，将其掩埋不会改变任何结果。
+
+刚从合成台产出的混合废物在储存期间享有一天的宽限期，之后才会开始造成污染，这段时间足以将其运送到分拣机或合适的容器中。其余所有物品从一开始就会造成污染：纯净方块、回收机和分拣机的产出，以及放置在世界中的任何废料。载于载具中的废料，只有在载具停留在同一位置十分钟后才会计入污染。
+
+你可以调出的“地面污染”地图显示了四层污染的总和，从每个受污染的矿区向外扩散。污染羽流的扩散范围随距离的平方递减，且各羽流会相互叠加，因此从远处观察，三个污染读数均为100%的相邻矿区，其影响效果与单个污染读数为300%的矿区完全相同。其影响范围随污染值的平方根增长：污染强度增加十倍，传播距离约为原来的三倍。受污染的矿区绝不会长期仅是私人的问题。
 </target>
       </trans-unit>
       <trans-unit id="170" xml:space="preserve">
@@ -1241,8 +1247,10 @@ Many player activities create harmful emissions which if released into the atmos
 
 Where air pollution meets rainfall, it comes back down as acid rain and feeds the Acid Rain layer of the claim it was emitted on — which then spreads outward like any other ground pollution. Emissions are therefore never only an air problem: an unfiltered smokestack slowly sours the land around it, and a row of them sours it together.
 </source>
-        <target xml:space="preserve" state="needs-translation">
-许多玩家的活动会产生有害的排放物，如果释放到大气中，则会产生空气污染。在具有二氧化碳输出的物体上进行手工制作或与它们一起运行发电机，都会造成局部和全球污染水平。在很长一段时间内，全球二氧化碳水平会导致全球变暖效应，进而影响海平面。有一些自然的汇和一些诸如二氧化碳之类的污染物的吸入口，例如森林。空气污染的浓度将以酸雨的形式回落到地面，我们使用空气污染和当地的降雨量进行模拟。 
+        <target xml:space="preserve" state="translated">
+许多玩家活动会产生有害排放物，这些排放物一旦释放到大气中，就会造成空气污染。使用会排放二氧化碳的物品进行制作，或用其驱动发电机，都会加剧局部和全球的污染水平。长期来看，全球二氧化碳浓度的上升会导致全球变暖，进而影响海平面。对于二氧化碳等某些污染物，自然界中存在森林等吸收源和排放源。
+
+当空气污染物与降雨相遇时，便会以酸雨的形式降落，并汇入其排放所在区域的“酸雨层”——随后，该酸雨层会像其他地面污染物一样向外扩散。因此，排放绝不仅仅是一个空气问题：一个未经过滤的烟囱会慢慢侵蚀周围的土地，而一排这样的烟囱则会共同加剧这种侵蚀。
 </target>
       </trans-unit>
       <trans-unit id="172" xml:space="preserve">
@@ -1257,8 +1265,12 @@ Pipes are the other way water becomes a problem. An effluent released from an op
 
 Because open water only reflects its sources, there is nothing in it to scrub out directly. Contain or remove the sources on the shore, remediate the claims that feed it, and the water clears along with them.
 </source>
-        <target xml:space="preserve" state="needs-translation">
-水是一种媒介，污染通过该媒介可以更快，更广泛地传播，向下游涌入并在湖泊或海洋中开花。水中的污染通常来自附近的地面污染源，但在空气污染严重的地区，也可能通过酸雨技工进入水中。去除水源是目前阻止水污染的唯一方法，但是清理和修复策略是我们未来考虑的功能。
+        <target xml:space="preserve" state="translated">
+水本身并不含有污染物；它只承载着土壤赋予它的物质。当污染羽流进入水体时，其传播距离大约是陆地上的三倍，因此到达水体时已相应稀释，形成一条绵长而微弱的尾流，延伸至湖面或流入开阔海域。河岸上的尾矿堆所造成的污染范围远不止河岸本身。
+
+管道是导致水体污染的另一条途径。从敞开的管道末端排放的废水会毒害其落地的土壤，每种液体都会污染其所在的层：{污水项目} 污染土壤，{工业污水项目} 携带重金属，而 {化学废液项目} 的腐蚀性之强，堪称独树一帜。若将这些液体导入{废弃滤器项目}，它们便会以{水类物品}的形式流出，纯净度足以直接排放或循环利用，其中携带的固体杂质也会被截留，供您储存或回收。
+
+由于开放水域仅反映其水源状况，其中并无可直接净化去除的污染物。只要控制或消除岸边的水源污染，整治向水体排放的矿区，水质便会随之恢复清澈。
 </target>
       </trans-unit>
       <trans-unit id="174" xml:space="preserve">
@@ -1271,8 +1283,11 @@ Storing polluting material properly is the cheapest way to keep it out of the gr
 
 Producing less waste to begin with is the other half of the answer. A {GarbageSorterItem} separates mixed garbage into materials that can be recycled and put back to use, and a {ResidualWasteSorterItem} does the same for the residuals of industry, leaving a smaller volume of genuinely unusable waste behind. Space must still be made for what remains, and where that space goes should be a deliberate decision of your society rather than an accident of where the carts stopped.
 </source>
-        <target xml:space="preserve" state="needs-translation">
-在许多情况下，没有完美的解决方案来处理污染物质。必须留出空间来存储各种污染物，并且必须以防止污染物重新进入周围环境的方式来存储污染物。这是对《生态物语》行业的环境管理至关重要的挑战。目前，尾矿力学需要在地下进行深层存储。随着进一步的发展，这将得到改善。遏制机制是我们要改进的功能的最前线，与《生态物语》中的污染功能组有关。玩家应该使用收容措施来处理其社会产生的大量尾矿和垃圾。
+        <target xml:space="preserve" state="translated">
+妥善存放污染物质是防止其渗入地下的最经济的方法。随意丢弃在空地上的污染方块会将全部污染物释放到土壤中，请注意，存放在普通箱子里的同类物质也会如此：只有专门设计的容器才能阻止污染物渗入土壤。一个 {基本箱子物品} 能防止其所装物品的 20% 渗入土壤，{现代垃圾桶项目} 能防止 60%，而 {垃圾箱垃圾物品} 则能防止 90%。但它们都不是完美的：只要垃圾堆足够大，无论包装得多么严实，它仍会污染其所在的矿区。
+
+
+从源头减少垃圾产生是解决问题的另一半。{垃圾分类项目}能将混合垃圾分拣成可回收并再利用的材料，而{残留垃圾分类器项目}则对工业残余物进行同样的处理，从而减少真正无法利用的垃圾体积。剩余垃圾仍需腾出存放空间，而该空间的设置应由社会有意识地决定，而非取决于垃圾车停靠位置的偶然性。
 </target>
       </trans-unit>
       <trans-unit id="176" xml:space="preserve">
@@ -2882,13 +2897,13 @@ Note that the type of settlement matters: a settlement can only annex other sett
     - Tastier food. The tastier a guest finds a course, the more it is worth.
     - Cultural venue. A dinner party held in a home counts half as much as one held on a 'Cultural' property.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    遵循以下指南，可提升晚宴的价值：
-    - 宾客越多。参与聚会的宾客越多，潜在的奖励就越高。
-    - 来自多个定居点的参与者。与非定居点的市民或来自同一定居点的所有市民一起用餐，产生的文化值很少。要想获得显著的晚宴派对加成，你需要有来自多个定居点的市民参加。
-    - 平均营养。食物的平均营养价值将通过一个乘数（见下文）转换为文化点数。
-    - 食物更美味。每道菜的价值取决于市民的个人口味加成，他们觉得食物越美味，加成就越大。
-    场地更佳。晚宴举办地契上的房产价值将决定最高奖励。
+        <target xml:space="preserve" state="translated">
+    每位宾客都会带来其所食用食物的营养值，该数值会根据宾客对食物的喜爱程度进行加权。遵循以下准则可提升晚宴的价值：
+    - 更多宾客。每位宾客都能为晚宴增色。
+    - 来自许多城镇的客人。客人按其所属城镇分组：每个城镇的客人数量在达到阈值前按全数计算，超过阈值的部分则仅按其超额部分的平方根计算。  某镇的居民举办了一场聚会；邀请了来自许多城镇的客人。  没有所属城镇的客人始终按全额计算。
+    - 更精致的食物。每道菜的平均营养值将通过乘数（见下文）转换为文化值。
+    - 更美味的食物。宾客觉得一道菜越美味，其价值就越高。
+    - 文化场所。在家中举办的晚宴，其文化值仅为在“文化”类场所举办的晚宴的一半。
   </target>
       </trans-unit>
       <trans-unit id="384" xml:space="preserve">
@@ -2900,10 +2915,9 @@ Note that the type of settlement matters: a settlement can only annex other sett
  - Personal Nutrition Bonus Your nutrition multiplier will be increased based on the dinner parties you've recently attended.
  - Settlement Culture Dinner parties held on any property of a settlement count in the Activity of its culture.
 </source>
-        <target xml:space="preserve" state="needs-translation">
- - 个人营养加成 根据你最近参加的晚宴次数，你的营养加成将会增加。
- - 聚落文化加成 聚落将根据在聚落建筑上举办的晚宴获得总文化值。
- - 聚落影响力加成 如果在“文化”类型的建筑上举办，晚宴的文化值将计入整体文化值，从而提升其影响力。
+        <target xml:space="preserve" state="translated">
+ - 个人营养加成：您的营养加成系数将根据您近期参加的晚宴次数而提高。
+ - 定居点文化：在定居点任何房产内举办的晚宴，均计入该定居点文化的活动进度。
 </target>
       </trans-unit>
       <trans-unit id="386" xml:space="preserve">
@@ -3010,13 +3024,17 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
     - Activity: players spending time and shopping in the settlement, and the dinner parties held on its properties.
     Each source counts in full up to the balance level, the average of the two weakest sources, then only the square root of what exceeds it, so a settlement grows fastest when its three sources are even.  A country or federation adds the sources of its members to its own, source by source, and balances them again at its level.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    文化由市民通过创作创意作品、发现历史文物（即将推出）、举办活动和节日（即将推出）以及建立定居点来创造。  文化始终与定居点相关联，定居点的文化越丰富，其{影响力}的范围就越广。
+        <target xml:space="preserve" state="translated">
+    文化总是与定居点相关联：定居点的文化值越高，其{影响力}的覆盖范围就越广，提供的“领地标记”和“领地证书”也就越多。  定居点的文化值来源于三个方面：
+    - 市民：市民的文化值，由其他玩家给予他们的声望决定。
+    - 建筑：展示艺术品的文创建筑，以及有人居住的住宅。
+    - 活动：玩家在该聚居地消磨时光、购物，以及在其房产内举办的晚宴。
+    每个来源在达到平衡水平之前均按全额计入，之后按两个最弱来源的平均值计入，再之后仅按超过该平均值部分的平方根计入；因此，当三个来源的贡献均衡时，该聚落的发展速度最快。  一个国家或联邦将各成员的来源逐一添加到自身来源中，并在其层面上重新进行平衡。
   </target>
       </trans-unit>
       <trans-unit id="418" xml:space="preserve">
         <source xml:space="preserve">Counting Support</source>
-        <target xml:space="preserve" state="needs-translation">聚落基础文化</target>
+        <target xml:space="preserve" state="translated">统计支持情况</target>
       </trans-unit>
       <trans-unit id="419" xml:space="preserve">
         <source xml:space="preserve">
@@ -3024,7 +3042,11 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
 
     Each inhabited home brings a share of its housing value as culture.  Once a day, a player spending some time in a settlement brings it a share of their own culture, and buying something there brings another share, with or without the visit; each fades over the following days.  The Cultural Settings below give every share and duration of this server.
   </source>
-        <target xml:space="preserve" state="needs-translation">一个已建立的聚落会为其领地生成一个默认的文化值，该值是固定的，并提供了一个基础的影响力水平。  若要进一步扩展该聚落，并从其他领地扩展，则必须使用其他来源。</target>
+        <target xml:space="preserve" state="translated">
+    声望、晚宴宾客和访客的计算方式都是一样的。  每位玩家需计算其所给予分数的平方根，因此许多支持者的价值高于一位慷慨的支持者。随后，支持者将按其所属的定居点进行分组：每个定居点的计分规则如下——在达到某个阈值之前，该定居点的支持分数按全额计算；超过该阈值后，仅计算超过部分各定居点支持分数平方根之和的平方根。  分布在多个定居点的支持最为重要，而没有定居点的支持者始终按全额计算。
+
+    每栋有人居住的房屋，其房屋价值中都蕴含着一部分文化价值。  玩家每天在定居点停留一段时间，会为该定居点带来一份自身文化；在该定居点购买物品也会带来另一份文化，无论是否实际到访；这两份文化都会在随后的几天内逐渐消退。  下面的“文化设置”列出了该服务器的所有共享权限和有效期。
+  </target>
       </trans-unit>
       <trans-unit id="420" xml:space="preserve">
         <source xml:space="preserve">Culture from Works of Art</source>
@@ -3038,10 +3060,12 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
 
     In a home, a picture is a furnishing worth a share of its culture.  The architecture of a home adds the same culture per point to its housing value, at most a quarter of it.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    当市民使用{画架物品}、{手持相机物品}或{三脚架相机物品}创作图片时，这些图片可以装在画框中挂在墙上，为该物业增加文化点数。文化点数的多少取决于图片和艺术家的声誉，系统会提示观众对他们所查看的图片进行评分，以增加图片的声誉。随着这些数值的上升，会产生更多的文化点数，但有一个上限。  然而，来自同一聚落市民的文化点数加成会减少90%，因此，大部分价值来自其他聚落市民传播作品的声誉。这使得在特定聚落中获得声誉变得有利可图，但随后可以将其出售或转移到另一个聚落，由于来源不同，其价值会大幅增加。
+        <target xml:space="preserve" state="translated">
+    当市民使用{画架道具}、{手持相机道具}或{三脚架相机道具}拍摄照片时，这些照片可以展示在文化遗址上的相框中。  一幅画的价值，既包括其声誉所积累的支持，也包括其艺术家自身文化的一部分，至多是该艺术家文化价值的数倍。  拥有“大师级艺术家”天赋的艺术家创作的画作价值更高。
 
-    在单个画廊内，若将同一艺术家的作品整体展出，收益会逐渐递减。  为避免这种情况，你可以选择展出多位艺术家的作品集。
+    一座文化机构按房间来统计其藏品数量。  一个房间的艺术感主要取决于其档次，装饰、座椅和照明则锦上添花，粉刷过的墙壁更添风采，而地面污染则会降低其艺术感，就像它会降低房产价值一样。  该房产中每增加一间房间，其计分仅为上一间的一半；同一艺术家在该房产中每增加一件作品，其计分也仅为上一件的一半，因此请展示由多位艺术家创作的藏品。  室外展示的作品数量受地块数量的限制。  该物业本身（其建筑风格）的声誉每点可增加文化值，但最多仅为其客房和室外区域所贡献文化值的一半。  没有艺术作品的文化遗产，就谈不上文化。
+
+    在家庭中，一幅画是值得珍藏的文化瑰宝。  住宅的建筑风格会为其房产价值增加每点相同数值的“文化”属性，该属性最多占房产价值的四分之一。
   </target>
       </trans-unit>
       <trans-unit id="422" xml:space="preserve">
@@ -3199,19 +3223,17 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
 
     Its very important for Settlements to keep their culture up to prevent a shortfall, and it is wise to hold some Stakes and Papers in reserve and not immediately use them, or to adjust when culture starts to drop.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    当定居点中的居民数量减少到不足以支持正在使用的土地认领桩和土地认领文件数量时，就会发生地产危机。
-    
-    由于定居点会在市民加入时生成地权桩和地契，并在他们离开时移除这些地权桩和地契，因此当定居点基础对象上没有可移除的地权桩或地契时，市民离开可能会引发地产危机。  当这种情况发生时，会启动一个计时器，计时结束时，市民必须以任何方式归还定居点基础所需数量的地权桩和地契，无论是放弃还是收集。  在地产危机期间，如果将地权桩和地契放置在定居点基础中，它们将立即被移除，如果满足了短缺数量，危机将立即结束。
+        <target xml:space="preserve" state="translated">
+    当一个定居点的{文化}水平下降到无法再支撑当前使用的“地权桩”和“地权证”数量时，就会发生“地产危机”。
 
-    如果公民在计时器结束前无法或不愿归还所需的地权桩和地契，这些地权桩和地契将在原地被销毁。当地产危机解决时，将执行以下收回地产的操作：
-    - 首先，未被使用的认领和木桩（比如在公民的背包里）将被销毁。
-    - 如果赤字仍未得到弥补，那么正在使用的木桩/认领将被销毁。
-    在这两个步骤中，首先将销毁被遗弃的公民所拥有的认领。
+    由于定居点在文化值提升时会生成“地权桩”和“地契”，文化值下降时又会将其移除，因此当定居点基础对象上没有可移除的“地权桩”或“地契”时，文化值的损失可能会引发财产危机。  一旦发生这种情况，计时器将开始倒计时，在倒计时结束前，市民必须将所需数量的“木桩”和“文件”归还给定居点基金会，无论通过何种方式取消申领或收回这些物品。  在财产危机期间，当“权益”和“索赔”被放置到定居点基金会中时，它们将立即消失；如果赤字得到填补，危机将立即结束。
 
-    定居点需谨慎管理其居民人口，以防止出现短缺，明智的做法是储备一些，不要立即使用，或在居民开始离开时进行调整。
+    如果市民在计时器到期前无法或不愿归还所需的木桩和文件，无论这些木桩和文件位于何处，都将被销毁。当房产危机解决时，系统将执行以下收回措施：
+    - 首先，未被使用的索取权/权益（例如位于市民的背包中）将被销毁。
+    - 如果赤字仍未填补，则正在使用的押注/索赔将被销毁。
+    在这两个步骤中，首先将销毁由被放弃的“公民”公司持有的索赔。
 
-    进入废弃{人口统计}区域的居民也将不再增加生成的木桩和地契的数量，这同样可能导致地产危机。
+    对于定居点而言，保持文化水平以防止出现短缺非常重要；明智的做法是预留一些“地桩”和“文书”作为储备，不要立即使用它们，或者在文化水平开始下降时及时调整。
   </target>
       </trans-unit>
       <trans-unit id="440" xml:space="preserve">
@@ -3226,12 +3248,12 @@ Dinner parties will end when the host clicks 'Finish', or after the designated t
 
     If the culture drops, the max number of Claim Papers and Stakes allowed will reduce and be removed from the Settlement Foundation inventory.  If they're all in use and not available to be returned, a {Property Crisis} will occur.
   </source>
-        <target xml:space="preserve" state="needs-translation">
-    随着越来越多的居民加入定居点，可以使用与定居点相关的申领权和申领文件来申领更多的{地产}。
+        <target xml:space="preserve" state="translated">
+    随着定居点的{文化}水平提升，玩家可以使用与该定居点相关的{占领桩}和{占领证}来占领更多的{地产}。  每个文化点都会提供“索赔文件”和“索赔木桩”（数量如下）。  一个国家或联邦也会将成员的文化纳入考量：每个成员的资源汇入联邦，并在联邦层面重新进行平衡，因此每个层面都有自己的文件和利益。
 
-    该定居点将根据这些物品的等级生成，并附带{城镇认领桩物品}、{国家认领桩物品}、{联邦认领桩物品}等类型的所有权凭证。  这些凭证将以与其关联的定居点的名义主张地产，并且可以通过将它们放入所有权凭证的库存中，使用{认领文件物品}来升级，从而主张更多的地块。
+    该定居点将根据其等级生成这些物品，包括{城镇索赔地块物品}、{国家索赔权益项目}和{联邦索赔权益项目}三种类型的领地标记。  这些物品将以所属定居点的名义申领土地，并可通过将 {索赔文件项目} 放入申领木桩的背包中来升级，从而申领更多地块。
 
-    如果居民离开，允许的最大认领文件和认领桩数量将会减少，并从定居点所有权凭证库存中移除。  如果它们全部在使用中且无法归还，则会发生{地产危机}。
+    如果文明等级下降，允许拥有的“索赔文件”和“地标”的最大数量将减少，并从定居点基金会库存中移除。  如果它们全都正在使用中且无法归还，就会发生{房产危机}。
   </target>
       </trans-unit>
       <trans-unit id="442" xml:space="preserve">
@@ -3260,14 +3282,14 @@ Chemical Pollution is the mark of heavy industry, from {ChemicalWasteItem} and t
 
 Acid Rain Pollution is the one layer you never dump: it falls. Where air pollution meets rainfall, acid rain forms and settles into the ground below. How sour a claim gets depends on how much its chimneys emit and on how wet the region is — a blast furnace running day and night will hold its own claim at twice the full gauge in an average climate, but at a fifth of that in a desert, so where heavy industry goes is a decision worth making. It is also the one layer you never need to treat: it halves every six hours once the smokestacks go quiet, so cutting emissions is the whole answer.
 </source>
-        <target state="needs-translation">
-土壤污染源于日常生活中的废弃物：{混合垃圾项目}、垃圾和污水。这是四种污染中程度最轻的一种，也是唯一一种无论污染程度多高，总能及时自行净化的一种。
+        <target state="translated">
+土壤污染源于日常生活中的废弃物：{混合垃圾项目}、垃圾和污水。这是四种污染中程度最轻的一种，也是唯一一种无论污染程度多高，总能及时自行净化的污染。
 
-重金属污染源于采矿和矿物加工，主要是{尾矿项目}和{湿尾矿项目}。其自净率最高可达100%。一旦超过这一阈值，土壤便会饱和，永远无法自行恢复。
+重矿物污染源于采矿和矿物加工，主要是 {尾矿} 和 {湿尾矿}。其自净能力可达500%，即一个矿区内剩余约五十个方块。超过这一限度，土壤将达到饱和状态，永远无法自行恢复。
 
-化学污染是重工业的标志，源自{化学废弃物项目}以及高级工艺生产的化学副产品。这是迄今为止最难以修复的污染类型，自净率仅能稳定在30%。若开采区污染程度超过这一阈值，该区域将持续受污染，直至你进行处理。
+化学污染是重工业的标志，源自{化学废弃物项目}以及高级制作产生的化学副产品。这是最不容忽视的污染类型，自洁能力仅能达到100%，即10个方块的污染量。若矿区污染超过这一阈值，便会持续受污染，直至你进行处理。
 
-酸雨污染是唯一无法人为倾倒的污染层：它是自然降落的。当空气污染与降雨相遇时，便会形成酸雨并沉积在下方土壤中。虽然它会自行持续蒸发，但唯有减少排放才能防止其再次出现。
+酸雨污染是唯一无需人为倾倒的污染层：它是自然降落的。当空气污染与降雨相遇时，酸雨便形成并沉积在下方地面。矿区受污染的程度取决于烟囱的排放量以及该地区的湿润程度——在平均气候条件下，一座昼夜运转的高炉会使其矿区的污染指数保持在满刻度的两倍，但在沙漠中则仅为该数值的五分之一，因此重工业的选址值得深思。这也是唯一无需专门处理的一层污染：一旦烟囱停止排放，其浓度每六小时就会减半，因此减少排放就是解决问题的全部答案。
 </target>
       </trans-unit>
       <trans-unit id="447" xml:space="preserve">
@@ -3280,17 +3302,19 @@ Land that has already been poisoned can be treated. Decontaminants are consumabl
 
 Decontamination is also the only thing that works past a layer's self-cleaning ceiling. A claim above 500% Heavy Mineral, or above 100% Chemical, will sit there indefinitely otherwise, whether or not the source has been removed. Every decontaminant cleans at the same rate, so the cost is what separates them: compost and dirt clean soil, clay and coal bind heavy metals, and iron and coal go into every chemical neutralizer. Cleaning up after heavy industry is meant to be expensive. Not cleaning up is meant to be worse.
 </source>
-        <target state="needs-translation">
-已经受到污染的土地可以进行处理。去污剂是消耗品，其使用方式与施肥类似：{土壤去污剂项目}用于土壤，{重金属去污剂项目}用于重金属，{化学去污剂项目}用于化学污染。每次使用都会触发一定量的净化效果，该效果会在随后的一天内逐渐渗入地下；且使用次数可叠加，因此严重污染的矿区可以批量处理。
+        <target state="translated">
+已经受到污染的土地可以进行处理。去污剂是消耗品，其使用方式与施肥类似，可应用于矿区内的任意地块——无论是裸露的地面、道路还是工厂地面：{土壤净化剂项目}用于土壤，{重金属净化剂物品}用于重金属，{化学去污剂项目}用于化学污染。一个单位可消除一个单位的污染源，剂量可叠加，且每24小时该区域待处理污染量的半数会生效，因此严重受污染的矿区可以批量处理后静置。
 
-此外，净化也是唯一能突破某层自洁上限的方法。如果某矿区的重金属污染率超过100%，或化学污染率超过30%，否则该污染将无限期持续存在，无论污染源是否已被清除。随着污染物毒性的加剧，净化效果会下降，而成本也会相应上升：堆肥和泥土用于净化土壤，粘土和煤炭用于吸附重金属，而铁和煤炭则是所有化学中和剂的组成部分。清理重工业造成的污染本就应该代价高昂。不进行清理的后果将更加严重。
+此外，只有去污措施能在超过某层自我净化上限后继续发挥作用。否则，重矿物污染超过500%或化学污染超过100%的矿区将无限期保持污染状态，无论污染源是否已被清除。所有净化剂的净化速率相同，区别仅在于成本：堆肥和泥土用于净化土壤，粘土和煤炭用于吸附重金属，而铁和煤炭则是所有化学中和剂的组成部分。清理重工业留下的污染本就应该代价高昂。不进行清理的后果将更加严重。
 </target>
       </trans-unit>
       <trans-unit id="449">
         <source xml:space="preserve">How garbage is produced, recycled and sorted, and how to keep its losses and pollution down.</source>
+        <target state="translated">垃圾是如何产生的、如何被回收和分类的，以及如何减少垃圾造成的损失和污染。</target>
       </trans-unit>
       <trans-unit id="450">
         <source xml:space="preserve">Garbage Blocks</source>
+        <target state="translated">垃圾块</target>
       </trans-unit>
       <trans-unit id="451">
         <source xml:space="preserve">
@@ -3303,56 +3327,70 @@ Crafting, recycling and sorting all collect their waste until it fills a whole b
 
 Whatever is left below a full block carries over and mixes with what comes next, so one odd craft can change the next block.
 </source>
+        <target state="translated">制作、回收和分类操作都会收集废料，直到填满一个方块，然后输出该方块。该方块最终变成什么，完全取决于该方块大小的份量中包含的内容： - 单一材料会生成该材料的纯方块，例如 {铁废料物品}。 - 同类别的多种材料会生成该类别的混合方块，例如 {混合金属废料物品}。其中混入的残留物不会改变这一规则。 - 仅残留物会生成 {混合残留物品}。 - 其他任何物品都会生成 {混合垃圾物品}。 未填满方块的剩余部分会保留下来并与后续材料混合，因此一次不寻常的合成操作可能会改变下一个方块的构成。</target>
       </trans-unit>
       <trans-unit id="452">
         <source xml:space="preserve">Sorting at the Source</source>
+        <target state="translated">源头分类</target>
       </trans-unit>
       <trans-unit id="453">
         <source xml:space="preserve">
 A crafting table keeps one garbage store for every recipe it crafts. A table dedicated to recipes producing the same waste therefore outputs pure blocks, which skip sorting and the losses that come with it, and most pure materials no longer pollute. A recipe that produces several kinds of waste always comes out mixed. The table's status shows what the next block will be.
 </source>
+        <target state="translated">每个合成台每合成一个配方，就会保留一个垃圾储存槽。因此，专门用于合成产生相同废料的配方的工作台，会产出纯净方块，这些方块无需分类，也避免了分类带来的损失，而且大多数纯净材料不再造成污染。如果一个配方会产生多种废料，产出的方块总是混合在一起的。工作台的状态会显示下一个方块的类型。</target>
       </trans-unit>
       <trans-unit id="454">
         <source xml:space="preserve">Efficiency</source>
+        <target state="translated">效率</target>
       </trans-unit>
       <trans-unit id="455">
         <source xml:space="preserve">
 Recyclers and sorters lose part of what they process. Their efficiency is the share of each material that keeps its type; the rest degrades into a residual, such as {GarbageItem} for metals or {CompostItem} for food. The {RecyclerItem} keeps 75%, the {ToolBenchItem} 50%, and sorters between 75% and 100% depending on how specialized they are. Efficiency is fixed for each machine: skills and talents do not change it. Residuals are never degraded further, and each garbage item's tooltip shows what it degrades into.
 </source>
+        <target state="translated">回收机和分拣机在处理过程中会损失部分物料。它们的效率指每种材料保持原有类型的比例；其余部分会降解为残余物，例如金属会变成{垃圾物品}，食物会变成{堆肥物品}。{可回收物品} 的保留率为 75%，{工具台物品} 为 50%，而分拣机的保留率则在 75% 至 100% 之间，具体取决于其专业化程度。每台机器的效率是固定的：技能和天赋均不会改变该数值。残余物不会进一步降解，且每个垃圾项目的工具提示会显示其最终降解成的产物。</target>
       </trans-unit>
       <trans-unit id="456">
         <source xml:space="preserve">Transport</source>
+        <target state="translated">运输</target>
       </trans-unit>
       <trans-unit id="457">
         <source xml:space="preserve">
 Polluting waste carried in a vehicle only pollutes once the vehicle has stayed ten minutes in the same spot, so driving it to a sorter or a dump does not poison the road.
 </source>
+        <target state="translated">车辆运载的污染性废物只有在车辆停留在同一地点十分钟后才会造成污染，因此将其运往分拣站或垃圾填埋场并不会污染道路。</target>
       </trans-unit>
       <trans-unit id="458">
         <source xml:space="preserve">Buildings must hold themselves up: blocks that no longer touch the ground fall, and blocks that stick out too far or carry too much break.</source>
+        <target state="translated">建筑物必须能够自行支撑：不再接触地面的方块会倒下，而突出过远或承重过大的方块会断裂。</target>
       </trans-unit>
       <trans-unit id="459">
-        <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Constructed blocks that fall turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...); natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
+        <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Most constructed blocks that fall come back as their items in garbage bags where they land, to be picked back up; the others turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...). Natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
+        <target state="translated">你建造的每一块方块都必须被搬运到地面。每种材料都有三个数值，显示在每个方块的工具提示中：其水平支撑（从立柱向外延伸的距离）、结构重量，以及承重——即堆叠在其上且能够承受的结构重量。大多数坠落的已建造方块会以物品形式落入垃圾袋中，可在此处拾取；其余方块则会变成垃圾，通常是混合垃圾，其中还包含部分构成它们的废料（木屑、铁屑等）。天然方块则保持原样坠落。堆放在地面的物品堆，若下方没有支撑物，会保持原状笔直坠落。管道永远不会坠落，也不会支撑任何物体：坠落的物体会穿过管道，而穿过方块的管道会随该方块一同破裂。</target>
       </trans-unit>
       <trans-unit id="460">
         <source xml:space="preserve">The rules</source>
+        <target state="translated">规则</target>
       </trans-unit>
       <trans-unit id="461">
         <source xml:space="preserve">Stay connected. A block that no longer touches the ground, even through other blocks on its side, falls.
 
 Horizontal support: how far a block sticks out over empty space. Count the steps sideways from the nearest column standing on the ground: each step sideways, and each block hung under another, adds one; going down is free, so a block set on a beam is as far out as the beam. A block further out than its horizontal support breaks, even with nothing on it, and a staircase climbing out of a wall stops there.
 
-Supported weight: how much a block carries. A block carries only what is straight above it, and what hangs straight under it: weight never travels sideways, so a wall never carries the lintel or the balcony hanging off it, and a column that stands keeps standing. Each material says how high a column of itself can go, and heavy materials weigh more, so a wooden base holds fewer stone blocks than wooden ones. Out over a void a block carries less the further out it is: half as much halfway to the end of its horizontal support, almost nothing at the end of it. The middle of a lintel, furthest from the walls, gives way first.
+Supported weight: how much a block carries. A block carries what rests on it, what hangs under it and what it holds out sideways, down to the ground: a balcony or a lintel weighs on the wall holding it out. A block also leans on a neighbour beside it with a stronger way down to the ground, and shares its weight with it by how much each one bears: an adobe pillar set next to a concrete one, or under a concrete floor, only takes the small share it can bear, and adding a pillar never breaks what stood without it. Pillars of the same material share nothing sideways. Each material says how high a column of itself can go, and heavy materials weigh more, so a wooden base holds fewer stone blocks than wooden ones. Out over a void a block carries less the further out it is: half as much halfway to the end of its horizontal support, almost nothing at the end of it. The middle of a lintel, furthest from the walls, gives way first.
 </source>
+        <target state="translated">保持连接。一个不再接触地面的方块（即使通过其侧面的其他方块接触地面），也会坠落。 水平支撑：方块向空隙外伸出的距离。从最近的、立于地面的立柱开始，沿水平方向计数：每向侧面移动一步，以及每个悬挂在另一个方块下方的方块，都增加1；向下延伸不计入，因此放置在横梁上的方块伸出距离等于横梁的长度。超出其水平支撑范围的方块会断裂，即使上面没有任何物体；从墙壁延伸出来的楼梯也会在此处终止。 承重能力：方块所能承载的重量。方块需承载其上方的物体、下方悬挂的物体以及向侧面延伸至地面的物体：阳台或门楣的重量会压在支撑它们的墙体上。方块还会倚靠在旁边那个与地面连接更牢固的邻块上，并根据各自的承重能力分担重量：一个紧邻混凝土柱或位于混凝土地板下方的土坯柱，只会承担其自身所能承受的那部分重量，且添加柱子绝不会导致原本没有柱子支撑的结构崩塌。同种材料的柱子之间不会分担侧向荷载。每种材料都决定了由其自身构成的柱子能承重多高，而密度大的材料自重更大，因此木质基座承载的石块数量少于木块。在悬空处，块体承重能力随伸出距离的增加而减小：在水平支撑点的中间位置，承重能力减半；到了末端，几乎无法承重。门楣的中部，即距离墙壁最远处，会最先坍塌。</target>
       </trans-unit>
       <trans-unit id="462">
         <source xml:space="preserve">Shapes</source>
+        <target state="translated">形状</target>
       </trans-unit>
       <trans-unit id="463">
         <source xml:space="preserve">Most shapes hold like the full block, so you can decorate freely. A few have a job, shown as a bonus or malus on the hammer's shape picker: a column carries half again as much but must stand on what is under it, without reaching out at all; floors reach a quarter further; roofs reach as far as floors but, meant for the top, carry a quarter less.</source>
+        <target state="translated">大多数形状的承重方式与“完整方块”相同，因此你可以自由装饰。其中少数形状具有特殊功能，在锤子的形状选择器中以加成或减成形式显示：柱子能承载多出1.5倍的重量，但必须完全立在下方物体上，且不能向外延伸；地板的承重范围可延伸四分之一；屋顶的承重范围与地板相同，但因专用于顶部，承重能力减少四分之一。</target>
       </trans-unit>
       <trans-unit id="464">
         <source xml:space="preserve">How far can I go?</source>
+        <target state="translated">我能走多远？</target>
       </trans-unit>
       <trans-unit id="465">
         <source xml:space="preserve">
@@ -3366,37 +3404,47 @@ Supported weight: how much a block carries. A block carries only what is straigh
 
 A bridge held at both ends spans twice its horizontal support. Long floors need a pillar in the middle: each half then only has to reach half as far.
 </source>
+        <target state="translated">-土坯房：单层房屋，房间宽度可达8格，且无需立柱。 -刨光原木和砂浆砌石：两层；刨光原木阳台可延伸至10个方块。 -木材和砖块：三层，但不能建塔楼。 - 钢筋混凝土、钢材、复合木材和凿石：高层建筑和长跨度结构。 两端支撑的桥梁跨度可达其水平支撑长度的两倍。长跨度楼层需要中间设一根立柱：这样，每半部分只需支撑一半的跨度。</target>
       </trans-unit>
       <trans-unit id="466">
         <source xml:space="preserve">Building against the terrain</source>
+        <target state="translated">顺应地形进行建设</target>
       </trans-unit>
       <trans-unit id="467">
-        <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do: a field on a roof weighs on it, and it holds nothing built out of it.</source>
+        <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do, even where they touch the ground beside it: a field on a roof or a heap on a deck weighs on it, and holds nothing built out of it.</source>
+        <target state="translated">自然地形能为其上的任何建筑提供支撑：任何一侧接触岩石的建筑块，其稳固程度与直接置于地面上的建筑块无异，因此挖在山坡上的房间可以在墙壁上悬挂搁板和横梁。建筑块旁边的岩石也能承受其重量：靠在坑壁上的柱子不会将重量传递到柱基处，只有高出岩石的部分才会再次堆积重量。松散的地面（泥土、沙子、黏土、砾石）无法提供这种支撑力，只有当建筑物从上到下全程都立在岩石上时，它才能支撑起依附在其上的结构。垃圾和废料除了直接放置在其上的物体外，绝不会支撑任何东西。地形本身不会对建筑物产生压力，但放置在建筑物上的天然石块会产生压力，即使它们在建筑物旁边接触到地面也是如此：屋顶上的草坪或甲板上的堆积物会对其施加压力，但不会支撑由其构筑的任何结构。</target>
       </trans-unit>
       <trans-unit id="468">
         <source xml:space="preserve">Mines and cave-ins</source>
+        <target state="translated">矿井与塌方</target>
       </trans-unit>
       <trans-unit id="469">
-        <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
+        <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. A prop carries the rock hanging from it: too much for its material and it cracks, then the ceiling caves in. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
+        <target state="translated">发生塌方时，洞口上方的岩层遵循水平支撑规则：顶板跨度为其岩层水平支撑距离的两倍，无论隧道深度如何，在软砂岩和页岩中约为10个方块，在普通石材中为14个方块，在花岗岩、玄武岩和片麻岩中为18个方块。挖掘时应拓宽隧道并保留支柱，或者使用能够自行触及地面的结构来支撑顶板，例如立在隧道底部的立柱；而顶板下方插着的一块木板则不算作支撑。支柱需承载悬挂在其上方的岩体：若超出了其材料的承重极限，支柱便会开裂，随后顶板坍塌。松散的土层没有水平支撑：一旦下方没有支撑物，它就会倾泻而下，并保持一定的坡度：一堆松散的土层最多只能堆叠2个方块高，若坡度更陡则会滑落，除非它位于岩石或砌体岩架上，或被卡在两个固体之间。坍落的岩石仍保持岩石的形态。</target>
       </trans-unit>
       <trans-unit id="470">
         <source xml:space="preserve">Seeing the weight</source>
+        <target state="translated">看清重量</target>
       </trans-unit>
       <trans-unit id="471">
         <source xml:space="preserve">
-While you hold a hammer, turn on the structural view (N by default, shown under the hammer's shape picker) to tint the blocks around you by how close they are to breaking: green ones are far from it, yellow ones are halfway and red ones are about to break. Look at a block to see why: a line under its name lists each rule it is judged by and how much of it it uses, the one that limits it in bold.
+While you hold a hammer, turn on the structural view (N by default, shown under the hammer's shape picker) to tint the blocks around you by how close they are to breaking: green ones are far from it, yellow ones are halfway and red ones are about to break. Look at a block to see why: a line under its name lists each rule it is judged by and how much of it it uses, the one that limits it in bold. With a pickaxe, the same view shows the cave ceilings close to their limit and how much each prop carries.
 
-When something you build or remove overloads a block, it cracks for a while before it breaks. Put a support back in time and the cracks go away.
+When a block no longer holds, it cracks. A few seconds later it stops working: a room around it is no longer closed and a road on it no longer speeds you up. What it held then cracks in turn. Cracked blocks fall once the server's delay is up (a day by default for buildings, a few seconds for rock); put a support back before then and the whole structure is saved, whatever order you fix it in. In the structural view the cause shows in red and what it took with it in purple, and the claim owners get a mail. Where nothing breaks (an exempt claim, or a server that only shows the rules), blocks that would not hold show in pink.
 </source>
+        <target state="translated">当你手持锤子时，开启结构视图（默认键为 N，显示在锤子的形状选择器下方），周围的方块会根据距离破碎的远近显示不同颜色：绿色表示离破碎还很远，黄色表示处于半破碎状态，红色则表示即将破碎。观察一个方块即可了解原因：其名称下方的线条列出了用于评估该方块的各项规则及其使用量，其中限制该方块的规则以粗体显示。使用镐时，同一视图会显示接近承重极限的洞穴天花板，以及每个支撑物所承受的重量。 当方块无法继续承重时，它会开裂。几秒钟后，其功能将停止：周围的房间不再被封闭，其上的道路也不再提供加速效果。此前由它支撑的结构也会随之开裂。开裂的方块会在服务器延迟时间结束后坠落（建筑物默认延迟为一天，岩石为几秒）；若在此之前重新放置支撑物，无论修复顺序如何，整个结构都能得以保全。在结构视图中，故障原因以红色显示，受其波及的部分以紫色显示，且地块所有者会收到邮件通知。在没有结构损坏的情况下（例如豁免地块，或仅显示规则的服务器），无法承重的方块会以粉色显示。</target>
       </trans-unit>
       <trans-unit id="472">
         <source xml:space="preserve">Servers</source>
+        <target state="translated">服务器</target>
       </trans-unit>
       <trans-unit id="473">
-        <source xml:space="preserve">Each of these rules can be turned on or off by the server, and turned off in some claims or districts.</source>
+        <source xml:space="preserve">Each of these rules can be turned on or off by the server, set to only show what would not hold without breaking anything, given its own delay before blocks fall, and turned off in some claims or districts.</source>
+        <target state="translated">服务器可以启用或禁用这些规则中的每一条，将其设置为仅显示那些在不破坏游戏平衡的情况下无法维持的内容，为其设定方块下落前的延迟时间，并在某些领地或区域中将其禁用。</target>
       </trans-unit>
       <trans-unit id="474">
         <source xml:space="preserve">Exclaves and Embassies</source>
+        <target state="translated">飞地与大使馆</target>
       </trans-unit>
       <trans-unit id="475">
         <source xml:space="preserve">
@@ -3404,6 +3452,7 @@ When something you build or remove overloads a block, it cracks for a while befo
 
     The land of an exclave is the territory of its settlement and follows its laws, and its properties count for the settlement's culture, but an exclave never casts influence.  Exclaves grow with the settlement's {Homestead Support Claims|HomesteadSupportClaimPaperItem}, not with regular claim papers.  If the culture drops, exclave stakes are taken back like any other stake during a {Property Crisis}.
   </source>
+        <target state="translated">文化值达到一定标准的定居点还会生成飞地地标（{城镇飞地地标物品}、{国家飞地权益项目}、{联邦飞地权益物品}），每100点文化值生成一个。 飞地可在其势力范围之外为该定居点主张领土：在荒野中，在本国或本联邦境内但远离其他任何定居点的地方，或者在另一个定居点内部——前提是该定居点的移民政策允许设立使馆。 它不能位于该定居点自身的影响范围内（该范围内使用常规的界桩），且绝不会从其成员定居点中夺取土地。 如果东道国不再允许设立大使馆，已设立的大使馆将维持现状，但无法再扩大规模。 飞地的领土属于其所属的定居点，并遵循该定居点的法律；其属性计入该定居点的文化值，但飞地本身不会产生影响力。 飞地会随着定居点的{宅基地补助申请|宅基地支持索赔文件项}而扩大，而非随着常规的申领文件而扩大。 如果文化值下降，在{财产危机}期间，飞地地块将像其他地块一样被收回。</target>
       </trans-unit>
     </body>
   </file>
