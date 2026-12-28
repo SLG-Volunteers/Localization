@@ -127,11 +127,13 @@ When selecting "None" for the currency in a store, direct trades are possible wi
 Objects with a {Crafting Component} can define a fee for authorized citizens to use them. The settings in the Credit Component will determine what currency that fee is charged in and what account the funds are deposited to.
   </source>
         <target xml:space="preserve" state="translated">
-选择[银行账户]时，公民可以选择已被授予访问权限的任何帐户（在[银行模块]中执行）。默认情况下，将选择公民的个人帐户。
+在选择{银行账户}时，公民可以选择其被授予访问权限的任何账户（该操作在{银行组件}中进行）。默认情况下，将选择公民的个人账户。
 
-可以在信用组件中选择世界上任何一种[货币|货币]。这将指定对某物品上发生的任何交易时采用的货币（例如[商店|商店组件]将接受此处设置的任何货币）。
+在“信用组件”中，可选择全球任何一种{货币|货币}。该货币将用于该对象上进行的任何交易（例如，{商店|商店组件}将接受此处设置的任何货币） 
 
-当为商店中的货币选择为无时，无需货币就可以进行直接交易。
+当在商店中将货币选项设为“无”时，即可进行无需货币的直接交易。
+
+带有{制作组件}的对象可以设定授权公民使用该对象所需支付的费用。{信用组件}中的设置将决定该费用以何种货币收取，以及资金将存入哪个账户.
   </target>
       </trans-unit>
       <trans-unit id="13" xml:space="preserve">
@@ -459,7 +461,9 @@ Wages are paid to Title Users from any {Bank Account|Bank Accounts} that a Title
 	  
 Treasury management also includes the option to dump currency from the Treasury account. This will remove the currency permanently, so be careful when using this ability on backed currencies.
 	  </source>
-        <target xml:space="preserve" state="translated">具有“在金库设置税”的权利的当选头衔可以直接向公民征税或分配资金。这是通过管理所需货币并选择该操作将应用于哪些公民来完成的。当选头衔必须始终说明他们执行此操作的原因，该原因将显示给所有公民。资金管理还包括从资金帐户中转出货币的选项。这将永久删除货币，因此在对备用货币使用此功能时请务必小心。
+        <target xml:space="preserve" state="translated">拥有“在国库设定税收”权限的民选头衔可以向公民征税或直接从其账户中调拨资金。具体操作方式是管理目标货币，并选择该操作将适用于哪些公民。民选头衔必须始终说明执行此操作的理由，该理由将向所有公民显示。
+	  
+国库管理还包括从国库账户中清空货币的选项。此操作将永久移除该货币，因此在使用此功能处理有担保货币时请务必谨慎。
 	  </target>
       </trans-unit>
       <trans-unit id="59" xml:space="preserve">
@@ -485,7 +489,11 @@ Authorized Consumers can be listed here, either as specific people, {Titles}, or
 All placed objects have authorization components.
   </source>
         <target xml:space="preserve" state="translated">
-此处显示的契据只是指向对象所在的[Property] 契据的链接（如果是，则为与[Vehicle|Vehicle Component] 相关联的契据）。可以在此处列出授权的消费者，例如特定人员，[Titles] 或[Demographics]。列出的任何人都无法完全控制与该对象进行交互。例如，商店将允许具有消费者权利的公民在那里购买和出售，但是只有拥有土地所有权的公民才可以更改出售的商品或移动商店本身。所有放置的对象均具有授权组件。
+此处显示的产权证仅是该对象所在的{房产}产权证的链接（如果是{车辆|车辆部件}，则为与其关联的产权证）。
+
+此处可列出授权消费者，形式可以是具体人员、{头衔} 或 {人口统计特征}。被列出的任何人都可以与该对象进行交互，但无完全控制权。例如，一家商店会允许拥有消费者权限的市民在此买卖商品，但只有对该房产拥有完全权限的市民才能更改待售商品，或移动商店本身。
+
+所有已放置的对象均具有授权组件。
   </target>
       </trans-unit>
       <trans-unit id="63" xml:space="preserve">
@@ -496,7 +504,9 @@ All placed objects have authorization components.
         <source xml:space="preserve">Beds allow citizens to accelerate time when all citizens are using it simultaneously (or offline).  
   
 (This feature is disabled by default on dedicated servers to prevent accelerating time when users are offline, but can be enabled by a server administrator.)</source>
-        <target xml:space="preserve" state="translated">当所有公民同时（或离线）使用它时，床可以使他们加快时间。 （默认情况下，在专用服务器上禁用此功能，以防止用户离线时加速时间，但是可以由服务器管理员启用。）</target>
+        <target xml:space="preserve" state="translated">当所有市民同时使用“床”功能（或处于离线状态）时，该功能可让市民加速时间流逝。  
+  
+（为防止用户离线时时间被加速，此功能在专用服务器上默认处于禁用状态，但服务器管理员可以将其启用。）</target>
       </trans-unit>
       <trans-unit id="65" xml:space="preserve">
         <source xml:space="preserve">Allows sleeping in single-player servers or servers where sleep is enabled.</source>
@@ -529,7 +539,14 @@ By adding an upgrade in the {Modules Component}, work orders on a crafting table
 If a project is cancelled early (by right clicking the order), the resources will be refunded but the spent labor will be lost.
   </source>
         <target xml:space="preserve" state="translated">
-在选择要加工的项目和数量之后，需要资源和人工来启动该项目。这些资源可以手动添加（直接将它们放置在制作表格上），也可以通过链接包含它们的[Storage Component] 来添加。具有[Specialty|Specialties] 相关知识的公民需要较少的卡路里来增加劳动。一些项目需要具有相应专业的公民的熟练劳动力。在开始执行工作指令后将执行此减少，因此各种技能水平的公民都可以为同一工作组做出贡献。通过在[Modules Component] 中添加升级，在手工表上的工单将减少手工时间和资源成本。如果一个项目被提前取消（通过右键单击订单），则资源将被退还，但所花费的劳力将丢失。
+选择要制作的物品和数量后，需要消耗资源和劳动力才能开始该项目。这些资源可以手动添加（直接放置在工作台上），也可以通过连接一个包含这些资源的{存储组件}来添加。
+
+拥有相关{专长|专长}的市民在提供劳动力时所需消耗的卡路里较少。部分项目需要具备相应专长的市民提供熟练劳动力。该消耗减免效果在工作订单启动后生效，因此不同技能等级的市民均可参与同一工作组。
+
+通过在{模块组件}中添加升级，工作台上的工作订单将缩短制作时间并降低资源成本。
+
+
+如果项目被提前取消（右键点击订单），资源将被退还，但已消耗的劳动力将无法挽回。
   </target>
       </trans-unit>
       <trans-unit id="70" xml:space="preserve">
