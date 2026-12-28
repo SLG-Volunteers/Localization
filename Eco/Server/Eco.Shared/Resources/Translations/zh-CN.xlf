@@ -73260,98 +73260,128 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="You must hold an elected title that grants 'Can Set Treasury Taxes' to change treasury taxes.">
         <source xml:space="preserve">You must hold an elected title that grants 'Can Set Treasury Taxes' to change treasury taxes.</source>
+        <target state="translated">您必须担任一个赋予“可设定国库税”权限的选举产生的职位，才能更改国库税。</target>
       </trans-unit>
       <trans-unit id="This sorter is mid-item. Its contents will be carried with it.">
         <source xml:space="preserve">This sorter is mid-item. Its contents will be carried with it.</source>
+        <target state="translated">该分拣机位于物品中间位置。其内装物品将随其一同被运走。</target>
       </trans-unit>
       <trans-unit id="Requirements raised by installed modules aren't met: module effects are disabled and the object runs at its base requirements.">
         <source xml:space="preserve">Requirements raised by installed modules aren't met: module effects are disabled and the object runs at its base requirements.</source>
+        <target state="translated">未满足已安装模块提出的要求：模块效果已被禁用，该对象按其基本要求运行。</target>
       </trans-unit>
       <trans-unit id="Installed modules are permanent and can't be cleared.">
         <source xml:space="preserve">Installed modules are permanent and can't be cleared.</source>
+        <target state="translated">已安装的模块是永久性的，无法清除。</target>
       </trans-unit>
       <trans-unit id="{0} does not carry a module slot tag this table accepts ({1}).">
         <source xml:space="preserve"><ph id="0">{0}</ph> does not carry a module slot tag this table accepts (<ph id="1">{1}</ph>).</source>
+        <target state="translated"><ph id="0">{0}</ph> 没有该表所接受的模块插槽标签 (<ph id="1">{1}</ph>)。</target>
       </trans-unit>
       <trans-unit id="Module install confirmation for {0} by {1} was never answered; reverting the install.">
         <source xml:space="preserve">Module install confirmation for <ph id="0">{0}</ph> by <ph id="1">{1}</ph> was never answered; reverting the install.</source>
+        <target state="translated"><ph id="0">{0}</ph> 由 <ph id="1">{1}</ph> 提交的模块安装确认请求一直未获回复；现撤销该安装。</target>
       </trans-unit>
       <trans-unit id="Installing {0} was cancelled: the confirmation wasn't answered in time. The module was returned.">
         <source xml:space="preserve">Installing <ph id="0">{0}</ph> was cancelled: the confirmation wasn't answered in time. The module was returned.</source>
+        <target state="translated"><ph id="0">{0}</ph> 的安装已被取消：未及时响应确认请求。该模块已被退回。</target>
       </trans-unit>
       <trans-unit id="Module effects are paused: the room no longer meets the module-raised requirements.">
         <source xml:space="preserve">Module effects are paused: the room no longer meets the module-raised requirements.</source>
+        <target state="translated">模块效果已暂停：该房间不再满足模块设定的要求。</target>
       </trans-unit>
       <trans-unit id="Module effects are paused: the grid can't supply the module-raised power right now.">
         <source xml:space="preserve">Module effects are paused: the grid can't supply the module-raised power right now.</source>
+        <target state="translated">模块发电已暂停：电网目前无法供应该模块产生的电力。</target>
       </trans-unit>
       <trans-unit id="Required room tier goes up from {0} to {1}; your room is tier {2}. If the room later drops below the requirement, module effects pause until it recovers; the table keeps working at its base requirements.">
         <source xml:space="preserve">Required room tier goes up from <ph id="0">{0}</ph> to <ph id="1">{1}</ph>; your room is tier <ph id="2">{2}</ph>. If the room later drops below the requirement, module effects pause until it recovers; the table keeps working at its base requirements.</source>
+        <target state="translated">所需房间等级从 <ph id="0">{0}</ph> 提升至 <ph id="1">{1}</ph>；您的房间当前等级为 <ph id="2">{2}</ph>。如果房间等级随后降至要求以下，模块效果将暂停，直至等级恢复；该表格仍将按其基础要求继续运行。</target>
       </trans-unit>
       <trans-unit id="Raises the table's power from {0} to {1}{2}. During outages it falls back to {3} with module effects paused.">
         <source xml:space="preserve">Raises the table's power from <ph id="0">{0}</ph> to <ph id="1">{1}</ph><ph id="2">{2}</ph>. During outages it falls back to <ph id="3">{3}</ph> with module effects paused.</source>
+        <target state="translated">将该表格的功率从 <ph id="0">{0}</ph> 提升至 <ph id="1">{1}</ph><ph id="2">{2}</ph>。断电期间，功率将降至 <ph id="3">{3}</ph>，且模块效果暂停。</target>
       </trans-unit>
       <trans-unit id="Can't install {0}: the room doesn't meet the requirements this table would have with it installed.&#10;{1}">
         <source xml:space="preserve">Can't install <ph id="0">{0}</ph>: the room doesn't meet the requirements this table would have with it installed.
 <ph id="1">{1}</ph></source>
+        <target state="translated">无法安装 <ph id="0">{0}</ph>：该房间不符合安装此桌子后所需的条件。 <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Can't install {0}: the table isn't currently powered.">
         <source xml:space="preserve">Can't install <ph id="0">{0}</ph>: the table isn't currently powered.</source>
+        <target state="translated">无法安装 <ph id="0">{0}</ph>：该桌子目前未通电。</target>
       </trans-unit>
       <trans-unit id="Accepts plugin modules in {0} slot(s): {1}.">
         <source xml:space="preserve">Accepts plugin modules in <ph id="0">{0}</ph> slot(s): <ph id="1">{1}</ph>.</source>
+        <target state="translated">支持在 <ph id="0">{0}</ph> 插槽中安装插件模块：<ph id="1">{1}</ph>。</target>
       </trans-unit>
       <trans-unit id="{0} with {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> with <ph id="1">{1}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> 与 <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="{0}: {1} ({2})">
         <source xml:space="preserve"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
+        <target state="translated"><ph id="0">{0}</ph>: <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</target>
       </trans-unit>
       <trans-unit id="This table has no module slots.">
         <source xml:space="preserve">This table has no module slots.</source>
+        <target state="translated">这张桌子没有模块插槽。</target>
       </trans-unit>
       <trans-unit id="{0}: 1 every {1} L filtered. Next in {2} L ({3}%).">
         <source xml:space="preserve"><ph id="0">{0}</ph>: 1 every <ph id="1">{1}</ph> L filtered. Next in <ph id="2">{2}</ph> L (<ph id="3">{3}</ph>%).</source>
+        <target state="translated"><ph id="0">{0}</ph>：每过滤 <ph id="1">{1}</ph> L 时 1 次。下一次在 <ph id="2">{2}</ph> L 时（<ph id="3">{3}</ph>%）。</target>
       </trans-unit>
       <trans-unit id="Output {0}">
         <source xml:space="preserve">Output <ph id="0">{0}</ph></source>
+        <target state="translated">输出 <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="No access to target account.">
         <source xml:space="preserve">No access to target account.</source>
+        <target state="translated">无法访问目标账户。</target>
       </trans-unit>
       <trans-unit id="Copied currency and fee settings.">
         <source xml:space="preserve">Copied currency and fee settings.</source>
+        <target state="translated">已复制货币和手续费设置。</target>
       </trans-unit>
       <trans-unit id="Apply this restriction to every recipe on this table that uses {0}?">
         <source xml:space="preserve">Apply this restriction to every recipe on this table that uses <ph id="0">{0}</ph>?</source>
+        <target state="translated">将此限制应用于该表中所有使用 <ph id="0">{0}</ph> 的配方吗？</target>
       </trans-unit>
       <trans-unit id="This project is already cancelled, collect its items.">
         <source xml:space="preserve">This project is already cancelled, collect its items.</source>
+        <target state="translated">该项目已被取消，请收回其相关物品。</target>
       </trans-unit>
       <trans-unit id="Project cancelled. Collect the remaining items from the table.">
         <source xml:space="preserve">Project cancelled. Collect the remaining items from the table.</source>
+        <target state="translated">项目已取消。请从桌上收走剩余的物品。</target>
       </trans-unit>
       <trans-unit id="Pending garbage: {0} =&gt; would form {1} with current content.">
         <source xml:space="preserve">Pending garbage: <ph id="0">{0}</ph> =&gt; would form <ph id="1">{1}</ph> with current content.</source>
       </trans-unit>
       <trans-unit id="No pending garbage.">
         <source xml:space="preserve">No pending garbage.</source>
+        <target state="translated">没有待处理的垃圾。</target>
       </trans-unit>
       <trans-unit id="SaveAll took {0:F0}ms. Per-plugin breakdown:&#13;&#10;{1}">
         <source xml:space="preserve">SaveAll took <ph id="0">{0:F0}</ph>ms. Per-plugin breakdown:
 <ph id="1">{1}</ph></source>
+        <target state="translated">“全部保存”耗时 <ph id="0">{0:F0}</ph>毫秒。各插件耗时明细如下: <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Persisted {0} pending storages in {1:F0}ms">
         <source xml:space="preserve">Persisted <ph id="0">{0}</ph> pending storages in <ph id="1">{1:F0}</ph>ms</source>
+        <target state="translated">已将 <ph id="0">{0}</ph> 个待处理存储项持久化，耗时 <ph id="1">{1:F0}</ph>毫秒</target>
       </trans-unit>
       <trans-unit id="Pipe X-Ray">
         <source xml:space="preserve">Pipe X-Ray</source>
+        <target state="translated">管道X光检测</target>
       </trans-unit>
       <trans-unit id="While carrying a pipe, pipes routed inside blocks are highlighted through them.">
         <source xml:space="preserve">While carrying a pipe, pipes routed inside blocks are highlighted through them.</source>
+        <target state="translated">在铺设管道时，穿行于砌块内部的管道会透过砌块显示出来。</target>
       </trans-unit>
       <trans-unit id="Allow flying, then double-tap Jump to start or stop flying">
         <source xml:space="preserve">Allow flying, then double-tap Jump to start or stop flying</source>
+        <target state="translated">允许飞行，然后双击“跳跃”按钮开始或停止飞行</target>
       </trans-unit>
       <trans-unit id="Hide Fuel">
         <source xml:space="preserve">Hide Fuel</source>
@@ -73361,239 +73391,309 @@ This is an official Eco server provided by Strange Loop Games.</source>
       </trans-unit>
       <trans-unit id="Pickups">
         <source xml:space="preserve">Pickups</source>
+        <target state="translated">皮卡</target>
       </trans-unit>
       <trans-unit id="Total Price">
         <source xml:space="preserve">Total Price</source>
       </trans-unit>
       <trans-unit id="Container">
         <source xml:space="preserve">Container</source>
+        <target state="translated">集装箱</target>
       </trans-unit>
       <trans-unit id="restockdeadzones">
         <source xml:space="preserve">restockdeadzones</source>
+        <target state="translated">补货死区</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="restockdead">
         <source xml:space="preserve">restockdead</source>
+        <target state="translated">补货失败</target>
         <note>Chat command shortcut</note>
       </trans-unit>
       <trans-unit id="Refills every dead but habitable spot of a species to its full capacity, world wide. All species when unset. A one time repair after erroneous population loss; extinction stays possible afterwards.">
         <source xml:space="preserve">Refills every dead but habitable spot of a species to its full capacity, world wide. All species when unset. A one time repair after erroneous population loss; extinction stays possible afterwards.</source>
+        <target state="translated">将全球范围内该物种所有已灭绝但仍适宜栖息的区域恢复至其最大容量。当未设置时，适用于所有物种。在因错误导致种群数量减少后进行一次性修复；此后仍有可能灭绝。</target>
         <note>Help text for chat command /restockdeadzones</note>
       </trans-unit>
       <trans-unit id="restockspecies">
         <source xml:space="preserve">restockspecies</source>
+        <target state="translated">补货物种</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="restock">
         <source xml:space="preserve">restock</source>
+        <target state="translated">补货</target>
         <note>Chat command shortcut</note>
       </trans-unit>
       <trans-unit id="Adds population of a given species to the habitable area around you, filling each spot up to its capacity">
         <source xml:space="preserve">Adds population of a given species to the habitable area around you, filling each spot up to its capacity</source>
+        <target state="translated">将指定物种的个体数量添加到你周围的栖息区中，并使每个位置的数量达到其容量上限</target>
         <note>Help text for chat command /restockspecies</note>
       </trans-unit>
       <trans-unit id="Organic remediation blend that helps soil recover from light (Trash/sewage) pollution. Apply it to any ground or built block on a claim: one unit cancels one unit of Soil Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.">
         <source xml:space="preserve">Organic remediation blend that helps soil recover from light (Trash/sewage) pollution. Apply it to any ground or built block on a claim: one unit cancels one unit of Soil Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.</source>
+        <target state="translated">一种有机修复混合物，有助于土壤从轻度（垃圾/污水）污染中恢复。将其施用于矿区内的任何地面或建筑地块：1个单位可消除1个单位的土壤污染源，且该区域内待处理的净化剂每24小时生效一半。</target>
       </trans-unit>
       <trans-unit id="Mineral binder that immobilizes heavy-metal contamination ? the only way down once a claim passes the self-cleaning ceiling. Apply it to any ground or built block on a claim: one unit cancels one unit of Heavy Mineral Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.">
         <source xml:space="preserve">Mineral binder that immobilizes heavy-metal contamination ? the only way down once a claim passes the self-cleaning ceiling. Apply it to any ground or built block on a claim: one unit cancels one unit of Heavy Mineral Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.</source>
       </trans-unit>
       <trans-unit id="Industrial reagent that neutralizes toxic chemical contamination. Costly to produce, but the only way to recover land past the chemical self-cleaning ceiling. Apply it to any ground or built block on a claim: one unit cancels one unit of Chemical Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.">
         <source xml:space="preserve">Industrial reagent that neutralizes toxic chemical contamination. Costly to produce, but the only way to recover land past the chemical self-cleaning ceiling. Apply it to any ground or built block on a claim: one unit cancels one unit of Chemical Pollution source, and half of the decontaminant waiting on an area takes effect every 24 hours.</source>
+        <target state="translated">一种能中和有毒化学污染的工业试剂。虽然生产成本高昂，但它是恢复超过化学自净阈值的土地的唯一方法。将其应用于矿权区内的任何地面或建筑地块：1个单位可消除1个单位的化学污染源，且该区域内待生效的除污剂每24小时会生效一半。</target>
       </trans-unit>
       <trans-unit id="A crude open dump for garbage. It holds a lot, but nothing stops the waste from seeping into the ground.">
         <source xml:space="preserve">A crude open dump for garbage. It holds a lot, but nothing stops the waste from seeping into the ground.</source>
+        <target state="translated">一个简陋的露天垃圾填埋场。虽然容量很大，但没有任何措施能阻止垃圾渗入地下。</target>
       </trans-unit>
       <trans-unit id="Precise Dirty Tracking">
         <source xml:space="preserve">Precise Dirty Tracking</source>
+        <target state="translated">精确的脏轨迹追踪</target>
       </trans-unit>
       <trans-unit id="Dirty Tracking Reconcile Minutes">
         <source xml:space="preserve">Dirty Tracking Reconcile Minutes</source>
+        <target state="translated">脏跟踪协调耗时（分钟）</target>
       </trans-unit>
       <trans-unit id="Validate Dirty Tracking">
         <source xml:space="preserve">Validate Dirty Tracking</source>
+        <target state="translated">验证“肮脏”跟踪功能</target>
       </trans-unit>
       <trans-unit id="If true, world objects are only persisted when their state actually changed instead of on every tick. Turn off to restore legacy behavior where every ticking object is re-saved each cycle.">
         <source xml:space="preserve">If true, world objects are only persisted when their state actually changed instead of on every tick. Turn off to restore legacy behavior where every ticking object is re-saved each cycle.</source>
+        <target state="translated">如果启用此选项，世界对象仅在状态实际发生变化时才会被持久化，而非在每个时间步长时都进行持久化。关闭此选项可恢复旧版行为，即每个具有时间步长属性的对象都会在每个周期内被重新保存。</target>
       </trans-unit>
       <trans-unit id="Minutes between reconciliation sweeps that detect and persist state changed without a dirty mark (safety net for mods writing serialized fields directly). 0 disables the sweep.">
         <source xml:space="preserve">Minutes between reconciliation sweeps that detect and persist state changed without a dirty mark (safety net for mods writing serialized fields directly). 0 disables the sweep.</source>
+        <target state="translated">两次对账扫描之间的间隔时间，用于检测并持久化未标记为“脏”的状态变更（这是针对直接写入序列化字段的修改操作的安全网）。设置为 0 则禁用该扫描。</target>
       </trans-unit>
       <trans-unit id="QA option: run the dirty-tracking reconciliation on every persist cycle and report each divergence. Expensive, only enable to hunt missing dirty marks.">
         <source xml:space="preserve">QA option: run the dirty-tracking reconciliation on every persist cycle and report each divergence. Expensive, only enable to hunt missing dirty marks.</source>
+        <target state="translated">质量保证选项：在每个持久化周期中运行脏数据追踪对账，并报告每处差异。该操作开销较大，仅用于查找缺失的脏标记。</target>
       </trans-unit>
       <trans-unit id="Server GC">
         <source xml:space="preserve">Server GC</source>
+        <target state="translated">服务器垃圾回收</target>
       </trans-unit>
       <trans-unit id="Boost Thread Pool">
         <source xml:space="preserve">Boost Thread Pool</source>
+        <target state="translated">扩大线程池</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL. Use server garbage collection: much better multi-core utilization at the cost of higher memory usage. If your server hangs at boot and doesn't initialize or you notice other issues, try to turn this setting off first. Not recommended when several servers share one machine. The -servergc=true/false launch argument overrides this. Takes effect after server restart.">
         <source xml:space="preserve">EXPERIMENTAL. Use server garbage collection: much better multi-core utilization at the cost of higher memory usage. If your server hangs at boot and doesn't initialize or you notice other issues, try to turn this setting off first. Not recommended when several servers share one machine. The -servergc=true/false launch argument overrides this. Takes effect after server restart.</source>
+        <target state="translated">实验性功能。启用服务器垃圾回收：可显著提升多核利用率，但会增加内存占用。如果服务器在启动时卡住且无法初始化，或者您发现其他问题，请先尝试关闭此设置。当多台服务器共享同一台机器时，不建议启用此功能。启动参数 -servergc=true/false 将覆盖此设置。该设置在服务器重启后生效。</target>
       </trans-unit>
       <trans-unit id="EXPERIMENTAL. Raise the minimum thread pool size so bursts of parallel work are not throttled while the pool grows. If your server hangs at boot and doesn't initialize or you notice other issues, try to turn this setting off first. Not recommended when several servers share one machine. The -threadboost=true/false launch argument overrides this. Takes effect after server restart.">
         <source xml:space="preserve">EXPERIMENTAL. Raise the minimum thread pool size so bursts of parallel work are not throttled while the pool grows. If your server hangs at boot and doesn't initialize or you notice other issues, try to turn this setting off first. Not recommended when several servers share one machine. The -threadboost=true/false launch argument overrides this. Takes effect after server restart.</source>
+        <target state="translated">实验性功能。增加线程池的最小大小，以避免在线程池扩容期间并行任务的突发负载受到限制。如果服务器在启动时卡住且无法初始化，或者您发现其他问题，请先尝试关闭此设置。当多台服务器共享同一台机器时，不建议启用此功能。启动参数 -threadboost=true/false 将覆盖此设置。该设置在服务器重启后生效。</target>
       </trans-unit>
       <trans-unit id="preloadedtoworldposition">
         <source xml:space="preserve">preloadedtoworldposition</source>
+        <target state="translated">预加载到世界坐标系</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="tpp">
         <source xml:space="preserve">tpp</source>
+        <target state="translated">tpp</target>
         <note>Chat command shortcut</note>
       </trans-unit>
       <trans-unit id="Teleport to an xyz coordinate or an xz coordinate, preloading the destination chunks first so you don't arrive into void. For two components Y is calculated automatically.">
         <source xml:space="preserve">Teleport to an xyz coordinate or an xz coordinate, preloading the destination chunks first so you don't arrive into void. For two components Y is calculated automatically.</source>
+        <target state="translated">传送至 xyz 坐标或 xz 坐标，并会预先加载目标区块，以免传送后出现在虚空中。对于两个分量，Y 值会自动计算。</target>
         <note>Help text for chat command /preloadedtoworldposition</note>
       </trans-unit>
       <trans-unit id="preloadedtoplayer">
         <source xml:space="preserve">preloadedtoplayer</source>
+        <target state="translated">预加载到玩家</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="tppto">
         <source xml:space="preserve">tppto</source>
+        <target state="translated">tpp到</target>
         <note>Chat command shortcut</note>
       </trans-unit>
       <trans-unit id="Teleport to a citizen, preloading the destination chunks first so you don't arrive into void.">
         <source xml:space="preserve">Teleport to a citizen, preloading the destination chunks first so you don't arrive into void.</source>
+        <target state="translated">传送至一名市民身边，先预加载目的地区块，以免传送后出现在虚空中。</target>
         <note>Help text for chat command /preloadedtoplayer</note>
       </trans-unit>
       <trans-unit id="adjustblueprintcount">
         <source xml:space="preserve">adjustblueprintcount</source>
+        <target state="translated">调整蓝图数量</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Adjusts how many of a paid item a player counts as having crafted. Negative amounts refund blueprint uses lost to bugs.">
         <source xml:space="preserve">Adjusts how many of a paid item a player counts as having crafted. Negative amounts refund blueprint uses lost to bugs.</source>
+        <target state="translated">调整玩家被视为已制作的付费物品数量。负数将退还因程序错误而消耗的蓝图。</target>
         <note>Help text for chat command /adjustblueprintcount</note>
       </trans-unit>
       <trans-unit id="If a homestead is abandoned (owned by abandoned citizens) then both the percentage and the absolute value needed to annex it will be reduced by this specified value (value between 0 - 1).">
         <source xml:space="preserve">If a homestead is abandoned (owned by abandoned citizens) then both the percentage and the absolute value needed to annex it will be reduced by this specified value (value between 0 - 1).</source>
+        <target state="translated">如果某处宅基地被废弃（由被废弃的公民所有），则将其并入所需的百分比和绝对值都将减去该指定值（该值介于0到1之间）。</target>
       </trans-unit>
       <trans-unit id="Max your calories. This is a debug build, so this command is available for all users.">
         <source xml:space="preserve">Max your calories. This is a debug build, so this command is available for all users.</source>
+        <target state="translated">将卡路里值设为最大。这是一个调试版本，因此该命令对所有用户都可用。</target>
         <note>Help text for chat command /eat</note>
       </trans-unit>
       <trans-unit id="tastes">
         <source xml:space="preserve">tastes</source>
+        <target state="translated">口味</target>
         <note>Chat command</note>
       </trans-unit>
       <trans-unit id="Shows one food per taste preference for a player (self if no player given).">
         <source xml:space="preserve">Shows one food per taste preference for a player (self if no player given).</source>
+        <target state="translated">显示玩家每种口味偏好对应的一道菜肴（若未指定玩家，则显示玩家自身的）。</target>
         <note>Help text for chat command /tastes</note>
       </trans-unit>
       <trans-unit id="The item dropped/picked up.">
         <source xml:space="preserve">The item dropped/picked up.</source>
+        <target state="translated">该物品已掉落/被拾取。</target>
       </trans-unit>
       <trans-unit id="Pollution Removed">
         <source xml:space="preserve">Pollution Removed</source>
+        <target state="translated">污染物已清除</target>
       </trans-unit>
       <trans-unit id="Decontaminate">
         <source xml:space="preserve">Decontaminate</source>
+        <target state="translated">清除污染</target>
       </trans-unit>
       <trans-unit id="Units of pollution source the decontaminant will cancel, drained into the ground over the following days.">
         <source xml:space="preserve">Units of pollution source the decontaminant will cancel, drained into the ground over the following days.</source>
+        <target state="translated">污染物源产生的污染物单位将被净化剂中和，并在接下来的几天内渗入地下。</target>
       </trans-unit>
       <trans-unit id="A citizen applied a decontaminant to the ground.">
         <source xml:space="preserve">A citizen applied a decontaminant to the ground.</source>
+        <target state="translated">一名市民向地面喷洒了去污剂。</target>
       </trans-unit>
       <trans-unit id="Per-item amount for this item, paid in whichever direction the container's Payment Direction is set to.">
         <source xml:space="preserve">Per-item amount for this item, paid in whichever direction the container's Payment Direction is set to.</source>
+        <target state="translated">此项目的单件金额，将按照容器中设置的“付款方向”进行支付。</target>
       </trans-unit>
       <trans-unit id="Payment Direction">
         <source xml:space="preserve">Payment Direction</source>
+        <target state="translated">付款指示</target>
       </trans-unit>
       <trans-unit id="Who pays whom when someone else empties this container. Every price below is entered as a plain amount; this decides its direction.">
         <source xml:space="preserve">Who pays whom when someone else empties this container. Every price below is entered as a plain amount; this decides its direction.</source>
+        <target state="translated">当有人清空此容器时，由谁向谁支付款项。下面的每个价格均以纯金额形式输入；这决定了支付方向。</target>
       </trans-unit>
       <trans-unit id="Default per-item amount applied to items not listed in PricedItems. Set to 0 to require an explicit listing.">
         <source xml:space="preserve">Default per-item amount applied to items not listed in PricedItems. Set to 0 to require an explicit listing.</source>
+        <target state="translated">未列入 有价商品 的物品所适用的默认单件数额。设为 0 后，未列出的物品必须显式列出。</target>
       </trans-unit>
       <trans-unit id="Solo. Recommended for single player. Gain stars from crafting actions.">
         <source xml:space="preserve">Solo. Recommended for single player. Gain stars from crafting actions.</source>
+        <target state="translated">单人模式。推荐单人游玩。通过制作行动获得星星。</target>
       </trans-unit>
       <trans-unit id="Percentage of speciality experience that is also gained as character level experience (which otherwise only comes from food/housing). Not recommended for public servers.Multiplied by a factor of 0.01 Default: 0">
         <source xml:space="preserve">Percentage of speciality experience that is also gained as character level experience (which otherwise only comes from food/housing). Not recommended for public servers.Multiplied by a factor of 0.01 Default: 0</source>
+        <target state="translated">还会按比例将专精经验同时计入角色等级经验（角色等级经验原本只来自食物/住房）。不建议在公共服务器上使用。该数值会乘以系数 0.01。默认值：0</target>
       </trans-unit>
       <trans-unit id="Owner Pays Collector">
         <source xml:space="preserve">Owner Pays Collector</source>
+        <target state="translated">所有者支付给收款人</target>
       </trans-unit>
       <trans-unit id="Collector Pays Owner">
         <source xml:space="preserve">Collector Pays Owner</source>
+        <target state="translated">收款人向所有者付款</target>
       </trans-unit>
       <trans-unit id="You pay whoever empties this container. The usual setup for garbage: someone else hauls it away and you foot the bill.">
         <source xml:space="preserve">You pay whoever empties this container. The usual setup for garbage: someone else hauls it away and you foot the bill.</source>
+        <target state="translated">你得付钱给清理这个容器的人。垃圾处理通常就是这样：由别人负责运走，而你来买单。</target>
       </trans-unit>
       <trans-unit id="Whoever empties this container pays you, as if buying its contents.">
         <source xml:space="preserve">Whoever empties this container pays you, as if buying its contents.</source>
+        <target state="translated">无论是谁清空了这个容器，都会付钱给你，就像是买走了里面的东西一样。</target>
       </trans-unit>
       <trans-unit id="Garbage sound-test scene ready. Park a truck at a source and press Q to collect; press V near the empty stockpile to dump.">
         <source xml:space="preserve">Garbage sound-test scene ready. Park a truck at a source and press Q to collect; press V near the empty stockpile to dump.</source>
+        <target state="translated">垃圾声音测试场景已就绪。将卡车停在垃圾源处并按 Q 键收集；在空的堆放处附近按 V 键倾倒。</target>
       </trans-unit>
       <trans-unit id="Spawns a garbage sound-test scene: a leveled pad with a fueled Truck and Steam Truck (garbage collector modules installed) facing a row of garbage sources, filled and empty.">
         <source xml:space="preserve">Spawns a garbage sound-test scene: a leveled pad with a fueled Truck and Steam Truck (garbage collector modules installed) facing a row of garbage sources, filled and empty.</source>
+        <target state="translated">生成一个垃圾声音测试场景：一个平坦的平台，上面停着一辆装满燃料的卡车和一辆蒸汽卡车（已安装垃圾收集器模块），正对着一排垃圾源，其中既有装满的，也有空的。</target>
       </trans-unit>
       <trans-unit id="{0} is not a paid item, nothing to adjust.">
         <source xml:space="preserve"><ph id="0">{0}</ph> is not a paid item, nothing to adjust.</source>
+        <target state="translated"><ph id="0">{0}</ph> 并非付费项目，无需进行任何调整。</target>
       </trans-unit>
       <trans-unit id="Could not adjust: {0} does not have enough blueprints to count {1} more of {2}.">
         <source xml:space="preserve">Could not adjust: <ph id="0">{0}</ph> does not have enough blueprints to count <ph id="1">{1}</ph> more of <ph id="2">{2}</ph>.</source>
+        <target state="translated">无法调整：<ph id="0">{0}</ph> 拥有的蓝图不足以再制作 <ph id="1">{1}</ph> 个 <ph id="2">{2}</ph>。</target>
       </trans-unit>
       <trans-unit id="{0} crafted count for {1} is now {2}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> crafted count for <ph id="1">{1}</ph> is now <ph id="2">{2}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph> 的 <ph id="1">{1}</ph> 制作数量现为 <ph id="2">{2}</ph>。</target>
       </trans-unit>
       <trans-unit id="Reprocess Wet Tailings">
         <source xml:space="preserve">Reprocess Wet Tailings</source>
+        <target state="translated">湿尾矿再处理</target>
       </trans-unit>
       <trans-unit id="Reprocess Dry Tailings">
         <source xml:space="preserve">Reprocess Dry Tailings</source>
+        <target state="translated">干尾矿再处理</target>
       </trans-unit>
       <trans-unit id="Dissolve Electronic Scrap">
         <source xml:space="preserve">Dissolve Electronic Scrap</source>
+        <target state="translated">处理电子废料</target>
       </trans-unit>
       <trans-unit id="Bio Gasoline">
         <source xml:space="preserve">Bio Gasoline</source>
+        <target state="translated">生物汽油</target>
       </trans-unit>
       <trans-unit id="Holds {0} the usual stack size.">
         <source xml:space="preserve">Holds <ph id="0">{0}</ph> the usual stack size.</source>
+        <target state="translated">可容纳 <ph id="0">{0}</ph> 的常规堆栈大小。</target>
       </trans-unit>
       <trans-unit id="Effects are paused: the module-raised requirements aren't met.">
         <source xml:space="preserve">Effects are paused: the module-raised requirements aren't met.</source>
+        <target state="translated">效果已暂停：未满足模块提出的要求。</target>
       </trans-unit>
       <trans-unit id="Total value">
         <source xml:space="preserve">Total value</source>
+        <target state="translated">总价值</target>
       </trans-unit>
       <trans-unit id="{0} (must not be the case)">
         <source xml:space="preserve"><ph id="0">{0}</ph> (must not be the case)</source>
+        <target state="translated"><ph id="0">{0}</ph>（不应该是这种情况）</target>
       </trans-unit>
       <trans-unit id="is equal to">
         <source xml:space="preserve">is equal to</source>
+        <target state="translated">等同于</target>
       </trans-unit>
       <trans-unit id="Operated by {0}.">
         <source xml:space="preserve">Operated by <ph id="0">{0}</ph>.</source>
       </trans-unit>
       <trans-unit id="Stack size x{0:0.##}">
         <source xml:space="preserve">Stack size x<ph id="0">{0:0.##}</ph></source>
+        <target state="translated">堆栈大小 x<ph id="0">{0:0.##}</ph></target>
       </trans-unit>
       <trans-unit id="Stacks {0} high">
         <source xml:space="preserve">Stacks <ph id="0">{0}</ph> high</source>
+        <target state="translated">堆叠高度为 <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Shelf life {0}">
         <source xml:space="preserve">Shelf life <ph id="0">{0}</ph></source>
+        <target state="translated">保质期 <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Waste containment {0}">
         <source xml:space="preserve">Waste containment <ph id="0">{0}</ph></source>
+        <target state="translated">废弃物封存 <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Stacks follow the pile's real height: at most {0} blocks per column.">
         <source xml:space="preserve">Stacks follow the pile's real height: at most <ph id="0">{0}</ph> blocks per column.</source>
+        <target state="translated">堆栈遵循堆的实际高度：每列最多包含 <ph id="0">{0}</ph> 个方块。</target>
       </trans-unit>
       <trans-unit id="Food here keeps {0} {1}.">
         <source xml:space="preserve">Food here keeps <ph id="0">{0}</ph> <ph id="1">{1}</ph>.</source>
+        <target state="translated">这里的食物保持着 <ph id="0">{0}</ph> <ph id="1">{1}</ph>。</target>
       </trans-unit>
       <trans-unit id="Only takes items carried in your hands, such as blocks.">
         <source xml:space="preserve">Only takes items carried in your hands, such as blocks.</source>
+        <target state="translated">仅限手持的物品，例如方块。</target>
       </trans-unit>
       <trans-unit id="Won't take items carried in your hands, such as blocks.">
         <source xml:space="preserve">Won't take items carried in your hands, such as blocks.</source>
+        <target state="translated">不接受您手持的物品，例如方块。</target>
       </trans-unit>
       <trans-unit id="longer">
         <source xml:space="preserve">longer</source>
