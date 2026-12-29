@@ -9355,7 +9355,7 @@
       </trans-unit>
       <trans-unit id="BackupPlugin" xml:space="preserve">
         <source xml:space="preserve">BackupPlugin</source>
-        <target xml:space="preserve" state="translated">Восстановительный Плагин</target>
+        <target xml:space="preserve" state="translated">BackupPlugin</target>
       </trans-unit>
       <trans-unit id="ControllerManager" xml:space="preserve">
         <source xml:space="preserve">ControllerManager</source>
@@ -9367,7 +9367,7 @@
       </trans-unit>
       <trans-unit id="WebServerPlugin" xml:space="preserve">
         <source xml:space="preserve">WebServerPlugin</source>
-        <target xml:space="preserve" state="translated">Веб сервер плагин</target>
+        <target xml:space="preserve" state="translated">WebServerPlugin</target>
       </trans-unit>
       <trans-unit id="DisasterPlugin" xml:space="preserve">
         <source xml:space="preserve">DisasterPlugin</source>
@@ -9455,7 +9455,7 @@
       </trans-unit>
       <trans-unit id="WorldPlugin" xml:space="preserve">
         <source xml:space="preserve">WorldPlugin</source>
-        <target xml:space="preserve" state="translated">Мировой плагин</target>
+        <target xml:space="preserve" state="translated">WorldPlugin</target>
       </trans-unit>
       <trans-unit id="WorldGeneratorPlugin" xml:space="preserve">
         <source xml:space="preserve">WorldGeneratorPlugin</source>
@@ -22642,7 +22642,7 @@
       </trans-unit>
       <trans-unit id="Push To Talk" xml:space="preserve">
         <source xml:space="preserve">Push To Talk</source>
-        <target xml:space="preserve" state="translated">Нажми чтобы говорить</target>
+        <target xml:space="preserve" state="translated">Нажать и говорить</target>
       </trans-unit>
       <trans-unit id="Recipe Variations" xml:space="preserve">
         <source xml:space="preserve">Recipe Variations</source>
@@ -24218,7 +24218,7 @@
       </trans-unit>
       <trans-unit id="Plugin Config" xml:space="preserve">
         <source xml:space="preserve">Plugin Config</source>
-        <target xml:space="preserve" state="translated">Настройки плагина</target>
+        <target xml:space="preserve" state="translated">Plugin Config</target>
       </trans-unit>
       <trans-unit id="Param Changed" xml:space="preserve">
         <source xml:space="preserve">Param Changed</source>
@@ -39208,7 +39208,7 @@
       </trans-unit>
       <trans-unit id="Citizen of {0}" xml:space="preserve">
         <source xml:space="preserve">Citizen of <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="translated">Житель <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Гражданин <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="You are already a citizen of {0}, are you sure you want to abandon that and become a citizen of {1}?" xml:space="preserve">
         <source xml:space="preserve">You are already a citizen of <ph id="0">{0}</ph>, are you sure you want to abandon that and become a citizen of <ph id="1">{1}</ph>?</source>
@@ -50533,7 +50533,7 @@
       </trans-unit>
       <trans-unit id="HolidayPlugin" xml:space="preserve">
         <source xml:space="preserve">HolidayPlugin</source>
-        <target xml:space="preserve" state="translated">ПраздничныйПлагин</target>
+        <target xml:space="preserve" state="translated">HolidayPlugin</target>
       </trans-unit>
       <trans-unit id="Previous Position" xml:space="preserve">
         <source xml:space="preserve">Previous Position</source>
@@ -56340,7 +56340,7 @@
       </trans-unit>
       <trans-unit id="After the amount increases this much, it will increase the output half the remaining distance to the limit." xml:space="preserve">
         <source xml:space="preserve">After the amount increases this much, it will increase the output half the remaining distance to the limit.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">После того как количество увеличится настолько, оно будет увеличивать выпуск на половину оставшегося расстояния до предела.</target>
+        <target xml:space="preserve" state="translated">После того как количество увеличится настолько, оно будет увеличивать выпуск на половину оставшегося расстояния до предела.</target>
       </trans-unit>
       <trans-unit id="The output yielded when input is at or below 'InputMin'." xml:space="preserve">
         <source xml:space="preserve">The output yielded when input is at or below 'InputMin'.</source>
@@ -58337,7 +58337,7 @@
       </trans-unit>
       <trans-unit id="Plugins not initialized." xml:space="preserve">
         <source xml:space="preserve">Plugins not initialized.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Плагины не инициализированы.</target>
+        <target xml:space="preserve" state="translated">Плагины не инициализированы.</target>
       </trans-unit>
       <trans-unit id="Cannot attach {0} as it's owning settlement {1} doesn't influence this position." xml:space="preserve">
         <source xml:space="preserve">Cannot attach <ph id="0">{0}</ph> as it's owning settlement <ph id="1">{1}</ph> doesn't influence this position.</source>
@@ -62581,7 +62581,7 @@
       </trans-unit>
       <trans-unit id="Path Finding Plugin" xml:space="preserve">
         <source xml:space="preserve">Path Finding Plugin</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Плагин для поиска пути</target>
+        <target xml:space="preserve" state="translated">Плагин для поиска пути</target>
       </trans-unit>
       <trans-unit id="Max Generation Height" xml:space="preserve">
         <source xml:space="preserve">Max Generation Height</source>
@@ -63147,7 +63147,7 @@
       </trans-unit>
       <trans-unit id="When set, this will prompt users with 'Possible access through &lt;law&gt;' when looking at objects they wouldn't otherwise have access to." xml:space="preserve">
         <source xml:space="preserve">When set, this will prompt users with 'Possible access through &lt;law&gt;' when looking at objects they wouldn't otherwise have access to.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Если эта настройка включена, то при просмотре объектов, к которым у пользователя иначе не было бы доступа, ему будет отображаться сообщение «Возможный доступ через закон &lt; &gt;».</target>
+        <target xml:space="preserve" state="translated">Если эта настройка включена, то при просмотре объектов, к которым у пользователя иначе не было бы доступа, ему будет отображаться сообщение «Возможный доступ через закон &lt; &gt;».</target>
       </trans-unit>
       <trans-unit id="Optional text that will be displayed to the citizen upon prevention." xml:space="preserve">
         <source xml:space="preserve">Optional text that will be displayed to the citizen upon prevention.</source>
@@ -66934,11 +66934,11 @@
       </trans-unit>
       <trans-unit id="Hide Outdoors Objects When Indoors" xml:space="preserve">
         <source xml:space="preserve">Hide Outdoors Objects When Indoors</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Скрывать предметы, относящиеся к улице, когда ты находишься в помещении</target>
+        <target xml:space="preserve" state="translated">Скрывать предметы снаружи, когда вы находитесь в помещении</target>
       </trans-unit>
       <trans-unit id="When checked, will use the above 'Hide Objects' distance to also hide outdoor objects when you're in a room. " xml:space="preserve">
         <source xml:space="preserve">When checked, will use the above 'Hide Objects' distance to also hide outdoor objects when you're in a room. </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Если этот флажок установлен, будет использоваться указанное выше расстояние «Скрыть объекты», чтобы скрывать объекты на улице, когда ты находишься в помещении. </target>
+        <target xml:space="preserve" state="translated">Если этот флажок установлен, будет использоваться указанное выше расстояние «Скрыть объекты», чтобы скрывать объекты на улице, когда вы находитесь в помещении. </target>
       </trans-unit>
       <trans-unit id="Hide Objects In Other Rooms At Distance" xml:space="preserve">
         <source xml:space="preserve">Hide Objects In Other Rooms At Distance</source>
@@ -68354,7 +68354,7 @@ Eco</target>
       <trans-unit id="Hide Outdoors Objects When Indoors&#10;" xml:space="preserve">
         <source xml:space="preserve">Hide Outdoors Objects When Indoors
 </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Скрывать предметы, относящиеся к улице, когда ты находишься в помещении
+        <target xml:space="preserve" state="translated">Скрывать предметы снаружи, когда вы находитесь в помещении
 </target>
       </trans-unit>
       <trans-unit id="General&#10;" xml:space="preserve">
@@ -68558,7 +68558,7 @@ Once linked and enabled, the integration will activate when you connect to a Twi
       <trans-unit id="Cull Outdoors Objects When Indoors&#10;" xml:space="preserve">
         <source xml:space="preserve">Cull Outdoors Objects When Indoors
 </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Убирать объекты из интерьера, когда находишься в помещении
+        <target xml:space="preserve" state="translated">Убирать объекты снаружи, когда находитесь в помещении
 </target>
       </trans-unit>
       <trans-unit id="Restart Tutorial&#10;&#10;" xml:space="preserve">
@@ -69579,19 +69579,19 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Stars required to install a Basic-slot plugin module." xml:space="preserve">
         <source xml:space="preserve">Stars required to install a Basic-slot plugin module.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Для установки модуля плагина Basic-slot требуются звезды.</target>
+        <target state="translated">Для установки модуля в ячейку базового модуля требуются звезды.</target>
       </trans-unit>
       <trans-unit id="Stars required to install an Advanced-slot plugin module." xml:space="preserve">
         <source xml:space="preserve">Stars required to install an Advanced-slot plugin module.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Для установки этого плагина требуется модуль Advanced-slot.</target>
+        <target state="translated">Для установки модуля в ячейку Продвинутого модуля требуются звезды.</target>
       </trans-unit>
       <trans-unit id="Stars required to install a Modern-slot plugin module." xml:space="preserve">
         <source xml:space="preserve">Stars required to install a Modern-slot plugin module.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Для установки этого плагина требуется модуль Modern-slot.</target>
+        <target state="translated">Для установки модуля в ячейку Современного модуля требуются звезды.</target>
       </trans-unit>
       <trans-unit id="Stars required to install a Specialty-slot plugin module." xml:space="preserve">
         <source xml:space="preserve">Stars required to install a Specialty-slot plugin module.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Для установки модуля плагина «Specialty-slot» требуются звезды.</target>
+        <target state="translated">Для установки модуля в ячейку Специализированных подулей требуются звезды.</target>
       </trans-unit>
       <trans-unit id="Explosion Can Destroy World Objects" xml:space="preserve">
         <source xml:space="preserve">Explosion Can Destroy World Objects</source>
@@ -69644,7 +69644,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Settlement Active Citizen Professions" xml:space="preserve">
         <source xml:space="preserve">Settlement Active Citizen Professions</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Поселение Активный гражданин Профессии</target>
+        <target state="translated">Профессии активных граждан Поселения</target>
       </trans-unit>
       <trans-unit id="The number of distinct professions held by the active citizens of the given settlement." xml:space="preserve">
         <source xml:space="preserve">The number of distinct professions held by the active citizens of the given settlement.</source>
@@ -69652,7 +69652,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Settlement Citizen Professions" xml:space="preserve">
         <source xml:space="preserve">Settlement Citizen Professions</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Поселение Граждане Профессии</target>
+        <target state="translated">Профессии граждан в Поселении</target>
       </trans-unit>
       <trans-unit id="The number of distinct professions held by the citizens of the given settlement (active and inactive, but never abandoned)." xml:space="preserve">
         <source xml:space="preserve">The number of distinct professions held by the citizens of the given settlement (active and inactive, but never abandoned).</source>
@@ -74508,7 +74508,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Tell admins in game when a check finds mod updates, and at login while any are waiting.">
         <source xml:space="preserve">Tell admins in game when a check finds mod updates, and at login while any are waiting.</source>
-        <target state="translated">Сообщайте администраторам в игре, когда проверка обнаруживает обновления модов, а также при входе в игру, если какие-то обновления ожидают установки.</target>
+        <target state="translated">Сообщает администраторам в игре, когда проверка обнаруживает обновления модов, а также при входе в игру, если какие-то обновления ожидают установки.</target>
       </trans-unit>
       <trans-unit id="mods">
         <source xml:space="preserve">mods</source>
@@ -74878,7 +74878,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Dinner Party fresh! ({0} remaining)">
         <source xml:space="preserve">Dinner Party fresh! (<ph id="0">{0}</ph> remaining)</source>
-        <target state="translated">Званный ужин готов!(<ph id="0">{0}</ph> оставшиеся)</target>
+        <target state="translated">Свежее, для званого ужина! (<ph id="0">{0}</ph> осталось)</target>
       </trans-unit>
       <trans-unit id="The contents of this account are private.">
         <source xml:space="preserve">The contents of this account are private.</source>
@@ -74886,11 +74886,11 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="to see how this item trades across the server">
         <source xml:space="preserve">to see how this item trades across the server</source>
-        <target state="translated">посмотреть, как этот предмет торгуется на сервере</target>
+        <target state="translated">чтобы посмотреть сделки с этим предметом на сервере</target>
       </trans-unit>
       <trans-unit id="Click to see how this item trades across the server">
         <source xml:space="preserve">Click to see how this item trades across the server</source>
-        <target state="translated">Нажмите, чтобы посмотреть, как этот предмет торгуется на сервере</target>
+        <target state="translated">Нажмите, чтобы посмотреть сделки с этим предметом на сервере</target>
       </trans-unit>
       <trans-unit id="to open this shop's history">
         <source xml:space="preserve">to open this shop's history</source>
@@ -74974,15 +74974,15 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Release">
         <source xml:space="preserve">Release</source>
-        <target state="translated">Выпуск</target>
+        <target state="translated">Отказаться</target>
       </trans-unit>
       <trans-unit id="Take Ownership">
         <source xml:space="preserve">Take Ownership</source>
-        <target state="translated">Взять на себя ответственность</target>
+        <target state="translated">Стать владельцем</target>
       </trans-unit>
       <trans-unit id="Release Ownership">
         <source xml:space="preserve">Release Ownership</source>
-        <target state="translated">Право собственности на выпуск</target>
+        <target state="translated">Оставить Проект</target>
       </trans-unit>
       <trans-unit id="Walk away from this machine's process; it will stop until another citizen takes it over.">
         <source xml:space="preserve">Walk away from this machine's process; it will stop until another citizen takes it over.</source>
@@ -75022,7 +75022,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="{0} enabled links point at storages you don't have access to (e.g. someone's personal vehicle). This object still uses them.">
         <source xml:space="preserve"><ph id="0">{0}</ph> enabled links point at storages you don't have access to (e.g. someone's personal vehicle). This object still uses them.</source>
-        <target state="translated"><ph id="0">{0}</ph> активные ссылки ведут на хранилища, к которым у вас нет доступа (например, на чей-то личный автомобиль). Этот объект по-прежнему их использует.</target>
+        <target state="translated"><ph id="0">{0}</ph> активные связки ведут на хранилища, к которым у вас нет доступа (например, на чей-то личный транспорт). Этот объект по-прежнему их использует.</target>
       </trans-unit>
       <trans-unit id="+{0} matching items in hidden storages. Click to show them.">
         <source xml:space="preserve">+<ph id="0">{0}</ph> matching items in hidden storages. Click to show them.</source>
@@ -75130,7 +75130,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="purchases">
         <source xml:space="preserve">purchases</source>
-        <target state="translated">покупка</target>
+        <target state="translated">покупки</target>
       </trans-unit>
       <trans-unit id="The citizen who spent the most at your shops over the window.">
         <source xml:space="preserve">The citizen who spent the most at your shops over the window.</source>
@@ -75210,24 +75210,30 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="All trades">
         <source xml:space="preserve">All trades</source>
+        <target state="translated">Все сделки</target>
       </trans-unit>
       <trans-unit id="You have no shop standing.">
         <source xml:space="preserve">You have no shop standing.</source>
+        <target state="translated">У вас нет установленных магазинов.</target>
       </trans-unit>
       <trans-unit id="A shop's history follows the shop itself: place one and what it trades will show up here.">
         <source xml:space="preserve">A shop's history follows the shop itself: place one and what it trades will show up here.</source>
+        <target state="translated">История сделок магазина: установите магазин и тут будут отображаться торговые сделки магазина.</target>
       </trans-unit>
       <trans-unit id="No shop selected.">
         <source xml:space="preserve">No shop selected.</source>
+        <target state="translated">Не выбран магазин.</target>
       </trans-unit>
       <trans-unit id="Tick one or more shops above to see what they traded.">
         <source xml:space="preserve">Tick one or more shops above to see what they traded.</source>
       </trans-unit>
       <trans-unit id="No trades in this window.">
         <source xml:space="preserve">No trades in this window.</source>
+        <target state="translated">Нет сделок для отображения здесь.</target>
       </trans-unit>
       <trans-unit id="Nothing was bought or sold over the selected period. Widen it to look further back.">
         <source xml:space="preserve">Nothing was bought or sold over the selected period. Widen it to look further back.</source>
+        <target state="translated">Ничего не было продано или куплено за выбранный период. Расширьте период поиска.</target>
       </trans-unit>
       <trans-unit id="Net">
         <source xml:space="preserve">Net</source>
@@ -75465,6 +75471,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="shops">
         <source xml:space="preserve">shops</source>
+        <target state="translated">магазины</target>
       </trans-unit>
       <trans-unit id="avg">
         <source xml:space="preserve">avg</source>
@@ -75889,6 +75896,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Waiting for the save to load">
         <source xml:space="preserve">Waiting for the save to load</source>
+        <target state="translated">Ожидание загрузки сохранения</target>
       </trans-unit>
       <trans-unit id="Recording">
         <source xml:space="preserve">Recording</source>
@@ -75985,6 +75993,7 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="Track a mod with /mods track and its mod.io id, or with Track in the Browse Mods tab. Follow a collection with /mods trackcollection and its id.">
         <source xml:space="preserve">Track a mod with /mods track and its mod.io id, or with Track in the Browse Mods tab. Follow a collection with /mods trackcollection and its id.</source>
+        <target state="translated">Отслеживает моды через /mods track и их id на mod.io, или через отслеживание через вкладку обзора модов. Следует по коллекции через /mods trackcollection и их id.</target>
       </trans-unit>
       <trans-unit id="{0:yyyy-MM-dd HH:mm} UTC">
         <source xml:space="preserve"><ph id="0">{0:yyyy-MM-dd HH:mm}</ph> UTC</source>
@@ -76436,15 +76445,18 @@ The machine will now run with your talents, and use the storages linked for you 
       </trans-unit>
       <trans-unit id="You now own the process of {0}.">
         <source xml:space="preserve">You now own the process of <ph id="0">{0}</ph>.</source>
+        <target state="translated">Теперь вы владеете процессами <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="You released the process of {0}.">
         <source xml:space="preserve">You released the process of <ph id="0">{0}</ph>.</source>
+        <target state="translated">Вы отказались от процессов в <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} level {1}">
         <source xml:space="preserve"><ph id="0">{0}</ph> level <ph id="1">{1}</ph></source>
       </trans-unit>
       <trans-unit id="You abandoned {0}: your ownership of {1} is released and it stops.">
         <source xml:space="preserve">You abandoned <ph id="0">{0}</ph>: your ownership of <ph id="1">{1}</ph> is released and it stops.</source>
+        <target state="translated">Вы отказались от <ph id="0">{0}</ph>: аннулировано ваше право на <ph id="1">{1}</ph>, теперь простаивает .</target>
       </trans-unit>
       <trans-unit id="Processed by {0}.">
         <source xml:space="preserve">Processed by <ph id="0">{0}</ph>.</source>
@@ -76597,6 +76609,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="Checking mod.io and installing what's missing or out of date...">
         <source xml:space="preserve">Checking mod.io and installing what's missing or out of date...</source>
+        <target state="translated">Проверка на mod.io и установка недостающих или устаревших файлов...</target>
       </trans-unit>
       <trans-unit id="The mod.io update check hasn't started yet.">
         <source xml:space="preserve">The mod.io update check hasn't started yet.</source>
@@ -76615,6 +76628,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="Checking mod.io...">
         <source xml:space="preserve">Checking mod.io...</source>
+        <target state="translated">Проверка на mod.io...</target>
       </trans-unit>
       <trans-unit id="Re-read Configs/ModKit.eco, checking mod.io...">
         <source xml:space="preserve">Re-read Configs/ModKit.eco, checking mod.io...</source>
@@ -76636,6 +76650,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="Nothing was installed: every tracked mod is up to date, pinned or skipped, or /mods list says why it couldn't be.">
         <source xml:space="preserve">Nothing was installed: every tracked mod is up to date, pinned or skipped, or /mods list says why it couldn't be.</source>
+        <target state="translated">Нет установленных модов: все отслеживаемые моды обновлены, закреплены или пропущены, либо уточните информацию через /mods list почему не удалась установка.</target>
       </trans-unit>
       <trans-unit id="{0} ships several versions, and only one can be installed. Which should this server use? Its updates will install the same one.">
         <source xml:space="preserve"><ph id="0">{0}</ph> ships several versions, and only one can be installed. Which should this server use? Its updates will install the same one.</source>
@@ -76720,12 +76735,14 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
       </trans-unit>
       <trans-unit id="{0} mod update(s) waiting: {1}. /mods list for details.">
         <source xml:space="preserve"><ph id="0">{0}</ph> mod update(s) waiting: <ph id="1">{1}</ph>. /mods list for details.</source>
+        <target state="translated"><ph id="0">{0}</ph> обновление модов: <ph id="1">{1}</ph>. /mods list чтобы просмотреть детали.</target>
       </trans-unit>
       <trans-unit id="{0} mod(s) installed from mod.io load when the server restarts: {1}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> mod(s) installed from mod.io load when the server restarts: <ph id="1">{1}</ph>.</source>
       </trans-unit>
       <trans-unit id="Waiting for a version to be chosen: {0}. /mods sync asks.">
         <source xml:space="preserve">Waiting for a version to be chosen: <ph id="0">{0}</ph>. /mods sync asks.</source>
+        <target state="translated">Ожидание выбора версии: <ph id="0">{0}</ph>. /mods sync - запрашивает информацию.</target>
       </trans-unit>
       <trans-unit id="mod.io has updates for {0}. /mods list for details.">
         <source xml:space="preserve">mod.io has updates for <ph id="0">{0}</ph>. /mods list for details.</source>
@@ -76906,12 +76923,15 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Unit price">
         <source xml:space="preserve">Unit price</source>
+        <target state="translated">Цена за 1шт</target>
       </trans-unit>
       <trans-unit id="Qty">
         <source xml:space="preserve">Qty</source>
+        <target state="translated">Кол-во</target>
       </trans-unit>
       <trans-unit id="Every sale and purchase this shop has made, with what it kept after tax.">
         <source xml:space="preserve">Every sale and purchase this shop has made, with what it kept after tax.</source>
+        <target state="translated">Все покупки и продажи в этом магазине, с отображением итогов после налогооблажения.</target>
       </trans-unit>
       <trans-unit id="Hide this storage from the linked storage lists of nearby crafting tables and machines. They can then no longer take from it, and automatic deposits into it stop as well.">
         <source xml:space="preserve">Hide this storage from the linked storage lists of nearby crafting tables and machines. They can then no longer take from it, and automatic deposits into it stop as well.</source>
@@ -76957,9 +76977,11 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Day -1">
         <source xml:space="preserve">Day -1</source>
+        <target state="translated">День -1</target>
       </trans-unit>
       <trans-unit id="Day -7">
         <source xml:space="preserve">Day -7</source>
+        <target state="translated">День -7</target>
       </trans-unit>
       <trans-unit id="By transfer type">
         <source xml:space="preserve">By transfer type</source>
@@ -76973,12 +76995,14 @@ Performance impact: Very High</source>
       </trans-unit>
       <trans-unit id="Shop">
         <source xml:space="preserve">Shop</source>
+        <target state="translated">Магазин</target>
       </trans-unit>
       <trans-unit id="Who sells the most">
         <source xml:space="preserve">Who sells the most</source>
       </trans-unit>
       <trans-unit id="Deal">
         <source xml:space="preserve">Deal</source>
+        <target state="translated">Сделка</target>
       </trans-unit>
       <trans-unit id="Customer">
         <source xml:space="preserve">Customer</source>
@@ -77031,6 +77055,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Every sale and purchase of the shops you own, with what they kept after tax.">
         <source xml:space="preserve">Every sale and purchase of the shops you own, with what they kept after tax.</source>
+        <target state="translated">Все покупки и продажи в ваших магазинов, с отображением итогов после налогооблажения.</target>
       </trans-unit>
       <trans-unit id="Market Analysis">
         <source xml:space="preserve">Market Analysis</source>
@@ -77198,6 +77223,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="End every reprieve now, so cracking blocks fall without waiting out their delay.">
         <source xml:space="preserve">End every reprieve now, so cracking blocks fall without waiting out their delay.</source>
+        <target state="translated">Завершить ожидание отсрочки, чтобы все треснутые блоки упали, не дожидаясь своей очереди.</target>
         <note>Help text for chat command /collapsenow</note>
       </trans-unit>
       <trans-unit id="bake">
@@ -77449,6 +77475,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Sea Level Rises At Temperature Delta">
         <source xml:space="preserve">Sea Level Rises At Temperature Delta</source>
+        <target state="translated">Дельта температуры для поднятия уровня моря</target>
       </trans-unit>
       <trans-unit id="Degrees Per Sea Level Meter Rise">
         <source xml:space="preserve">Degrees Per Sea Level Meter Rise</source>
@@ -77459,6 +77486,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="For every X degrees of warming over the base 'SeaLevelRisesAtTemperatureDelta' value, the sea level will rise 1 meter.">
         <source xml:space="preserve">For every X degrees of warming over the base 'SeaLevelRisesAtTemperatureDelta' value, the sea level will rise 1 meter.</source>
+        <target state="translated">За каждые X градусов потепления свыше значения 'SeaLevelRisesAtTemperatureDelta', уровень моря будет повышаться на 1 метр.</target>
       </trans-unit>
       <trans-unit id="For every X ppm over the base 'TemperaturesRiseAtCO2ppm' value, the global temperature level will rise 1 degree.">
         <source xml:space="preserve">For every X ppm over the base 'TemperaturesRiseAtCO2ppm' value, the global temperature level will rise 1 degree.</source>
@@ -77519,6 +77547,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Loose: piles up {0} blocks high and slides down anything steeper, unless it rests on a rock or masonry ledge or is wedged between two solids. Gives no grip to what is built against it.">
         <source xml:space="preserve">Loose: piles up <ph id="0">{0}</ph> blocks high and slides down anything steeper, unless it rests on a rock or masonry ledge or is wedged between two solids. Gives no grip to what is built against it.</source>
+        <target state="translated">Рыхлый: складывается в кучи не более <ph id="0">{0}</ph> блока и скатывается с любой более крутой поверхности, если только не опирается на камень или выступ из каменной кладки либо не зажат между двумя твёрдыми блоками. Не даёт сцепления тому, что построено сбоку вплотную к нему.</target>
       </trans-unit>
       <trans-unit id="Spans {0} blocks over a cave or a tunnel: a mine {1} wide holds without pillars.">
         <source xml:space="preserve">Spans <ph id="0">{0}</ph> blocks over a cave or a tunnel: a mine <ph id="1">{1}</ph> wide holds without pillars.</source>
@@ -77558,6 +77587,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Produces {0} PPM of air pollution per hour when operating.{1}{2}">
         <source xml:space="preserve">Produces <ph id="0">{0}</ph> PPM of air pollution per hour when operating.<ph id="1">{1}</ph><ph id="2">{2}</ph></source>
+        <target state="translated">При работе создаёт <ph id="0">{0}</ph> PPM загрязнения воздуха в час.<ph id="1">{1}</ph><ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="Exhaust: raises CO2 but causes no acid rain.">
         <source xml:space="preserve">Exhaust: raises CO2 but causes no acid rain.</source>
@@ -77954,6 +77984,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Spawns walls of painted blocks for performance tests: random colors and patterns on every face, ">
         <source xml:space="preserve">Spawns walls of painted blocks for performance tests: random colors and patterns on every face, </source>
+        <target state="translated">Создаёт стены из окрашенных блоков для тестирования производительности: случайные цвета на каждой грани блоков,</target>
       </trans-unit>
       <trans-unit id="Image map: the biome image contains colors that match no biome: {0}. Accepted colors (opaque): {1}.">
         <source xml:space="preserve">Image map: the biome image contains colors that match no biome: <ph id="0">{0}</ph>. Accepted colors (opaque): <ph id="1">{1}</ph>.</source>
@@ -78037,6 +78068,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="You feel stuffed: the calories above your stomach capacity stay until you spend them.">
         <source xml:space="preserve">You feel stuffed: the calories above your stomach capacity stay until you spend them.</source>
+        <target state="translated">Вы переели: калории свыше вместимости вашего желудка сохранятся, пока вы их не потратите.</target>
       </trans-unit>
       <trans-unit id="Structural view">
         <source xml:space="preserve">Structural view</source>
@@ -78220,6 +78252,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Your stomach doesn't hold enough calories for this labor. Eat {0} ({1} calories) from your inventory to work?">
         <source xml:space="preserve">Your stomach doesn't hold enough calories for this labor. Eat <ph id="0">{0}</ph> (<ph id="1">{1}</ph> calories) from your inventory to work?</source>
+        <target state="translated">В вашем желудке недостаточно калорий. Съесть <ph id="0">{0}</ph> (<ph id="1">{1}</ph> калорий) из вашего инвентаря для продолжения работы?</target>
       </trans-unit>
       <trans-unit id="Your food changed in your inventory, labor stopped.">
         <source xml:space="preserve">Your food changed in your inventory, labor stopped.</source>
@@ -78232,9 +78265,11 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Emits exhaust: raises CO2 but causes no acid rain.">
         <source xml:space="preserve">Emits exhaust: raises CO2 but causes no acid rain.</source>
+        <target state="translated">Выхлопные газы: повышает CO2, но не вызывает кислотный дождь.</target>
       </trans-unit>
       <trans-unit id="Sea level rises {0} meter every {1} degrees of warming past {2} degrees (rising by {3} meters per day, {4} meters raised so far)">
         <source xml:space="preserve">Sea level rises <ph id="0">{0}</ph> meter every <ph id="1">{1}</ph> degrees of warming past <ph id="2">{2}</ph> degrees (rising by <ph id="3">{3}</ph> meters per day, <ph id="4">{4}</ph> meters raised so far)</source>
+        <target state="translated">Уровень моря повышается на <ph id="0">{0}</ph> метр(ов) за каждые <ph id="1">{1}</ph> градусов потепления свыше <ph id="2">{2}</ph> градусов (повышается на <ph id="3">{3}</ph> метр(ов) в день, уже выше уровня на <ph id="4">{4}</ph> метр(ов))</target>
       </trans-unit>
       <trans-unit id="Structural Integrity Effects">
         <source xml:space="preserve">Structural Integrity Effects</source>
@@ -78371,6 +78406,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Raw Total:">
         <source xml:space="preserve">Raw Total:</source>
+        <target state="translated">Предварительный итог:</target>
       </trans-unit>
       <trans-unit id="Its own sources only: its influence grows from this.">
         <source xml:space="preserve">Its own sources only: its influence grows from this.</source>
@@ -78383,6 +78419,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Citizen Residencies of {0}">
         <source xml:space="preserve">Citizen Residencies of <ph id="0">{0}</ph></source>
+        <target state="translated">Постройки граждан <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="+{0}">
         <source xml:space="preserve">+<ph id="0">{0}</ph></source>
@@ -78401,9 +78438,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Culture of Citizens">
         <source xml:space="preserve">Culture of Citizens</source>
+        <target state="translated">Культура от жителей</target>
       </trans-unit>
       <trans-unit id="Citizen Residencies">
         <source xml:space="preserve">Citizen Residencies</source>
+        <target state="translated">Постройки Граждан</target>
       </trans-unit>
       <trans-unit id="Admin boosts and minimum culture">
         <source xml:space="preserve">Admin boosts and minimum culture</source>
@@ -78567,6 +78606,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Influence Shape:">
         <source xml:space="preserve">Influence Shape:</source>
+        <target state="translated">Форма зоны влияния:</target>
       </trans-unit>
       <trans-unit id="[StructuralIntegrity] forms {0}">
         <source xml:space="preserve">[StructuralIntegrity] forms <ph id="0">{0}</ph></source>
@@ -78588,6 +78628,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} of the walls are painted ({1}/{2}). A fully painted room adds {3}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> of the walls are painted (<ph id="1">{1}</ph>/<ph id="2">{2}</ph>). A fully painted room adds <ph id="3">{3}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph> стен окрашено (<ph id="1">{1}</ph>/<ph id="2">{2}</ph>). Полностью окрашенная комната добавляет <ph id="3">{3}</ph>.</target>
       </trans-unit>
       <trans-unit id="No decoration, lighting or seating here. Each point of them adds {0} to the art.">
         <source xml:space="preserve">No decoration, lighting or seating here. Each point of them adds <ph id="0">{0}</ph> to the art.</source>
@@ -78609,6 +78650,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Painted walls">
         <source xml:space="preserve">Painted walls</source>
+        <target state="translated">Окрашенные стены</target>
       </trans-unit>
       <trans-unit id="Ground pollution">
         <source xml:space="preserve">Ground pollution</source>
@@ -78633,15 +78675,19 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="A {0} room is worth the art of the works it displays, capped by the tier of its walls. Furnishings alone give nothing.">
         <source xml:space="preserve">A <ph id="0">{0}</ph> room is worth the art of the works it displays, capped by the tier of its walls. Furnishings alone give nothing.</source>
+        <target state="translated"><ph id="0">{0}</ph> тип комнаты создает столько культуры, сколько в них находится объектов искусства, с учетом ограничений от уровня строительных материалов. Комнаты только с мебелью ничего не дают.</target>
       </trans-unit>
       <trans-unit id=" - {0} furniture adds {1} to the art per point, with the usual reductions for several of the same type, up to the room tier's cap.">
         <source xml:space="preserve"> - <ph id="0">{0}</ph> furniture adds <ph id="1">{1}</ph> to the art per point, with the usual reductions for several of the same type, up to the room tier's cap.</source>
+        <target state="translated">- Значение меблировки в категориях: <ph id="0">{0}</ph> добавляет <ph id="1">{1}</ph> к объекту искусства за каждое очко, с обычным уменьшением бонуса за каждый повторяющий объект того же типа, также учитывается ограничение от уровня строительных материалов.</target>
       </trans-unit>
       <trans-unit id=" - Painted walls add up to {0}.">
         <source xml:space="preserve"> - Painted walls add up to <ph id="0">{0}</ph>.</source>
+        <target state="translated">- Окрашенные стены добавляют до <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id=" - A further work of the same artist, and each room after the best one, count less.">
         <source xml:space="preserve"> - A further work of the same artist, and each room after the best one, count less.</source>
+        <target state="translated">- Каждая последующая работа от того же мастера и каждая последующая комната имеют меньший бонус.</target>
       </trans-unit>
       <trans-unit id="{0} is in an industrial or invalid room: it counts nothing.">
         <source xml:space="preserve"><ph id="0">{0}</ph> is in an industrial or invalid room: it counts nothing.</source>
@@ -78657,6 +78703,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No art in this claim.">
         <source xml:space="preserve">No art in this claim.</source>
+        <target state="translated">Нет объектов искусства в этом Владении.</target>
       </trans-unit>
       <trans-unit id="Outdoors">
         <source xml:space="preserve">Outdoors</source>
@@ -78692,6 +78739,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Waiting for a reviewer's approval.">
         <source xml:space="preserve">Waiting for a reviewer's approval.</source>
+        <target state="translated">Ожидание одобрения от модератора.</target>
       </trans-unit>
       <trans-unit id="Pick up rubble">
         <source xml:space="preserve">Pick up rubble</source>
@@ -78750,6 +78798,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No room in your hands for {0}.">
         <source xml:space="preserve">No room in your hands for <ph id="0">{0}</ph>.</source>
+        <target state="translated">У вас в руках нет места для <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Now waves the flag of {0}.">
         <source xml:space="preserve">Now waves the flag of <ph id="0">{0}</ph>.</source>
@@ -78759,9 +78808,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Minimum ({0} settings): {1}">
         <source xml:space="preserve">Minimum (<ph id="0">{0}</ph> settings): <ph id="1">{1}</ph></source>
+        <target state="translated">Минимум (настройки поселения <ph id="0">{0}</ph> ): <ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="{0} × {1} per point: +{2}">
         <source xml:space="preserve"><ph id="0">{0}</ph> × <ph id="1">{1}</ph> per point: +<ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph> × <ph id="1">{1}</ph> за каждое очко: +<ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="Capped at {0} ({1} settings)">
         <source xml:space="preserve">Capped at <ph id="0">{0}</ph> (<ph id="1">{1}</ph> settings)</source>
@@ -78895,15 +78946,19 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No presences in the last {0}.">
         <source xml:space="preserve">No presences in the last <ph id="0">{0}</ph>.</source>
+        <target state="translated">Нет посетителей за последние <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="No purchases in the last {0}.">
         <source xml:space="preserve">No purchases in the last <ph id="0">{0}</ph>.</source>
+        <target state="translated">Нет покупок за последние <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Presences">
         <source xml:space="preserve">Presences</source>
+        <target state="translated">Посетители</target>
       </trans-unit>
       <trans-unit id="Purchases">
         <source xml:space="preserve">Purchases</source>
+        <target state="translated">Торговые сделки</target>
       </trans-unit>
       <trans-unit id="Players without a settlement">
         <source xml:space="preserve">Players without a settlement</source>
@@ -78943,9 +78998,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds {0}, at most {1} of {2}.">
         <source xml:space="preserve">The votes on the property count as on a work of art: each voter counts the square root of their votes, spread across settlements. Each point of the result adds <ph id="0">{0}</ph>, at most <ph id="1">{1}</ph> of <ph id="2">{2}</ph>.</source>
+        <target state="translated">Отзывы о Владении учитываются как и отзывы об объекте искусства: отзывы от игроков учитываются как квадратный корень всех их отзывов, распределенных по поселениям. Каждое очко полученного результата даёт <ph id="0">{0}</ph>, максимум <ph id="1">{1}</ph> из <ph id="2">{2}</ph>.</target>
       </trans-unit>
       <trans-unit id="× {0} per point">
         <source xml:space="preserve">× <ph id="0">{0}</ph> per point</source>
+        <target state="translated">× <ph id="0">{0}</ph> за каждое очко</target>
       </trans-unit>
       <trans-unit id="At most {0} of {1} ({2})">
         <source xml:space="preserve">At most <ph id="0">{0}</ph> of <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
@@ -78958,9 +79015,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="The average of the two weakest sources. A source counts in full up to this value, then only the square root of what exceeds it, so the strongest source can't raise its own limit.">
         <source xml:space="preserve">The average of the two weakest sources. A source counts in full up to this value, then only the square root of what exceeds it, so the strongest source can't raise its own limit.</source>
+        <target state="translated">Среднее значение от двух наименьших источников культуры. Другие источники учитываются в полном объеме до этого значения, затем добавляется квадратный корень от оставшегося значения свыше, поэтому самый сильный источник не может превысить сам себя.</target>
       </trans-unit>
       <trans-unit id="Each source counts in full up to the average of the two weakest sources. Above it, only the square root of the excess counts.">
         <source xml:space="preserve">Each source counts in full up to the average of the two weakest sources. Above it, only the square root of the excess counts.</source>
+        <target state="translated">Каждый источник культуры учитываются в полном объеме, но не выше среднего значения от двух наименьших значений. Выше этого учитывается только квадратный корень из превышения.</target>
       </trans-unit>
       <trans-unit id="Average:">
         <source xml:space="preserve">Average:</source>
@@ -78970,12 +79029,15 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Sources count in full up to:">
         <source xml:space="preserve">Sources count in full up to:</source>
+        <target state="translated">Источники культуры, засчитываемые без штрафа до:</target>
       </trans-unit>
       <trans-unit id="Buildings">
         <source xml:space="preserve">Buildings</source>
+        <target state="translated">Постройки</target>
       </trans-unit>
       <trans-unit id="Activity">
         <source xml:space="preserve">Activity</source>
+        <target state="translated">Активность</target>
       </trans-unit>
       <trans-unit id="Raw">
         <source xml:space="preserve">Raw</source>
@@ -78991,9 +79053,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Sources count in full up to">
         <source xml:space="preserve">Sources count in full up to</source>
+        <target state="translated">Источники культуры, засчитываемые без штрафа до</target>
       </trans-unit>
       <trans-unit id="A settlement counts in full up to a limit, then only the square root of what exceeds it, so support spread over many settlements counts more. The limit is the sum of the square roots of every settlement's total.">
         <source xml:space="preserve">A settlement counts in full up to a limit, then only the square root of what exceeds it, so support spread over many settlements counts more. The limit is the sum of the square roots of every settlement's total.</source>
+        <target state="translated">Поселение учитывается в полном объёме до определённого предела, а далее учитывается только квадратный корень из превышающей его величины, поэтому поддержка других поселений влияет сильнее. Предел равен сумме квадратных корней из общего вклада каждого поселения.</target>
       </trans-unit>
       <trans-unit id="Citizen of {0} · Reputation {1}">
         <source xml:space="preserve">Citizen of <ph id="0">{0}</ph> · Reputation <ph id="1">{1}</ph></source>
@@ -79015,27 +79079,32 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Speaking well of others">
         <source xml:space="preserve">Speaking well of others</source>
+        <target state="translated">Хорошо отзывается о других</target>
       </trans-unit>
       <trans-unit id="Spread across settlements">
         <source xml:space="preserve">Spread across settlements</source>
+        <target state="translated">Распределение между поселениями</target>
       </trans-unit>
       <trans-unit id="Giver">
         <source xml:space="preserve">Giver</source>
       </trans-unit>
       <trans-unit id="Settlement of givers">
         <source xml:space="preserve">Settlement of givers</source>
+        <target state="translated">Поселение оценивших</target>
       </trans-unit>
       <trans-unit id="No positive reputation yet.">
         <source xml:space="preserve">No positive reputation yet.</source>
       </trans-unit>
       <trans-unit id="+{0} citizens at zero">
         <source xml:space="preserve">+<ph id="0">{0}</ph> citizens at zero</source>
+        <target state="translated">+<ph id="0">{0}</ph> граждан с нулевым значением</target>
       </trans-unit>
       <trans-unit id="No citizens.">
         <source xml:space="preserve">No citizens.</source>
       </trans-unit>
       <trans-unit id="Citizens at zero">
         <source xml:space="preserve">Citizens at zero</source>
+        <target state="translated">Граждан с нулевым значением</target>
       </trans-unit>
       <trans-unit id="The image should not exceed {0} KB.">
         <source xml:space="preserve">The image should not exceed <ph id="0">{0}</ph> KB.</source>
@@ -79156,6 +79225,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="As a Cultural Property, the {0} points from each room add to the culture of the owning Settlement ({1}), which grows its influence.">
         <source xml:space="preserve">As a Cultural Property, the <ph id="0">{0}</ph> points from each room add to the culture of the owning Settlement (<ph id="1">{1}</ph>), which grows its influence.</source>
+        <target state="translated">Т.к. это Культурный тип Владения, <ph id="0">{0}</ph> от каждой комнаты добавляется к культуре Поселения (<ph id="1">{1}</ph>), которое при этом получит расширение зоны влияния.</target>
       </trans-unit>
       <trans-unit id="Admin culture boost">
         <source xml:space="preserve">Admin culture boost</source>
@@ -79323,6 +79393,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="Does not rest on the weaker {0} under it: its weight goes by the {1} beside it.">
         <source xml:space="preserve">Does not rest on the weaker <ph id="0">{0}</ph> under it: its weight goes by the <ph id="1">{1}</ph> beside it.</source>
+        <target state="translated">Не опирается на более слабый материал <ph id="0">{0}</ph> под ним: вес этого блока рассчитывается на соседний <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Carries nothing of the {0} over it: it would not hold it.">
         <source xml:space="preserve">Carries nothing of the <ph id="0">{0}</ph> over it: it would not hold it.</source>
@@ -79471,9 +79542,11 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} per point of culture and {1} per citizen: {2} ({3} spawned)">
         <source xml:space="preserve"><ph id="0">{0}</ph> per point of culture and <ph id="1">{1}</ph> per citizen: <ph id="2">{2}</ph> (<ph id="3">{3}</ph> spawned)</source>
+        <target state="translated"><ph id="0">{0}</ph> за каждое очко культуры и <ph id="1">{1}</ph> за каждого гражданина: <ph id="2">{2}</ph> (<ph id="3">{3}</ph> выдано)</target>
       </trans-unit>
       <trans-unit id="{0} per point of culture: {1} ({2} spawned)">
         <source xml:space="preserve"><ph id="0">{0}</ph> per point of culture: <ph id="1">{1}</ph> (<ph id="2">{2}</ph> spawned)</source>
+        <target state="translated"><ph id="0">{0}</ph> за каждое очко культуры: <ph id="1">{1}</ph> (<ph id="2">{2}</ph> выдано)</target>
       </trans-unit>
       <trans-unit id="Exclave stakes claim land outside the influence of {0}, in the wilderness or in settlements that allow embassies. They grow with support claim papers, which also support homesteads outside any settlement.">
         <source xml:space="preserve">Exclave stakes claim land outside the influence of <ph id="0">{0}</ph>, in the wilderness or in settlements that allow embassies. They grow with support claim papers, which also support homesteads outside any settlement.</source>
@@ -79513,18 +79586,21 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} of influence, reaching {1}m from the center.">
         <source xml:space="preserve"><ph id="0">{0}</ph> of influence, reaching <ph id="1">{1}</ph>m from the center.</source>
+        <target state="translated"><ph id="0">{0}</ph> зоны влияния, достигают <ph id="1">{1}</ph>м от центра.</target>
       </trans-unit>
       <trans-unit id="It also stops at the boundary of {0}.">
         <source xml:space="preserve">It also stops at the boundary of <ph id="0">{0}</ph>.</source>
       </trans-unit>
       <trans-unit id="The boundary hides {0}, so the influence reaches further elsewhere, up to {1}m from the center.">
         <source xml:space="preserve">The boundary hides <ph id="0">{0}</ph>, so the influence reaches further elsewhere, up to <ph id="1">{1}</ph>m from the center.</source>
+        <target state="translated">Граница скрывает <ph id="0">{0}</ph>, так что зона влияния продолжается дальше в других местах, вплоть до <ph id="1">{1}</ph>м от центра.</target>
       </trans-unit>
       <trans-unit id="In total, {0} of influence are lost, as the influence cannot reach beyond {1}m.">
         <source xml:space="preserve">In total, <ph id="0">{0}</ph> of influence are lost, as the influence cannot reach beyond <ph id="1">{1}</ph>m.</source>
       </trans-unit>
       <trans-unit id="{0} influence, plus {1} per point of culture{2}.">
         <source xml:space="preserve"><ph id="0">{0}</ph> influence, plus <ph id="1">{1}</ph> per point of culture<ph id="2">{2}</ph>.</source>
+        <target state="translated"><ph id="0">{0}</ph> влияния, плюс <ph id="1">{1}</ph> за очки культуры<ph id="2">{2}</ph>.</target>
       </trans-unit>
       <trans-unit id=", up to {0}">
         <source xml:space="preserve">, up to <ph id="0">{0}</ph></source>
