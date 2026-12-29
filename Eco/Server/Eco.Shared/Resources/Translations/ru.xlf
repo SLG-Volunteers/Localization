@@ -76909,6 +76909,7 @@ Moving: it only applies once parked <ph id="1">{1}</ph> in the same spot.</sourc
         <source xml:space="preserve">Percentage of the view distance where chunks are forced to full detail - block models, lights and effects. At 0% the quality-based detail distances apply.
 
 Performance impact: Very High</source>
+        <target state="translated">Процент дальности видимости, в которой чанки имеют полную детализацию - модели блоков, освещение, эффекты. При 0% применяются стандартные настройки дальности видимости. Влияние на производительность: очень высокое</target>
       </trans-unit>
       <trans-unit id="Don't Warn When Dropping Garbage on Multiple Blocks">
         <source xml:space="preserve">Don't Warn When Dropping Garbage on Multiple Blocks</source>
@@ -77540,6 +77541,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="{0} blocks out from a column">
         <source xml:space="preserve"><ph id="0">{0}</ph> blocks out from a column</source>
+        <target state="translated"><ph id="0">{0}</ph> блоков от колонны</target>
       </trans-unit>
       <trans-unit id="{0} of structural weight piled on it">
         <source xml:space="preserve"><ph id="0">{0}</ph> of structural weight piled on it</source>
@@ -77566,6 +77568,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="none, it must rest on what holds it">
         <source xml:space="preserve">none, it must rest on what holds it</source>
+        <target state="translated">нет, должно опираться на твердое основание</target>
       </trans-unit>
       <trans-unit id="Cumulative Bonuses:">
         <source xml:space="preserve">Cumulative Bonuses:</source>
@@ -78591,6 +78594,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0} blocks out from a column, up to {1} stepped out as a corbel">
         <source xml:space="preserve"><ph id="0">{0}</ph> blocks out from a column, up to <ph id="1">{1}</ph> stepped out as a corbel</source>
+        <target state="translated"><ph id="0">{0}</ph> блоков от колонны, до <ph id="1">{1}</ph> в виде ступенчатой консоли</target>
       </trans-unit>
       <trans-unit id="Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.">
         <source xml:space="preserve">Floats: built in water, at any depth, it rests on the water as on the ground and carries up to its supported weight. Use enough of them under what you build.</source>
@@ -78600,6 +78604,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="For a full block. The hammer's form picker shows the values for each form.">
         <source xml:space="preserve">For a full block. The hammer's form picker shows the values for each form.</source>
+        <target state="translated">Для цельного блока. Молотком можно выбирать другие формы, имеющие другие параметры.</target>
       </trans-unit>
       <trans-unit id="Jurisdiction: {0}">
         <source xml:space="preserve">Jurisdiction: <ph id="0">{0}</ph></source>
@@ -79238,27 +79243,34 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="{0}: can pay for {1} of {2}">
         <source xml:space="preserve"><ph id="0">{0}</ph>: can pay for <ph id="1">{1}</ph> of <ph id="2">{2}</ph></source>
+        <target state="translated"><ph id="0">{0}</ph>: может заплатить за <ph id="1">{1}</ph> из <ph id="2">{2}</ph></target>
       </trans-unit>
       <trans-unit id="low funds">
         <source xml:space="preserve">low funds</source>
+        <target state="translated">мало валюты</target>
       </trans-unit>
       <trans-unit id="very low funds">
         <source xml:space="preserve">very low funds</source>
+        <target state="translated">очень мало валюты</target>
       </trans-unit>
       <trans-unit id="no funds">
         <source xml:space="preserve">no funds</source>
       </trans-unit>
       <trans-unit id="can pay for half or more of what it wants">
         <source xml:space="preserve">can pay for half or more of what it wants</source>
+        <target state="translated">может заплатить за половину или больше того, что запрашивает</target>
       </trans-unit>
       <trans-unit id="can pay for less than half of what it wants">
         <source xml:space="preserve">can pay for less than half of what it wants</source>
+        <target state="translated">может оплатить меньше половины запрашиваемого товара</target>
       </trans-unit>
       <trans-unit id="can pay for less than a tenth of what it wants">
         <source xml:space="preserve">can pay for less than a tenth of what it wants</source>
+        <target state="translated">может оплатить меньше одной десятой запрашиваемого товара</target>
       </trans-unit>
       <trans-unit id="can't pay for a single one">
         <source xml:space="preserve">can't pay for a single one</source>
+        <target state="translated">не может заплатить даже за одну штуку</target>
       </trans-unit>
       <trans-unit id="The bank account of {0} wasn't copied because {1}. {2}">
         <source xml:space="preserve">The bank account of <ph id="0">{0}</ph> wasn't copied because <ph id="1">{1}</ph>. <ph id="2">{2}</ph></source>
