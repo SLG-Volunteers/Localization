@@ -3207,7 +3207,7 @@
       </trans-unit>
       <trans-unit id="Any enzyme that can be used to bond proteins together." xml:space="preserve">
         <source xml:space="preserve">Any enzyme that can be used to bond proteins together.</source>
-        <target xml:space="preserve" state="translated">Een enzym die kan gebruikt worden om proteïnen te verbinden.</target>
+        <target xml:space="preserve" state="translated">Een enzym dat kan worden gebruikt om eiwitten aan elkaar te binden.</target>
       </trans-unit>
       <trans-unit id="An eclectic arrangement of vegetables." xml:space="preserve">
         <source xml:space="preserve">An eclectic arrangement of vegetables.</source>
@@ -5001,11 +5001,11 @@
       </trans-unit>
       <trans-unit id="Debt created." xml:space="preserve">
         <source xml:space="preserve">Debt created.</source>
-        <target xml:space="preserve" state="translated">Schuld gemaakt.</target>
+        <target xml:space="preserve" state="translated">Schuld aangemaakt.</target>
       </trans-unit>
       <trans-unit id="{0}'s debt was cancelled." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>'s debt was cancelled.</source>
-        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> z'n schuld is geannuleerd.</target>
+        <target xml:space="preserve" state="translated">De schuld van <ph id="0">{0}</ph> is geschrapt.</target>
       </trans-unit>
       <trans-unit id="User {0} can't be found." xml:space="preserve">
         <source xml:space="preserve">User <ph id="0">{0}</ph> can't be found.</source>
@@ -11664,7 +11664,7 @@
       </trans-unit>
       <trans-unit id="Your Debts" xml:space="preserve">
         <source xml:space="preserve">Your Debts</source>
-        <target xml:space="preserve" state="translated">Jouw Shulden</target>
+        <target xml:space="preserve" state="translated">Jouw schulden</target>
       </trans-unit>
       <trans-unit id="Distance" xml:space="preserve">
         <source xml:space="preserve">Distance</source>
@@ -26384,7 +26384,7 @@
       </trans-unit>
       <trans-unit id="m{0}" xml:space="preserve">
         <source xml:space="preserve">m<ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">m <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">m<ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} was owned by {1}, which has been removed.  Ownership changed to {2}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> was owned by <ph id="1">{1}</ph>, which has been removed.  Ownership changed to <ph id="2">{2}</ph>.</source>
@@ -26698,7 +26698,7 @@
       </trans-unit>
       <trans-unit id="You can't afford that. You have {0} in {1} but need {2}." xml:space="preserve">
         <source xml:space="preserve">You can't afford that. You have <ph id="0">{0}</ph> in <ph id="1">{1}</ph> but need <ph id="2">{2}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dat kun je je niet veroorloven. Je hebt <ph id="0">{0}</ph> in <ph id="1">{1}</ph>, maar je hebt <ph id="2">{2}</ph> nodig.</target>
+        <target xml:space="preserve" state="translated">Dat kun je niet betalen. Je hebt <ph id="0">{0}</ph> op <ph id="1">{1}</ph>, maar je hebt <ph id="2">{2}</ph> nodig.</target>
       </trans-unit>
       <trans-unit id="You can't afford that, your store credit would drop to {0}." xml:space="preserve">
         <source xml:space="preserve">You can't afford that, your store credit would drop to <ph id="0">{0}</ph>.</source>
@@ -28544,7 +28544,7 @@
       </trans-unit>
       <trans-unit id="Map Entry Id" xml:space="preserve">
         <source xml:space="preserve">Map Entry Id</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Kaart-ID</target>
+        <target xml:space="preserve" state="translated">ID van kaartvermelding</target>
       </trans-unit>
       <trans-unit id="Invitation List" xml:space="preserve">
         <source xml:space="preserve">Invitation List</source>
@@ -41927,7 +41927,7 @@
       </trans-unit>
       <trans-unit id="Settlement we want to invite to join this settlement, or accept if they've already applied." xml:space="preserve">
         <source xml:space="preserve">Settlement we want to invite to join this settlement, or accept if they've already applied.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Nederzetting: we willen je uitnodigen om je bij deze nederzetting aan te sluiten, of je aanvraag goedkeuren als je je al hebt aangemeld.</target>
+        <target xml:space="preserve" state="translated">Nederzetting die we willen uitnodigen om zich bij deze nederzetting aan te sluiten, of die we accepteren als ze zich al heeft aangemeld.</target>
       </trans-unit>
       <trans-unit id="Add Child Settlement" xml:space="preserve">
         <source xml:space="preserve">Add Child Settlement</source>
@@ -43349,7 +43349,7 @@
       </trans-unit>
       <trans-unit id="Accept {0}'s invitation for {1} to become a member {2}." xml:space="preserve">
         <source xml:space="preserve">Accept <ph id="0">{0}</ph>'s invitation for <ph id="1">{1}</ph> to become a member <ph id="2">{2}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Accepteer <ph id="0">{0} de uitnodiging van</ph> voor <ph id="1">{1}</ph> om lid te worden van <ph id="2">{2}</ph>.</target>
+        <target xml:space="preserve" state="translated">Accepteer de uitnodiging van <ph id="0">{0}</ph> voor <ph id="1">{1}</ph> om lid te worden <ph id="2">{2}</ph>.</target>
       </trans-unit>
       <trans-unit id="{0} will become a member {1} of {2}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> will become a member <ph id="1">{1}</ph> of <ph id="2">{2}</ph>.</source>
@@ -43465,7 +43465,7 @@
       </trans-unit>
       <trans-unit id="This {0} has the following contracts relying on it, and if you pick it up those contracts will be ignored: {1}{2} {3}Proceed?" xml:space="preserve">
         <source xml:space="preserve">This <ph id="0">{0}</ph> has the following contracts relying on it, and if you pick it up those contracts will be ignored: <ph id="1">{1}</ph><ph id="2">{2}</ph> <ph id="3">{3}</ph>Proceed?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Deze <ph id="0">{0}</ph> heeft de volgende contracten die erop vertrouwen, en als je dit oppakt, worden die contracten genegeerd: <ph id="1">{1}</ph> <ph id="2">{2}</ph> <ph id="3">{3}</ph> Doorgaan?</target>
+        <target xml:space="preserve" state="translated">Deze <ph id="0">{0}</ph> heeft de volgende contracten die ervan afhangen; als je het object oppakt, worden die contracten genegeerd: <ph id="1">{1}</ph><ph id="2">{2}</ph> <ph id="3">{3}</ph>Doorgaan?</target>
       </trans-unit>
       <trans-unit id="Can't place there, blocked by {0}." xml:space="preserve">
         <source xml:space="preserve">Can't place there, blocked by <ph id="0">{0}</ph>.</source>
@@ -43837,7 +43837,7 @@
       </trans-unit>
       <trans-unit id="Min{0}{1}" xml:space="preserve">
         <source xml:space="preserve">Min<ph id="0">{0}</ph><ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Min <ph id="0">{0}</ph> <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">Min<ph id="0">{0}</ph><ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Plot is already a part of this deed." xml:space="preserve">
         <source xml:space="preserve">Plot is already a part of this deed.</source>
@@ -44197,7 +44197,7 @@
       </trans-unit>
       <trans-unit id="Total shelf life {0} by {1:P0} due being stored in {2}." xml:space="preserve">
         <source xml:space="preserve">Total shelf life <ph id="0">{0}</ph> by <ph id="1">{1:P0}</ph> due being stored in <ph id="2">{2}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Totale houdbaarheids<ph id="0">{0}</ph> door <ph id="1">{1:P0}</ph> omdat het is opgeslagen in <ph id="2">{2}</ph>.</target>
+        <target xml:space="preserve" state="translated">Totale houdbaarheid <ph id="0">{0}</ph> met <ph id="1">{1:P0}</ph> doordat het is opgeslagen in <ph id="2">{2}</ph>.</target>
       </trans-unit>
       <trans-unit id="increased" xml:space="preserve">
         <source xml:space="preserve">increased</source>
@@ -44217,7 +44217,7 @@
       </trans-unit>
       <trans-unit id="Max{0}{1}" xml:space="preserve">
         <source xml:space="preserve">Max<ph id="0">{0}</ph><ph id="1">{1}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Max <ph id="0">{0}</ph> <ph id="1">{1}</ph></target>
+        <target xml:space="preserve" state="translated">Max<ph id="0">{0}</ph><ph id="1">{1}</ph></target>
       </trans-unit>
       <trans-unit id="Press '{0}' to wake up." xml:space="preserve">
         <source xml:space="preserve">Press '<ph id="0">{0}</ph>' to wake up.</source>
@@ -45263,7 +45263,7 @@
       </trans-unit>
       <trans-unit id=" - Ignoring {0}: doesn't support {1}." xml:space="preserve">
         <source xml:space="preserve"> - Ignoring <ph id="0">{0}</ph>: doesn't support <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"> - <ph id="0">{0} negeren</ph>: ondersteunt <ph id="1">{1}</ph> niet.</target>
+        <target xml:space="preserve" state="translated"> - <ph id="0">{0}</ph> genegeerd: ondersteunt <ph id="1">{1}</ph> niet.</target>
       </trans-unit>
       <trans-unit id="{0} prevents this room from providing housing value:{1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> prevents this room from providing housing value:<ph id="1">{1}</ph></source>
@@ -62907,7 +62907,7 @@
       </trans-unit>
       <trans-unit id="The multiplier for tastiness at a dinner party for each tastiness preference." xml:space="preserve">
         <source xml:space="preserve">The multiplier for tastiness at a dinner party for each tastiness preference.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De vermenigvuldigingsfactor voor de smaak op een etentje voor elke smaakvoorkeur.</target>
+        <target xml:space="preserve" state="translated">De vermenigvuldiger voor de smaak op een etentje, per smaakvoorkeur.</target>
       </trans-unit>
       <trans-unit id="The multiplier number of different direct citizenships were held by attendees." xml:space="preserve">
         <source xml:space="preserve">The multiplier number of different direct citizenships were held by attendees.</source>
@@ -62939,7 +62939,7 @@
       </trans-unit>
       <trans-unit id="Click this to mark the dinner party finished and provide bonuses." xml:space="preserve">
         <source xml:space="preserve">Click this to mark the dinner party finished and provide bonuses.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Klik hier om het etentje als afgelopen te markeren en bonussen toe te kennen.</target>
+        <target xml:space="preserve" state="translated">Klik hier om het etentje als afgelopen te markeren en de bonussen toe te kennen.</target>
       </trans-unit>
       <trans-unit id="Clear all active dinner parties." xml:space="preserve">
         <source xml:space="preserve">Clear all active dinner parties.</source>
@@ -63308,11 +63308,11 @@
       </trans-unit>
       <trans-unit id="Test if the location is on one of these deeds." xml:space="preserve">
         <source xml:space="preserve">Test if the location is on one of these deeds.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Controleer of de locatie op een van deze percelen ligt.</target>
+        <target xml:space="preserve" state="translated">Controleer of de locatie op een van deze aktes ligt.</target>
       </trans-unit>
       <trans-unit id="Test if a given location is on one of the given deeds." xml:space="preserve">
         <source xml:space="preserve">Test if a given location is on one of the given deeds.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Controleer of een bepaalde locatie op een van de opgegeven akten staat.</target>
+        <target xml:space="preserve" state="translated">Controleer of een bepaalde locatie op een van de opgegeven aktes ligt.</target>
       </trans-unit>
       <trans-unit id="Ownership Type" xml:space="preserve">
         <source xml:space="preserve">Ownership Type</source>
@@ -63320,7 +63320,7 @@
       </trans-unit>
       <trans-unit id="Is On Owned Deed" xml:space="preserve">
         <source xml:space="preserve">Is On Owned Deed</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Is op eigen grond</target>
+        <target xml:space="preserve" state="translated">Ligt op akte in eigendom</target>
       </trans-unit>
       <trans-unit id="The citizen or title to check ownership for." xml:space="preserve">
         <source xml:space="preserve">The citizen or title to check ownership for.</source>
@@ -63332,7 +63332,7 @@
       </trans-unit>
       <trans-unit id="True if a given location is on a deed owned by the given citizen or title." xml:space="preserve">
         <source xml:space="preserve">True if a given location is on a deed owned by the given citizen or title.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dit is waar als een bepaalde locatie op een eigendomsakte staat die eigendom is van de betreffende burger of titel.</target>
+        <target xml:space="preserve" state="translated">Waar als een bepaalde locatie op een akte ligt die eigendom is van de opgegeven burger of titel.</target>
       </trans-unit>
       <trans-unit id="The list of triggers that will cause this law to activate.  If ANY is triggerd, it will trigger the law." xml:space="preserve">
         <source xml:space="preserve">The list of triggers that will cause this law to activate.  If ANY is triggerd, it will trigger the law.</source>
@@ -63811,7 +63811,7 @@
       </trans-unit>
       <trans-unit id="Dinner Party Bonuses" xml:space="preserve">
         <source xml:space="preserve">Dinner Party Bonuses</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bonussen voor etentjes</target>
+        <target xml:space="preserve" state="translated">Bonussen voor etentjes</target>
       </trans-unit>
       <trans-unit id="Talents Held" xml:space="preserve">
         <source xml:space="preserve">Talents Held</source>
@@ -63959,7 +63959,7 @@
       </trans-unit>
       <trans-unit id="{0} is on a deed owned by {1} ({2})" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> is on a deed owned by <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> staat op een perceel dat eigendom is van <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> ligt op een akte die eigendom is van <ph id="1">{1}</ph> (<ph id="2">{2}</ph>)</target>
       </trans-unit>
       <trans-unit id="Election is tied, no action taken." xml:space="preserve">
         <source xml:space="preserve">Election is tied, no action taken.</source>
@@ -65060,11 +65060,11 @@
       </trans-unit>
       <trans-unit id="Only the host of the dinner party can finish it (the owner of the deed)." xml:space="preserve">
         <source xml:space="preserve">Only the host of the dinner party can finish it (the owner of the deed).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Alleen de gastheer van het etentje kan het afmaken (de eigenaar van de akte).</target>
+        <target xml:space="preserve" state="translated">Alleen de gastheer van het etentje kan het beëindigen (de eigenaar van de akte).</target>
       </trans-unit>
       <trans-unit id="No Dinner Party culture bonus awarded since there was only one diner." xml:space="preserve">
         <source xml:space="preserve">No Dinner Party culture bonus awarded since there was only one diner.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Er werd geen 'Dinner Party'-cultuurbonus toegekend, omdat er maar één diner was.</target>
+        <target xml:space="preserve" state="translated">Er is geen cultuurbonus voor het etentje toegekend, omdat er maar één deelnemer was.</target>
       </trans-unit>
       <trans-unit id="Dining at a table will only trigger a Dinner Party when the table is on claimed land." xml:space="preserve">
         <source xml:space="preserve">Dining at a table will only trigger a Dinner Party when the table is on claimed land.</source>
@@ -65072,15 +65072,15 @@
       </trans-unit>
       <trans-unit id="{0} is not substantial enough to be served at a dinner party." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> is not substantial enough to be served at a dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> is niet substantieel genoeg om op een etentje te serveren.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> is niet voedzaam genoeg om op een etentje te serveren.</target>
       </trans-unit>
       <trans-unit id="Food is not fresh enough to qualify for a dinner party." xml:space="preserve">
         <source xml:space="preserve">Food is not fresh enough to qualify for a dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het eten is niet vers genoeg om op een etentje te serveren.</target>
+        <target xml:space="preserve" state="translated">Het eten is niet vers genoeg voor een etentje.</target>
       </trans-unit>
       <trans-unit id="You are already in a different active dinner party at {0}." xml:space="preserve">
         <source xml:space="preserve">You are already in a different active dinner party at <ph id="0">{0}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je bent al in een ander actief etentje op <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">Je doet al mee aan een ander actief etentje bij <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="You have already eaten {0} at this dinner party, so it won't add to the total score." xml:space="preserve">
         <source xml:space="preserve">You have already eaten <ph id="0">{0}</ph> at this dinner party, so it won't add to the total score.</source>
@@ -65088,11 +65088,11 @@
       </trans-unit>
       <trans-unit id="You have already eaten the maximum number of courses ({0}) at this dinner party." xml:space="preserve">
         <source xml:space="preserve">You have already eaten the maximum number of courses (<ph id="0">{0}</ph>) at this dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt al het maximale aantal gangen (<ph id="0">{0}</ph>) gegeten tijdens dit etentje.</target>
+        <target xml:space="preserve" state="translated">Je hebt al het maximale aantal gangen (<ph id="0">{0}</ph>) gegeten tijdens dit etentje.</target>
       </trans-unit>
       <trans-unit id="You have now eaten the maximum number of courses ({0}) at this dinner party. No more courses can be served to you." xml:space="preserve">
         <source xml:space="preserve">You have now eaten the maximum number of courses (<ph id="0">{0}</ph>) at this dinner party. No more courses can be served to you.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je hebt nu het maximale aantal gangen (<ph id="0">{0}</ph>) gegeten tijdens dit etentje. Er kunnen je geen gangen meer worden geserveerd.</target>
+        <target xml:space="preserve" state="translated">Je hebt nu het maximale aantal gangen (<ph id="0">{0}</ph>) gegeten tijdens dit etentje. Er kunnen je geen gangen meer worden geserveerd.</target>
       </trans-unit>
       <trans-unit id="Dining at table detected." xml:space="preserve">
         <source xml:space="preserve">Dining at table detected.</source>
@@ -65120,7 +65120,7 @@
       </trans-unit>
       <trans-unit id="No active dinner party to add test users to." xml:space="preserve">
         <source xml:space="preserve">No active dinner party to add test users to.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Er is geen actief diner om testgebruikers aan toe te voegen.</target>
+        <target xml:space="preserve" state="translated">Er is geen actief etentje om testgebruikers aan toe te voegen.</target>
       </trans-unit>
       <trans-unit id="Added {0} test users to party with {1} courses each." xml:space="preserve">
         <source xml:space="preserve">Added <ph id="0">{0}</ph> test users to party with <ph id="1">{1}</ph> courses each.</source>
@@ -65128,7 +65128,7 @@
       </trans-unit>
       <trans-unit id="Each dinner party you attend will give you culture and a bonus to your {0}." xml:space="preserve">
         <source xml:space="preserve">Each dinner party you attend will give you culture and a bonus to your <ph id="0">{0}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Elk etentje waar je naartoe gaat, levert je cultuur op en een bonus voor je <ph id="0">{0}</ph>.</target>
+        <target xml:space="preserve" state="translated">Elk etentje waar je naartoe gaat, levert je cultuur op en een bonus voor je <ph id="0">{0}</ph>.</target>
       </trans-unit>
       <trans-unit id="Dinner Parties{0}" xml:space="preserve">
         <source xml:space="preserve">Dinner Parties<ph id="0">{0}</ph></source>
@@ -65140,7 +65140,7 @@
       </trans-unit>
       <trans-unit id="Final Dinner Party Bonus: {0}" xml:space="preserve">
         <source xml:space="preserve">Final Dinner Party Bonus: <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Bonus voor het afscheidsdiner: <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Eindbonus van het etentje: <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="Dinner Party Bonus" xml:space="preserve">
         <source xml:space="preserve">Dinner Party Bonus</source>
@@ -65177,7 +65177,7 @@
       </trans-unit>
       <trans-unit id="Dinner Party at {0}" xml:space="preserve">
         <source xml:space="preserve">Dinner Party at <ph id="0">{0}</ph></source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dinerfeest op <ph id="0">{0}</ph></target>
+        <target xml:space="preserve" state="translated">Etentje bij <ph id="0">{0}</ph></target>
       </trans-unit>
       <trans-unit id="{0} was served {1} at {2} (+{3}, {4} total)." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> was served <ph id="1">{1}</ph> at <ph id="2">{2}</ph> (+<ph id="3">{3}</ph>, <ph id="4">{4}</ph> total).</source>
@@ -65203,7 +65203,7 @@
       </trans-unit>
       <trans-unit id="If another citizen dines at the table, a dinner party will be started." xml:space="preserve">
         <source xml:space="preserve">If another citizen dines at the table, a dinner party will be started.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Als een andere burger aan tafel komt eten, begint er een etentje.</target>
+        <target xml:space="preserve" state="translated">Als een andere burger aan tafel komt eten, begint er een etentje.</target>
       </trans-unit>
       <trans-unit id="guest" xml:space="preserve">
         <source xml:space="preserve">guest</source>
@@ -65215,7 +65215,7 @@
       </trans-unit>
       <trans-unit id="Performs dinner party operations." xml:space="preserve">
         <source xml:space="preserve">Performs dinner party operations.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Organiseert etentjes.</target>
+        <target xml:space="preserve" state="translated">Voert handelingen voor etentjes uit.</target>
       </trans-unit>
       <trans-unit id="Dinner" xml:space="preserve">
         <source xml:space="preserve">Dinner</source>
@@ -65227,19 +65227,19 @@
       </trans-unit>
       <trans-unit id="End the dinner party and assign bonuses?" xml:space="preserve">
         <source xml:space="preserve">End the dinner party and assign bonuses?</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje beëindigen en bonussen toekennen?</target>
+        <target xml:space="preserve" state="translated">Het etentje beëindigen en bonussen toekennen?</target>
       </trans-unit>
       <trans-unit id="Dinner Party Deed was destroyed!" xml:space="preserve">
         <source xml:space="preserve">Dinner Party Deed was destroyed!</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dinner Party Deed is vernietigd!</target>
+        <target xml:space="preserve" state="translated">Akte van het etentje is vernietigd!</target>
       </trans-unit>
       <trans-unit id="Dinner party was {0} on Day {1}." xml:space="preserve">
         <source xml:space="preserve">Dinner party was <ph id="0">{0}</ph> on Day <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje was <ph id="0">{0}</ph> op dag <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated">Het etentje was <ph id="0">{0}</ph> op dag <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Dinner party is {0} (has only one guest, needs at least two)." xml:space="preserve">
         <source xml:space="preserve">Dinner party is <ph id="0">{0}</ph> (has only one guest, needs at least two).</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje is <ph id="0">{0}</ph> (heeft maar één gast, er zijn er minstens twee nodig).</target>
+        <target xml:space="preserve" state="translated">Het etentje is <ph id="0">{0}</ph> (heeft maar één gast, er zijn er minstens twee nodig).</target>
       </trans-unit>
       <trans-unit id="Dinner party is {0}, will finish at {1}." xml:space="preserve" translate="no">
         <source xml:space="preserve">Dinner party is <ph id="0">{0}</ph>, will finish at <ph id="1">{1}</ph>.</source>
@@ -65309,7 +65309,7 @@
       </trans-unit>
       <trans-unit id="Dinner Party at {0} (Day {1})" xml:space="preserve">
         <source xml:space="preserve">Dinner Party at <ph id="0">{0}</ph> (Day <ph id="1">{1}</ph>)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Dinerfeestje op <ph id="0">{0}</ph> (Dag <ph id="1">{1}</ph>)</target>
+        <target xml:space="preserve" state="translated">Etentje bij <ph id="0">{0}</ph> (dag <ph id="1">{1}</ph>)</target>
       </trans-unit>
       <trans-unit id="penalty" xml:space="preserve">
         <source xml:space="preserve">penalty</source>
@@ -65345,7 +65345,7 @@
       </trans-unit>
       <trans-unit id="{0} a dinner party with {1} guests." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> a dinner party with <ph id="1">{1}</ph> guests.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> een etentje met <ph id="1">{1}</ph> gasten.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> een etentje met <ph id="1">{1}</ph> gasten.</target>
       </trans-unit>
       <trans-unit id="{0} {1}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph>.</source>
@@ -65353,15 +65353,15 @@
       </trans-unit>
       <trans-unit id="{0} a dinner party with {1}." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> a dinner party with <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> een etentje met <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> een etentje met <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Hosted a dinner party and served {0} their favorite dish, {1}." xml:space="preserve">
         <source xml:space="preserve">Hosted a dinner party and served <ph id="0">{0}</ph> their favorite dish, <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ik heb een etentje georganiseerd en <ph id="0">{0}</ph> hun favoriete gerecht geserveerd, <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated">Organiseerde een etentje en serveerde <ph id="0">{0}</ph> zijn of haar lievelingsgerecht: <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Hosted a dinner party and served {0} their most hated dish, {1}." xml:space="preserve">
         <source xml:space="preserve">Hosted a dinner party and served <ph id="0">{0}</ph> their most hated dish, <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ik heb een etentje georganiseerd en <ph id="0">{0}</ph> hun meest gehate gerecht geserveerd, <ph id="1">{1}</ph>.</target>
+        <target xml:space="preserve" state="translated">Organiseerde een etentje en serveerde <ph id="0">{0}</ph> zijn of haar meest gehate gerecht: <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="Breaking Bread" xml:space="preserve">
         <source xml:space="preserve">Breaking Bread</source>
@@ -65369,7 +65369,7 @@
       </trans-unit>
       <trans-unit id="Host a dinner party." xml:space="preserve">
         <source xml:space="preserve">Host a dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Organiseer een etentje.</target>
+        <target xml:space="preserve" state="translated">Organiseer een etentje.</target>
       </trans-unit>
       <trans-unit id="Host with the Most" xml:space="preserve">
         <source xml:space="preserve">Host with the Most</source>
@@ -65393,7 +65393,7 @@
       </trans-unit>
       <trans-unit id="Attend a dinner party as a guest." xml:space="preserve">
         <source xml:space="preserve">Attend a dinner party as a guest.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ga als gast naar een etentje.</target>
+        <target xml:space="preserve" state="translated">Ga als gast naar een etentje.</target>
       </trans-unit>
       <trans-unit id="Social Butterfly" xml:space="preserve">
         <source xml:space="preserve">Social Butterfly</source>
@@ -65417,7 +65417,7 @@
       </trans-unit>
       <trans-unit id="Attend a dinner party that generates more than 10 culture." xml:space="preserve">
         <source xml:space="preserve">Attend a dinner party that generates more than 10 culture.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ga naar een etentje dat meer dan 10 cultuurpunten oplevert.</target>
+        <target xml:space="preserve" state="translated">Ga naar een etentje dat meer dan 10 cultuurpunten oplevert.</target>
       </trans-unit>
       <trans-unit id="Gathering of Minds" xml:space="preserve">
         <source xml:space="preserve">Gathering of Minds</source>
@@ -65425,7 +65425,7 @@
       </trans-unit>
       <trans-unit id="Attend a dinner party that generates more than 50 culture." xml:space="preserve">
         <source xml:space="preserve">Attend a dinner party that generates more than 50 culture.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ga naar een etentje dat meer dan 50 cultuurpunten oplevert.</target>
+        <target xml:space="preserve" state="translated">Ga naar een etentje dat meer dan 50 cultuurpunten oplevert.</target>
       </trans-unit>
       <trans-unit id="A Legendary Feast" xml:space="preserve">
         <source xml:space="preserve">A Legendary Feast</source>
@@ -65433,7 +65433,7 @@
       </trans-unit>
       <trans-unit id="Attend a dinner party that generates more than  500 culture." xml:space="preserve">
         <source xml:space="preserve">Attend a dinner party that generates more than  500 culture.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Ga naar een etentje dat meer dan 500 cultuurpunten oplevert.</target>
+        <target xml:space="preserve" state="translated">Ga naar een etentje dat meer dan 500 cultuurpunten oplevert.</target>
       </trans-unit>
       <trans-unit id="Perfect Pairing" xml:space="preserve">
         <source xml:space="preserve">Perfect Pairing</source>
@@ -65441,7 +65441,7 @@
       </trans-unit>
       <trans-unit id="Host a dinner party where a guest eats their favorite food." xml:space="preserve">
         <source xml:space="preserve">Host a dinner party where a guest eats their favorite food.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Organiseer een etentje waar een gast zijn of haar favoriete eten eet.</target>
+        <target xml:space="preserve" state="translated">Organiseer een etentje waarop een gast zijn of haar lievelingseten eet.</target>
       </trans-unit>
       <trans-unit id="Culinary Faux Pas" xml:space="preserve">
         <source xml:space="preserve">Culinary Faux Pas</source>
@@ -65449,7 +65449,7 @@
       </trans-unit>
       <trans-unit id="Host a dinner party where a guest eats their least-favorite food." xml:space="preserve">
         <source xml:space="preserve">Host a dinner party where a guest eats their least-favorite food.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Organiseer een etentje waarbij een gast zijn minst favoriete eten moet eten.</target>
+        <target xml:space="preserve" state="translated">Organiseer een etentje waarop een gast zijn of haar minst favoriete eten eet.</target>
       </trans-unit>
       <trans-unit id="dinner party" xml:space="preserve">
         <source xml:space="preserve">dinner party</source>
@@ -66357,7 +66357,7 @@
       </trans-unit>
       <trans-unit id="This starts the dinner party!" xml:space="preserve">
         <source xml:space="preserve">This starts the dinner party!</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje kan beginnen!</target>
+        <target xml:space="preserve" state="translated">Hiermee begint het etentje!</target>
       </trans-unit>
       <trans-unit id="Remember: rooms cannot have any gaps for doors and windows, and you must build on land you own." xml:space="preserve">
         <source xml:space="preserve">Remember: rooms cannot have any gaps for doors and windows, and you must build on land you own.</source>
@@ -66393,7 +66393,7 @@
       </trans-unit>
       <trans-unit id="Host a Dinner Party" xml:space="preserve">
         <source xml:space="preserve">Host a Dinner Party</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Organiseer een etentje</target>
+        <target xml:space="preserve" state="translated">Een etentje organiseren</target>
       </trans-unit>
       <trans-unit id="Dinner parties generate culture, boost nutrition, and earn skill points!" xml:space="preserve">
         <source xml:space="preserve">Dinner parties generate culture, boost nutrition, and earn skill points!</source>
@@ -66490,7 +66490,7 @@
       </trans-unit>
       <trans-unit id="{0} at {1} had no deed found when initializing. Removing invalid object." xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> at <ph id="1">{1}</ph> had no deed found when initializing. Removing invalid object.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">{0}</ph> op <ph id="1">{1}</ph> er is geen deed gevonden bij het initialiseren. Ongeldig object verwijderen.</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph> op <ph id="1">{1}</ph> had bij het initialiseren geen akte. Ongeldig object wordt verwijderd.</target>
       </trans-unit>
       <trans-unit id="Error: Invalid position for room check." xml:space="preserve">
         <source xml:space="preserve">Error: Invalid position for room check.</source>
@@ -66626,7 +66626,7 @@
       </trans-unit>
       <trans-unit id="Deeds found: {0} ({1})" xml:space="preserve">
         <source xml:space="preserve">Deeds found: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Gevonden documenten: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>)</target>
+        <target xml:space="preserve" state="translated">Gevonden aktes: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>)</target>
       </trans-unit>
       <trans-unit id="Citizens affected: {0} ({1})" xml:space="preserve">
         <source xml:space="preserve">Citizens affected: <ph id="0">{0}</ph> (<ph id="1">{1}</ph>)</source>
@@ -67073,7 +67073,7 @@
       </trans-unit>
       <trans-unit id="Dinner Party Started" xml:space="preserve">
         <source xml:space="preserve">Dinner Party Started</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje is begonnen</target>
+        <target xml:space="preserve" state="translated">Etentje begonnen</target>
       </trans-unit>
       <trans-unit id="Walls cannot contain any gaps." xml:space="preserve">
         <source xml:space="preserve">Walls cannot contain any gaps.</source>
@@ -67081,7 +67081,7 @@
       </trans-unit>
       <trans-unit id="Finish Dinner Party" xml:space="preserve">
         <source xml:space="preserve">Finish Dinner Party</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Eetfeestje afronden</target>
+        <target xml:space="preserve" state="translated">Etentje beëindigen</target>
       </trans-unit>
       <trans-unit id="Current balance:" xml:space="preserve">
         <source xml:space="preserve">Current balance:</source>
@@ -67688,9 +67688,8 @@ Totale bodemvochtigheid: <ph id="1">{1}</ph></target>
       <trans-unit id="{0}&#10;sec" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph>
 sec</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt"><ph id="0">
-{0}</ph>
-sec</target>
+        <target xml:space="preserve" state="translated"><ph id="0">{0}</ph>
+s</target>
       </trans-unit>
       <trans-unit id="{0} previously was recycled by stack trace:&#10;{1}" xml:space="preserve">
         <source xml:space="preserve"><ph id="0">{0}</ph> previously was recycled by stack trace:
@@ -67813,7 +67812,7 @@ Bestaande kamer gevonden:</target>
       <trans-unit id="&#10;Deed Information:" xml:space="preserve">
         <source xml:space="preserve">
 Deed Information:</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">
+        <target xml:space="preserve" state="translated">
 Informatie over de akte:</target>
       </trans-unit>
       <trans-unit id="&#10;=== Result ===" xml:space="preserve">
@@ -67842,7 +67841,7 @@ Informatie over de akte:</target>
         <source xml:space="preserve">You will lose access to all items placed by <ph id="0">{0}</ph> on the deed:
 
 <ph id="1">{1}</ph>.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Je verliest de toegang tot alle items die door <ph id="0">{0}</ph> op de akte zijn geplaatst:
+        <target xml:space="preserve" state="translated">Je verliest de toegang tot alle voorwerpen die <ph id="0">{0}</ph> op de akte heeft geplaatst:
 
 <ph id="1">{1}</ph>.</target>
       </trans-unit>
@@ -68543,7 +68542,7 @@ het type onroerend goed niet is ingesteld op 'Woonhuis'.</target>
         <source xml:space="preserve">
 The list of players who have access to the deed.
 These players will have full authority  for objects on the deed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">
+        <target xml:space="preserve" state="translated">
 De lijst met spelers die toegang hebben tot de akte.
 Deze spelers hebben volledige zeggenschap over objecten op de akte.</target>
       </trans-unit>
@@ -68724,7 +68723,7 @@ Eigenaren hoeven geen huur of verhuiskosten te betalen.</target>
       <trans-unit id="Property On Deed:&#10;" xml:space="preserve">
         <source xml:space="preserve">Property On Deed:
 </source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Eigendom op akte:
+        <target xml:space="preserve" state="translated">Eigendom op akte:
 </target>
       </trans-unit>
       <trans-unit id="Submit Report&#10;" xml:space="preserve">
@@ -69485,7 +69484,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="The deed hosting the dinner party." xml:space="preserve">
         <source xml:space="preserve">The deed hosting the dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De akte waarin het etentje wordt georganiseerd.</target>
+        <target xml:space="preserve" state="translated">De akte waarop het etentje wordt gehouden.</target>
       </trans-unit>
       <trans-unit id="The citizen involved in the dinner party." xml:space="preserve">
         <source xml:space="preserve">The citizen involved in the dinner party.</source>
@@ -69501,11 +69500,11 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A dinner party has started." xml:space="preserve">
         <source xml:space="preserve">A dinner party has started.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Er is een etentje begonnen.</target>
+        <target xml:space="preserve" state="translated">Er is een etentje begonnen.</target>
       </trans-unit>
       <trans-unit id="Triggers laws on settlements influencing the deed and the citizens' settlements." xml:space="preserve">
         <source xml:space="preserve">Triggers laws on settlements influencing the deed and the citizens' settlements.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het activeert wetten voor nederzettingen die invloed hebben op de akte en de nederzettingen van de burgers.</target>
+        <target xml:space="preserve" state="translated">Activeert wetten van nederzettingen die invloed hebben op de akte en van de nederzettingen van de burgers.</target>
       </trans-unit>
       <trans-unit id="Dinner Party" xml:space="preserve">
         <source xml:space="preserve">Dinner Party</source>
@@ -69529,7 +69528,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Dinner Party Ended" xml:space="preserve">
         <source xml:space="preserve">Dinner Party Ended</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het etentje is voorbij</target>
+        <target xml:space="preserve" state="translated">Etentje beëindigd</target>
       </trans-unit>
       <trans-unit id="Number of guests who attended." xml:space="preserve">
         <source xml:space="preserve">Number of guests who attended.</source>
@@ -69537,7 +69536,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Total culture generated by the dinner party." xml:space="preserve">
         <source xml:space="preserve">Total culture generated by the dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">De totale cultuur die door het etentje wordt gegenereerd.</target>
+        <target xml:space="preserve" state="translated">De totale cultuur die het etentje heeft opgeleverd.</target>
       </trans-unit>
       <trans-unit id="Number of different settlements whose members attended." xml:space="preserve">
         <source xml:space="preserve">Number of different settlements whose members attended.</source>
@@ -69549,23 +69548,23 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A dinner party has finished." xml:space="preserve">
         <source xml:space="preserve">A dinner party has finished.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een etentje is afgelopen.</target>
+        <target xml:space="preserve" state="translated">Er is een etentje afgelopen.</target>
       </trans-unit>
       <trans-unit id="Participate In Dinner Party" xml:space="preserve">
         <source xml:space="preserve">Participate In Dinner Party</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Doe mee aan het etentje</target>
+        <target xml:space="preserve" state="translated">Deelnemen aan etentje</target>
       </trans-unit>
       <trans-unit id="A citizen participated in a dinner party." xml:space="preserve">
         <source xml:space="preserve">A citizen participated in a dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger nam deel aan een etentje.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft deelgenomen aan een etentje.</target>
       </trans-unit>
       <trans-unit id="Triggers laws on settlements influencing the deed and the citizen's settlements." xml:space="preserve">
         <source xml:space="preserve">Triggers laws on settlements influencing the deed and the citizen's settlements.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Het activeert wetten voor nederzettingen die invloed hebben op de akte en de nederzettingen van de burgers.</target>
+        <target xml:space="preserve" state="translated">Activeert wetten van nederzettingen die invloed hebben op de akte en van de nederzettingen van de burger.</target>
       </trans-unit>
       <trans-unit id="Eat Food In Dinner Party" xml:space="preserve">
         <source xml:space="preserve">Eat Food In Dinner Party</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Eet eten tijdens een etentje</target>
+        <target xml:space="preserve" state="translated">Eten op een etentje</target>
       </trans-unit>
       <trans-unit id="The food that was eaten." xml:space="preserve">
         <source xml:space="preserve">The food that was eaten.</source>
@@ -69581,7 +69580,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="A citizen ate a food item at a dinner party." xml:space="preserve">
         <source xml:space="preserve">A citizen ate a food item at a dinner party.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Een burger at iets te eten tijdens een etentje.</target>
+        <target xml:space="preserve" state="translated">Een burger heeft iets gegeten tijdens een etentje.</target>
       </trans-unit>
       <trans-unit id="Matches Citizen" xml:space="preserve">
         <source xml:space="preserve">Matches Citizen</source>
@@ -69609,7 +69608,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Get the owner (citizen or title) of a given deed." xml:space="preserve">
         <source xml:space="preserve">Get the owner (citizen or title) of a given deed.</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Zoek de eigenaar (burger of titel) van een bepaalde akte op.</target>
+        <target xml:space="preserve" state="translated">Zoek de eigenaar (burger of titel) van een bepaalde akte op.</target>
       </trans-unit>
       <trans-unit id="notificationstats" xml:space="preserve">
         <source xml:space="preserve">notificationstats</source>
@@ -69660,7 +69659,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Private Dinner Party (Hide dinner parties from public announcements)" xml:space="preserve">
         <source xml:space="preserve">Private Dinner Party (Hide dinner parties from public announcements)</source>
-        <target xml:space="preserve" state="needs-translation" state-qualifier="leveraged-mt">Privé-etentje (Verberg etentjes voor openbare aankondigingen)</target>
+        <target xml:space="preserve" state="translated">Privé-etentje (etentjes verbergen in openbare aankondigingen)</target>
       </trans-unit>
       <trans-unit id="Craft Garbage Ratio" xml:space="preserve">
         <source xml:space="preserve">Craft Garbage Ratio</source>
@@ -71506,6 +71505,7 @@ Ctrl - x100</target>
       </trans-unit>
       <trans-unit id="Maximum number of dinner parties that can be started on a single claim (deed) per day. Set to 0 or less for no limit.">
         <source xml:space="preserve">Maximum number of dinner parties that can be started on a single claim (deed) per day. Set to 0 or less for no limit.</source>
+        <target state="translated">Maximaal aantal etentjes dat per dag op één grondbezit (akte) kan worden begonnen. Stel in op 0 of lager voor geen limiet.</target>
       </trans-unit>
       <trans-unit id="Maximum number of dinner parties that can be started within a single settlement per day. Set to 0 or less for no limit.">
         <source xml:space="preserve">Maximum number of dinner parties that can be started within a single settlement per day. Set to 0 or less for no limit.</source>
@@ -73237,6 +73237,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="Dinner party is {0}, finishes in {1}.">
         <source xml:space="preserve">Dinner party is <ph id="0">{0}</ph>, finishes in <ph id="1">{1}</ph>.</source>
+        <target state="translated">Het etentje is <ph id="0">{0}</ph>, eindigt over <ph id="1">{1}</ph>.</target>
       </trans-unit>
       <trans-unit id="none assigned yet">
         <source xml:space="preserve">none assigned yet</source>
@@ -73448,6 +73449,7 @@ Population after: <ph id="5">{5}</ph></source>
       </trans-unit>
       <trans-unit id="{0} {1} are sitting in linked storages that are not enabled as inputs — tick them in the Storage tab (storages on another deed never link themselves).">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> are sitting in linked storages that are not enabled as inputs — tick them in the Storage tab (storages on another deed never link themselves).</source>
+        <target state="translated"><ph id="0">{0}</ph> <ph id="1">{1}</ph> liggen in gekoppelde opslag die niet als invoer is ingeschakeld — vink ze aan op het tabblad Opslag (opslag op een andere akte koppelt nooit vanzelf).</target>
       </trans-unit>
       <trans-unit id="{0} {1} are in linked storages that are not enabled as inputs — tick them in the Storage tab.">
         <source xml:space="preserve"><ph id="0">{0}</ph> <ph id="1">{1}</ph> are in linked storages that are not enabled as inputs — tick them in the Storage tab.</source>
@@ -76345,6 +76347,7 @@ Use it to keep money aside for wages, taxes or anything else paid from the same 
       </trans-unit>
       <trans-unit id="Allows eating dinner party courses past the stomach capacity. The extra calories stay until they are spent.">
         <source xml:space="preserve">Allows eating dinner party courses past the stomach capacity. The extra calories stay until they are spent.</source>
+        <target state="translated">Hiermee kun je op een etentje meer gangen eten dan je maag aankan. De extra calorieën blijven tot ze verbruikt zijn.</target>
       </trans-unit>
       <trans-unit id="Maximum calories while overeating, as a multiple of the stomach capacity.">
         <source xml:space="preserve">Maximum calories while overeating, as a multiple of the stomach capacity.</source>
@@ -78769,6 +78772,7 @@ Performance impact: Medium</source>
       </trans-unit>
       <trans-unit id="No deed at current location.">
         <source xml:space="preserve">No deed at current location.</source>
+        <target state="translated">Geen akte op de huidige locatie.</target>
       </trans-unit>
       <trans-unit id="Unclaimed this plot from {0}.">
         <source xml:space="preserve">Unclaimed this plot from <ph id="0">{0}</ph>.</source>
