@@ -4,7 +4,7 @@
     <body>
       <trans-unit id="1" xml:space="preserve">
         <source xml:space="preserve">404 page not found</source>
-        <target xml:space="preserve" state="translated">404 Página no encontrada</target>
+        <target xml:space="preserve" state="translated">404: Página no encontrada</target>
       </trans-unit>
       <trans-unit id="2" xml:space="preserve">
         <source xml:space="preserve">Allow Debug Calls</source>
@@ -12,15 +12,15 @@
       </trans-unit>
       <trans-unit id="3" xml:space="preserve">
         <source xml:space="preserve">Private Server</source>
-        <target xml:space="preserve" state="translated">Servidor Privado</target>
+        <target xml:space="preserve" state="translated">Servidor privado</target>
       </trans-unit>
       <trans-unit id="4" xml:space="preserve">
         <source xml:space="preserve">White list</source>
-        <target xml:space="preserve" state="translated">Lista Blanca</target>
+        <target xml:space="preserve" state="translated">Lista blanca</target>
       </trans-unit>
       <trans-unit id="5" xml:space="preserve">
         <source xml:space="preserve">Black list</source>
-        <target xml:space="preserve" state="translated">Lista Negra</target>
+        <target xml:space="preserve" state="translated">Lista negra</target>
       </trans-unit>
       <trans-unit id="6" xml:space="preserve">
         <source xml:space="preserve">Admin</source>
@@ -28,11 +28,11 @@
       </trans-unit>
       <trans-unit id="7" xml:space="preserve">
         <source xml:space="preserve">Max Slots</source>
-        <target xml:space="preserve" state="translated">Slots Máximos</target>
+        <target xml:space="preserve" state="translated">Máximos espacios</target>
       </trans-unit>
       <trans-unit id="8" xml:space="preserve">
         <source xml:space="preserve">Spawn location</source>
-        <target xml:space="preserve" state="translated">Ubicación de Aparición</target>
+        <target xml:space="preserve" state="translated">Ubicación de aparición</target>
       </trans-unit>
       <trans-unit id="9" xml:space="preserve">
         <source xml:space="preserve">Reputations</source>
@@ -48,7 +48,7 @@
       </trans-unit>
       <trans-unit id="12" xml:space="preserve">
         <source xml:space="preserve">Public server</source>
-        <target xml:space="preserve" state="translated">Servidor Público</target>
+        <target xml:space="preserve" state="translated">Servidor público</target>
       </trans-unit>
       <trans-unit id="13" xml:space="preserve">
         <source xml:space="preserve">IP address</source>
@@ -56,11 +56,11 @@
       </trans-unit>
       <trans-unit id="14" xml:space="preserve">
         <source xml:space="preserve">Game server port</source>
-        <target xml:space="preserve" state="translated">Puerto del Servidor de Juego</target>
+        <target xml:space="preserve" state="translated">Puerto del servidor del juego</target>
       </trans-unit>
       <trans-unit id="15" xml:space="preserve">
         <source xml:space="preserve">Web server port</source>
-        <target xml:space="preserve" state="translated">Web del Servidor de Juego</target>
+        <target xml:space="preserve" state="translated">Puerto del servidor de la página web</target>
       </trans-unit>
       <trans-unit id="16" xml:space="preserve">
         <source xml:space="preserve">Rate</source>
@@ -68,7 +68,7 @@
       </trans-unit>
       <trans-unit id="17" xml:space="preserve">
         <source xml:space="preserve">Server browser service</source>
-        <target xml:space="preserve" state="translated">Navegador del servidor</target>
+        <target xml:space="preserve" state="translated">Servicio de navegador de servidores</target>
       </trans-unit>
       <trans-unit id="18" xml:space="preserve">
         <source xml:space="preserve">SAVE</source>
@@ -76,27 +76,27 @@
       </trans-unit>
       <trans-unit id="19" xml:space="preserve">
         <source xml:space="preserve">Cause &amp; Effect Explorer</source>
-        <target xml:space="preserve" state="translated">Visor de Causa y Efecto</target>
+        <target xml:space="preserve" state="translated">Visor de causa y efecto</target>
       </trans-unit>
       <trans-unit id="20" xml:space="preserve">
         <source xml:space="preserve">Select Category</source>
-        <target xml:space="preserve" state="translated">Seleccionar Categoría</target>
+        <target xml:space="preserve" state="translated">Seleccionar categoría</target>
       </trans-unit>
       <trans-unit id="21" xml:space="preserve">
         <source xml:space="preserve">Select Layer</source>
-        <target xml:space="preserve" state="translated">Seleccionar Capa</target>
+        <target xml:space="preserve" state="translated">Seleccionar capa</target>
       </trans-unit>
       <trans-unit id="22" xml:space="preserve">
         <source xml:space="preserve">Maps showing 400 square meters centered at 50</source>
-        <target xml:space="preserve" state="translated">Los mapas muestras 400 m2 centrados en las coordenadas 50,50;50</target>
+        <target xml:space="preserve" state="translated">Los mapas muestras 400 m² centrados en las coordenadas 50,50</target>
       </trans-unit>
       <trans-unit id="23" xml:space="preserve">
         <source xml:space="preserve">Eco Elections</source>
-        <target xml:space="preserve" state="translated">Eco Elecciones</target>
+        <target xml:space="preserve" state="translated">Elecciones de Eco</target>
       </trans-unit>
       <trans-unit id="24" xml:space="preserve">
         <source xml:space="preserve">Select an election from the menu or you can run for office</source>
-        <target xml:space="preserve" state="translated">Elige unas elecciones del menú o preséntate como candidato</target>
+        <target xml:space="preserve" state="translated">Elige una elecciones del menú o preséntate como candidato</target>
       </trans-unit>
       <trans-unit id="25" xml:space="preserve">
         <source xml:space="preserve">Candidates</source>
@@ -104,19 +104,19 @@
       </trans-unit>
       <trans-unit id="26" xml:space="preserve">
         <source xml:space="preserve">Elected officials receive 15 property claims</source>
-        <target xml:space="preserve" state="translated">Los Funcionarios electos reciben 15 reclamos de propiedad</target>
+        <target xml:space="preserve" state="translated">Los funcionarios electos reciben 15 reclamos de propiedad</target>
       </trans-unit>
       <trans-unit id="27" xml:space="preserve">
         <source xml:space="preserve">When a Treasury is built, they can set taxes (feature in progress)</source>
-        <target xml:space="preserve" state="translated">Cuando se construye un tesoro, puede establecer impuestos (función en curso), they can set taxes (feature in progress)</target>
+        <target xml:space="preserve" state="translated">Cuando se construye una tesorería, pueden establecer impuestos</target>
       </trans-unit>
       <trans-unit id="28" xml:space="preserve">
         <source xml:space="preserve">This election uses</source>
-        <target xml:space="preserve" state="translated">Esta elección se utiliza</target>
+        <target xml:space="preserve" state="translated">Esta elección utiliza</target>
       </trans-unit>
       <trans-unit id="29" xml:space="preserve">
         <source xml:space="preserve">Instant Runoff Voting</source>
-        <target xml:space="preserve" state="translated">Desempate Electoral Instantáneo</target>
+        <target xml:space="preserve" state="translated">Desempate electoral instantáneo</target>
       </trans-unit>
       <trans-unit id="30" xml:space="preserve">
         <source xml:space="preserve">Submit Vote</source>
@@ -124,7 +124,7 @@
       </trans-unit>
       <trans-unit id="31" xml:space="preserve">
         <source xml:space="preserve">Run For Office</source>
-        <target xml:space="preserve" state="translated">Postularse para un Cargo</target>
+        <target xml:space="preserve" state="translated">Postularse para un cargo</target>
       </trans-unit>
       <trans-unit id="32" xml:space="preserve">
         <source xml:space="preserve">Remove Self</source>
@@ -152,7 +152,7 @@
       </trans-unit>
       <trans-unit id="38" xml:space="preserve">
         <source xml:space="preserve">Day</source>
-        <target xml:space="preserve" state="translated">Dia</target>
+        <target xml:space="preserve" state="translated">Día</target>
       </trans-unit>
       <trans-unit id="39" xml:space="preserve">
         <source xml:space="preserve">Enter your response</source>
@@ -164,7 +164,7 @@
       </trans-unit>
       <trans-unit id="41" xml:space="preserve">
         <source xml:space="preserve">Remove Map</source>
-        <target xml:space="preserve" state="translated">Eliminar Mapa</target>
+        <target xml:space="preserve" state="translated">Eliminar mapa</target>
       </trans-unit>
       <trans-unit id="42" xml:space="preserve">
         <source xml:space="preserve">Submit</source>
@@ -176,7 +176,7 @@
       </trans-unit>
       <trans-unit id="44" xml:space="preserve">
         <source xml:space="preserve">To start a new election, you must add yourself as a candidate</source>
-        <target xml:space="preserve" state="translated">Para iniciar una nueva elección, debe añadirse como candidato, you must add yourself as a candidate</target>
+        <target xml:space="preserve" state="translated">Para iniciar una nueva elección, debes añadirte como candidato</target>
       </trans-unit>
       <trans-unit id="45" xml:space="preserve">
         <source xml:space="preserve">Please explain why you should be elected</source>
@@ -192,11 +192,11 @@
       </trans-unit>
       <trans-unit id="50" xml:space="preserve">
         <source xml:space="preserve">Cause &amp; Effect</source>
-        <target xml:space="preserve" state="translated">Causa y Efecto</target>
+        <target xml:space="preserve" state="translated">Causa y efecto</target>
       </trans-unit>
       <trans-unit id="51" xml:space="preserve">
         <source xml:space="preserve">Run For Office</source>
-        <target xml:space="preserve" state="translated">Presentarse como Candidato</target>
+        <target xml:space="preserve" state="translated">Presentarse como candidato</target>
       </trans-unit>
       <trans-unit id="52" xml:space="preserve">
         <source xml:space="preserve">Current Election</source>
@@ -232,7 +232,7 @@
       </trans-unit>
       <trans-unit id="63" xml:space="preserve">
         <source xml:space="preserve">Bars</source>
-        <target xml:space="preserve" state="translated">Lingotes</target>
+        <target xml:space="preserve" state="translated">Barras</target>
       </trans-unit>
       <trans-unit id="64" xml:space="preserve">
         <source xml:space="preserve">Day</source>
@@ -248,7 +248,7 @@
       </trans-unit>
       <trans-unit id="67" xml:space="preserve">
         <source xml:space="preserve">Cause &amp; Effect Exploration</source>
-        <target xml:space="preserve" state="translated">Exploración de las causas / efectos</target>
+        <target xml:space="preserve" state="translated">Exploración de las causas y efectos</target>
       </trans-unit>
       <trans-unit id="68" xml:space="preserve">
         <source xml:space="preserve">Users Config</source>
@@ -256,7 +256,7 @@
       </trans-unit>
       <trans-unit id="69" xml:space="preserve">
         <source xml:space="preserve">Require Authentication</source>
-        <target xml:space="preserve" state="translated">Requiere Autenticación</target>
+        <target xml:space="preserve" state="translated">Requerir autenticación</target>
       </trans-unit>
       <trans-unit id="70" xml:space="preserve">
         <source xml:space="preserve">days/sec</source>
@@ -264,7 +264,7 @@
       </trans-unit>
       <trans-unit id="71" xml:space="preserve">
         <source xml:space="preserve">In-Game Actions</source>
-        <target xml:space="preserve" state="translated">Acciones en juego</target>
+        <target xml:space="preserve" state="translated">Acciones en el juego</target>
       </trans-unit>
       <trans-unit id="72" xml:space="preserve">
         <source xml:space="preserve">Eco Laws</source>
@@ -284,7 +284,7 @@
       </trans-unit>
       <trans-unit id="76" xml:space="preserve">
         <source xml:space="preserve">Current Results</source>
-        <target xml:space="preserve" state="translated">Resultados Actuales</target>
+        <target xml:space="preserve" state="translated">Resultados actuales</target>
       </trans-unit>
       <trans-unit id="77" xml:space="preserve">
         <source xml:space="preserve">This law was passed</source>
@@ -300,11 +300,11 @@
       </trans-unit>
       <trans-unit id="80" xml:space="preserve">
         <source xml:space="preserve">Add Graph</source>
-        <target xml:space="preserve" state="translated">Añadir Gráfico</target>
+        <target xml:space="preserve" state="translated">Añadir gráfico</target>
       </trans-unit>
       <trans-unit id="81" xml:space="preserve">
         <source xml:space="preserve">Add Map</source>
-        <target xml:space="preserve" state="translated">Añadir Mapa</target>
+        <target xml:space="preserve" state="translated">Añadir mapa</target>
       </trans-unit>
       <trans-unit id="82" xml:space="preserve">
         <source xml:space="preserve">Cancel</source>
@@ -328,7 +328,7 @@
       </trans-unit>
       <trans-unit id="87" xml:space="preserve">
         <source xml:space="preserve">Hold right click to draw district</source>
-        <target xml:space="preserve" state="translated">Mantén pulsado clic derecho para delimitar un distrito</target>
+        <target xml:space="preserve" state="translated">Mantén pulsado el clic derecho para delimitar un distrito</target>
       </trans-unit>
       <trans-unit id="88" xml:space="preserve">
         <source xml:space="preserve">Reasoning</source>
@@ -336,11 +336,11 @@
       </trans-unit>
       <trans-unit id="89" xml:space="preserve">
         <source xml:space="preserve">Propose Law</source>
-        <target xml:space="preserve" state="translated">Proponer Ley</target>
+        <target xml:space="preserve" state="translated">Proponer ley</target>
       </trans-unit>
       <trans-unit id="90" xml:space="preserve">
         <source xml:space="preserve">Layer Select Dropdown</source>
-        <target xml:space="preserve" state="translated">Menú desplegable de selección de capas</target>
+        <target xml:space="preserve" state="translated">Menú de selección de capas</target>
       </trans-unit>
       <trans-unit id="91" xml:space="preserve">
         <source xml:space="preserve">Terrain</source>
@@ -364,7 +364,7 @@
       </trans-unit>
       <trans-unit id="96" xml:space="preserve">
         <source xml:space="preserve">Argument over laws goes here, maps can be resized to fit with text better later</source>
-        <target xml:space="preserve" state="translated">Especifica aquí el argumento sobre leyes, maps can be resized to fit with text better later</target>
+        <target xml:space="preserve" state="translated">El argumento sobre las leyes va aquí, los mapas pueden redimensionarse más tarde para ajustarse mejor al texto</target>
       </trans-unit>
       <trans-unit id="97" xml:space="preserve">
         <source xml:space="preserve">Student Progress</source>
@@ -384,7 +384,7 @@
       </trans-unit>
       <trans-unit id="101" xml:space="preserve">
         <source xml:space="preserve">No Active Laws</source>
-        <target xml:space="preserve" state="translated">Ninguna ley activa</target>
+        <target xml:space="preserve" state="translated">No hay leyes activas</target>
       </trans-unit>
       <trans-unit id="102" xml:space="preserve">
         <source xml:space="preserve">No Proposed Laws</source>
@@ -400,7 +400,7 @@
       </trans-unit>
       <trans-unit id="105" xml:space="preserve">
         <source xml:space="preserve">Meteor Impact</source>
-        <target xml:space="preserve" state="translated">Impacto de Meteorito</target>
+        <target xml:space="preserve" state="translated">Impacto del meteorito</target>
       </trans-unit>
       <trans-unit id="106" xml:space="preserve">
         <source xml:space="preserve">Plants</source>
@@ -408,7 +408,7 @@
       </trans-unit>
       <trans-unit id="107" xml:space="preserve">
         <source xml:space="preserve">World Size</source>
-        <target xml:space="preserve" state="translated">Tamaño del Mundo</target>
+        <target xml:space="preserve" state="translated">Tamaño del mundo</target>
       </trans-unit>
       <trans-unit id="108" xml:space="preserve">
         <source xml:space="preserve">Pre-Made Graphs</source>
@@ -420,7 +420,7 @@
       </trans-unit>
       <trans-unit id="110" xml:space="preserve">
         <source xml:space="preserve">OK</source>
-        <target xml:space="preserve" state="translated">Vale</target>
+        <target xml:space="preserve" state="translated">OK</target>
       </trans-unit>
       <trans-unit id="111" xml:space="preserve">
         <source xml:space="preserve">Doing Something...</source>
@@ -428,7 +428,7 @@
       </trans-unit>
       <trans-unit id="112" xml:space="preserve">
         <source xml:space="preserve">Some information for you to read!</source>
-        <target xml:space="preserve" state="translated">¡Información para que la leas!</target>
+        <target xml:space="preserve" state="translated">¡Información para leer!</target>
       </trans-unit>
       <trans-unit id="113" xml:space="preserve">
         <source xml:space="preserve">Datasets</source>
@@ -444,7 +444,7 @@
       </trans-unit>
       <trans-unit id="116" xml:space="preserve">
         <source xml:space="preserve">Pie</source>
-        <target xml:space="preserve" state="translated">Pastel</target>
+        <target xml:space="preserve" state="translated">Círculo</target>
       </trans-unit>
       <trans-unit id="117" xml:space="preserve">
         <source xml:space="preserve">Loading</source>
@@ -456,11 +456,11 @@
       </trans-unit>
       <trans-unit id="119" xml:space="preserve">
         <source xml:space="preserve">Player Skill Progress</source>
-        <target xml:space="preserve" state="translated">Progreso de habilidad del jugador</target>
+        <target xml:space="preserve" state="translated">Progreso de habilidades del jugador</target>
       </trans-unit>
       <trans-unit id="120" xml:space="preserve">
         <source xml:space="preserve">Polution Progress</source>
-        <target xml:space="preserve" state="translated">Progreso de la Contaminación</target>
+        <target xml:space="preserve" state="translated">Progreso de la contaminación</target>
       </trans-unit>
       <trans-unit id="121" xml:space="preserve">
         <source xml:space="preserve">A graph with that title already exists! Choose a unique title for your graph.</source>
@@ -528,15 +528,15 @@
       </trans-unit>
       <trans-unit id="137" xml:space="preserve">
         <source xml:space="preserve">Government Activity</source>
-        <target xml:space="preserve" state="translated">Actividad del Gobierno</target>
+        <target xml:space="preserve" state="translated">Actividad del gobierno</target>
       </trans-unit>
       <trans-unit id="138" xml:space="preserve">
         <source xml:space="preserve">User Activity</source>
-        <target xml:space="preserve" state="translated">Actividad del usuario</target>
+        <target xml:space="preserve" state="translated">Actividad de los usuarios</target>
       </trans-unit>
       <trans-unit id="139" xml:space="preserve">
         <source xml:space="preserve">Citizen Activity</source>
-        <target xml:space="preserve" state="translated">Actividad del ciudadano</target>
+        <target xml:space="preserve" state="translated">Actividad de los ciudadanos</target>
       </trans-unit>
       <trans-unit id="140" xml:space="preserve">
         <source xml:space="preserve">No Previous Elections</source>
@@ -560,7 +560,7 @@
       </trans-unit>
       <trans-unit id="145" xml:space="preserve">
         <source xml:space="preserve">sec</source>
-        <target xml:space="preserve" state="translated">s</target>
+        <target xml:space="preserve" state="translated">seg</target>
       </trans-unit>
       <trans-unit id="147" xml:space="preserve">
         <source xml:space="preserve">Projected result</source>
@@ -580,7 +580,7 @@
       </trans-unit>
       <trans-unit id="151" xml:space="preserve">
         <source xml:space="preserve">Title</source>
-        <target xml:space="preserve" state="translated">Titulo</target>
+        <target xml:space="preserve" state="translated">Título</target>
       </trans-unit>
       <trans-unit id="152" xml:space="preserve">
         <source xml:space="preserve">Winner</source>
@@ -588,7 +588,7 @@
       </trans-unit>
       <trans-unit id="153" xml:space="preserve">
         <source xml:space="preserve">Ended</source>
-        <target xml:space="preserve" state="translated">Terminado</target>
+        <target xml:space="preserve" state="translated">Terminada</target>
       </trans-unit>
       <trans-unit id="154" xml:space="preserve">
         <source xml:space="preserve">ago</source>
@@ -652,7 +652,7 @@
       </trans-unit>
       <trans-unit id="170" xml:space="preserve">
         <source xml:space="preserve">Since</source>
-        <target xml:space="preserve" state="needs-translation">Desde</target>
+        <target xml:space="preserve" state="translated">Iniciada</target>
       </trans-unit>
       <trans-unit id="171" xml:space="preserve">
         <source xml:space="preserve">Submitting</source>
@@ -704,211 +704,211 @@
       </trans-unit>
       <trans-unit id="183" xml:space="preserve">
         <source xml:space="preserve">TwitchVotes</source>
-        <target xml:space="preserve" state="needs-translation">Votos de Twitch</target>
+        <target xml:space="preserve" state="translated">Votos de Twitch</target>
       </trans-unit>
       <trans-unit id="184" xml:space="preserve">
         <source xml:space="preserve">UserVotes</source>
-        <target xml:space="preserve" state="needs-translation">Votos de los usuarios</target>
+        <target xml:space="preserve" state="translated">Votos de los jugadores</target>
       </trans-unit>
       <trans-unit id="185" xml:space="preserve">
         <source xml:space="preserve">When a Treasury is built</source>
-        <target xml:space="preserve" state="translated">Cuando se construye un tesoro, puede establecer impuestos (función en curso)</target>
+        <target xml:space="preserve" state="translated">Cuando se construye una tesorería</target>
       </trans-unit>
       <trans-unit id="186" xml:space="preserve">
         <source xml:space="preserve">The meteor has struck</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">El meteorito ha golpeado</target>
       </trans-unit>
       <trans-unit id="187" xml:space="preserve">
         <source xml:space="preserve">Laws</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Leyes</target>
       </trans-unit>
       <trans-unit id="188" xml:space="preserve">
         <source xml:space="preserve">Loading...</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Cargando...</target>
       </trans-unit>
       <trans-unit id="189" xml:space="preserve">
         <source xml:space="preserve">You have not voted on this issue.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">No has votado en este tema.</target>
       </trans-unit>
       <trans-unit id="190" xml:space="preserve">
         <source xml:space="preserve">Not logged in</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">No has iniciado sesión</target>
       </trans-unit>
       <trans-unit id="191" xml:space="preserve">
         <source xml:space="preserve">Version</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Versión</target>
       </trans-unit>
       <trans-unit id="192" xml:space="preserve">
         <source xml:space="preserve">QuickJoin</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">QuickJoin</target>
       </trans-unit>
       <trans-unit id="193" xml:space="preserve">
         <source xml:space="preserve">Click here to join.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Haz clic aquí para unirte.</target>
       </trans-unit>
       <trans-unit id="194" xml:space="preserve">
         <source xml:space="preserve">Click to copy QuickJoin link to clipboard</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Haz clic para copiar el enlace de QuickJoin al portapapeles</target>
       </trans-unit>
       <trans-unit id="195" xml:space="preserve">
         <source xml:space="preserve">Copied!</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Copiado!</target>
       </trans-unit>
       <trans-unit id="196" xml:space="preserve">
         <source xml:space="preserve">Your browser does not support copying this url to your clipboard.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Tu navegador no admite copiar esta URL al portapapeles.</target>
       </trans-unit>
       <trans-unit id="197" xml:space="preserve">
         <source xml:space="preserve">Copy and paste this link instead:</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Copia y pega este enlace en su lugar:</target>
       </trans-unit>
       <trans-unit id="198" xml:space="preserve">
         <source xml:space="preserve">WebGL isn't available</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">WebGL no está disponible</target>
       </trans-unit>
       <trans-unit id="199" xml:space="preserve">
         <source xml:space="preserve">Low</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Bajo</target>
       </trans-unit>
       <trans-unit id="200" xml:space="preserve">
         <source xml:space="preserve">High</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Alto</target>
       </trans-unit>
       <trans-unit id="201" xml:space="preserve">
         <source xml:space="preserve">secs</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">seg</target>
       </trans-unit>
       <trans-unit id="202" xml:space="preserve">
         <source xml:space="preserve">No Data</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">No hay datos</target>
       </trans-unit>
       <trans-unit id="203" xml:space="preserve">
         <source xml:space="preserve">Click and drag the candidates to put them in your order of preference. If your first choice doesn't have enough votes to win, your second choice will be used, etc.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Haz clic y arrastra a los candidatos para ordenarlos según tu preferencia. Si tu primera opción no tiene suficientes votos para ganar, se usará tu segunda opción, y así sucesivamente.</target>
       </trans-unit>
       <trans-unit id="204" xml:space="preserve">
         <source xml:space="preserve">Drag candidates here to vote</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Arrastra a los candidatos aquí para votar</target>
       </trans-unit>
       <trans-unit id="205" xml:space="preserve">
         <source xml:space="preserve">This election is conducted with Instant Runoff Voting. This means that if a citizen's first choice candidate doesn't have enough votes to win, their vote goes instead to their second choice candidate, then third choice, and so on. This table shows each round of removal and how many votes each candidate has. For more info, see</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Esta elección se realiza mediante voto de segunda vuelta instantánea. Esto significa que si el candidato elegido en primer lugar por un ciudadano no tiene suficientes votos para ganar, su voto pasa en su lugar a su candidato de segunda opción, luego a la tercera opción, y así sucesivamente. Esta tabla muestra cada ronda de eliminación y cuántos votos tiene cada candidato. Para más información, consulta</target>
       </trans-unit>
       <trans-unit id="206" xml:space="preserve">
         <source xml:space="preserve">This election is conducted using the rules of </source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Esta elección se realiza siguiendo las reglas de </target>
       </trans-unit>
       <trans-unit id="207" xml:space="preserve">
         <source xml:space="preserve">Success</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Éxito</target>
       </trans-unit>
       <trans-unit id="208" xml:space="preserve">
         <source xml:space="preserve">Oops..</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Upa..</target>
       </trans-unit>
       <trans-unit id="209" xml:space="preserve">
         <source xml:space="preserve">You must be logged in to do that</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Debes iniciar sesión para hacer eso</target>
       </trans-unit>
       <trans-unit id="210" xml:space="preserve">
         <source xml:space="preserve">Unknown error trying to vote</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Error desconocido al intentar votar</target>
       </trans-unit>
       <trans-unit id="211" xml:space="preserve">
         <source xml:space="preserve">Forbidden</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Prohibido</target>
       </trans-unit>
       <trans-unit id="212" xml:space="preserve">
         <source xml:space="preserve">To add comment you need to access from the game server</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Para añadir un comentario necesitas acceder desde el servidor del juego</target>
       </trans-unit>
       <trans-unit id="213" xml:space="preserve">
         <source xml:space="preserve">Session Expired</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Sesión caducada</target>
       </trans-unit>
       <trans-unit id="214" xml:space="preserve">
         <source xml:space="preserve">Your session has expired. Please close the page and re-open from the game.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Tu sesión ha caducado. Cierra la página y vuelve a abrirla desde el juego.</target>
       </trans-unit>
       <trans-unit id="215" xml:space="preserve">
         <source xml:space="preserve">You are not logged in or session has expired</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">No has iniciado sesión o la sesión ha caducado</target>
       </trans-unit>
       <trans-unit id="216" xml:space="preserve">
         <source xml:space="preserve">You will not be able to vote while logged out, To login please re-open this page from the game.</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">No podrás votar mientras no hayas iniciado sesión. Para iniciar sesión, vuelve a abrir esta página desde el juego.</target>
       </trans-unit>
       <trans-unit id="217" xml:space="preserve">
         <source xml:space="preserve">day</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">día</target>
       </trans-unit>
       <trans-unit id="218" xml:space="preserve">
         <source xml:space="preserve">Theme</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Tema</target>
       </trans-unit>
       <trans-unit id="219" xml:space="preserve">
         <source xml:space="preserve">Follow system theme</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Utilizar tema del sistema</target>
       </trans-unit>
       <trans-unit id="220" xml:space="preserve">
         <source xml:space="preserve">Light theme</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Tema claro</target>
       </trans-unit>
       <trans-unit id="221" xml:space="preserve">
         <source xml:space="preserve">Dark theme</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Tema oscuro</target>
       </trans-unit>
       <trans-unit id="222" xml:space="preserve">
         <source xml:space="preserve">Search previous elections</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Buscar elecciones anteriores</target>
       </trans-unit>
       <trans-unit id="223" xml:space="preserve">
         <source xml:space="preserve">Global</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Global</target>
       </trans-unit>
       <trans-unit id="224" xml:space="preserve">
         <source xml:space="preserve">Search running elections</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Buscar elecciones activas</target>
       </trans-unit>
       <trans-unit id="225" xml:space="preserve">
         <source xml:space="preserve">Add to ranking</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Agregar al ranking</target>
       </trans-unit>
       <trans-unit id="226" xml:space="preserve">
         <source xml:space="preserve">Move up</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Mover para arriba</target>
       </trans-unit>
       <trans-unit id="227" xml:space="preserve">
         <source xml:space="preserve">Move down</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Mover para abajo</target>
       </trans-unit>
       <trans-unit id="228" xml:space="preserve">
         <source xml:space="preserve">Remove from ranking</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Quitar del ranking</target>
       </trans-unit>
       <trans-unit id="229" xml:space="preserve">
         <source xml:space="preserve">Add a graph</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Agregar al gráfico</target>
       </trans-unit>
       <trans-unit id="230" xml:space="preserve">
         <source xml:space="preserve">Add a map</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Agregar al mapa</target>
       </trans-unit>
       <trans-unit id="231" xml:space="preserve">
         <source xml:space="preserve">World map</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Mapa del mundo</target>
       </trans-unit>
       <trans-unit id="232" xml:space="preserve">
         <source xml:space="preserve">Play or pause</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Reproducir o pausar</target>
       </trans-unit>
       <trans-unit id="233" xml:space="preserve">
         <source xml:space="preserve">Playback speed</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Velocidad de reproducción</target>
       </trans-unit>
       <trans-unit id="234" xml:space="preserve">
         <source xml:space="preserve">Map legend</source>
-        <target xml:space="preserve" state="needs-translation"></target>
+        <target xml:space="preserve" state="translated">Leyenda del mapa</target>
       </trans-unit>
     </body>
   </file>
