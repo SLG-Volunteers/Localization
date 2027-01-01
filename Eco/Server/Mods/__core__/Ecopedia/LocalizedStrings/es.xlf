@@ -3707,6 +3707,7 @@ Acid Rain Pollution is the one layer you never dump: it falls. Where air polluti
       </trans-unit>
       <trans-unit id="447">
         <source xml:space="preserve">Remediation</source>
+        <target state="translated">Descontaminación</target>
       </trans-unit>
       <trans-unit id="448">
         <source xml:space="preserve">
@@ -3720,6 +3721,7 @@ Decontamination is also the only thing that works past a layer's self-cleaning c
       </trans-unit>
       <trans-unit id="450">
         <source xml:space="preserve">Garbage Blocks</source>
+        <target state="translated">Bloques de Basura</target>
       </trans-unit>
       <trans-unit id="451">
         <source xml:space="preserve">
@@ -3735,6 +3737,7 @@ Whatever is left below a full block carries over and mixes with what comes next,
       </trans-unit>
       <trans-unit id="452">
         <source xml:space="preserve">Sorting at the Source</source>
+        <target state="translated">Separando en la fuente</target>
       </trans-unit>
       <trans-unit id="453">
         <source xml:space="preserve">
@@ -3743,6 +3746,7 @@ A crafting table keeps one garbage store for every recipe it crafts. A table ded
       </trans-unit>
       <trans-unit id="454">
         <source xml:space="preserve">Efficiency</source>
+        <target state="translated">Eficiencia</target>
       </trans-unit>
       <trans-unit id="455">
         <source xml:space="preserve">
@@ -3751,6 +3755,7 @@ Recyclers and sorters lose part of what they process. Their efficiency is the sh
       </trans-unit>
       <trans-unit id="456">
         <source xml:space="preserve">Transport</source>
+        <target state="translated">Transporte</target>
       </trans-unit>
       <trans-unit id="457">
         <source xml:space="preserve">
@@ -3759,12 +3764,14 @@ Polluting waste carried in a vehicle only pollutes once the vehicle has stayed t
       </trans-unit>
       <trans-unit id="458">
         <source xml:space="preserve">Buildings must hold themselves up: blocks that no longer touch the ground fall, and blocks that stick out too far or carry too much break.</source>
+        <target state="translated">Edificifaciones deven mantenerse por su cuenta: bloques que no tocan el suelo se caen y bloques que se extienden demasiado lateralmente o soportan demasiado peso se rompen.</target>
       </trans-unit>
       <trans-unit id="459">
         <source xml:space="preserve">Every block you build has to be carried, down to the ground. Each material has three numbers, shown on the tooltip of each block: its horizontal support (how far it reaches out from a column), its Structural Weight, and the supported weight, the Structural Weight piled on it that it can carry. Constructed blocks that fall turn into garbage, mostly mixed, with some blocks of the scraps they are made of (wood scrap, iron scrap...); natural blocks fall as they are. Piles of items set down on the ground fall straight as they are when nothing is under them. Pipes never fall and hold nothing up: what falls goes through them, and a pipe routed through a block breaks with it.</source>
       </trans-unit>
       <trans-unit id="460">
         <source xml:space="preserve">The rules</source>
+        <target state="translated">Las reglas</target>
       </trans-unit>
       <trans-unit id="461">
         <source xml:space="preserve">Stay connected. A block that no longer touches the ground, even through other blocks on its side, falls.
@@ -3776,12 +3783,14 @@ Supported weight: how much a block carries. A block carries only what is straigh
       </trans-unit>
       <trans-unit id="462">
         <source xml:space="preserve">Shapes</source>
+        <target state="translated">Formas</target>
       </trans-unit>
       <trans-unit id="463">
         <source xml:space="preserve">Most shapes hold like the full block, so you can decorate freely. A few have a job, shown as a bonus or malus on the hammer's shape picker: a column carries half again as much but must stand on what is under it, without reaching out at all; floors reach a quarter further; roofs reach as far as floors but, meant for the top, carry a quarter less.</source>
       </trans-unit>
       <trans-unit id="464">
         <source xml:space="preserve">How far can I go?</source>
+        <target state="translated">¿Cuanto se puede extender?</target>
       </trans-unit>
       <trans-unit id="465">
         <source xml:space="preserve">
@@ -3798,18 +3807,21 @@ A bridge held at both ends spans twice its horizontal support. Long floors need 
       </trans-unit>
       <trans-unit id="466">
         <source xml:space="preserve">Building against the terrain</source>
+        <target state="translated">Construyendo en base al terreno</target>
       </trans-unit>
       <trans-unit id="467">
         <source xml:space="preserve">Natural terrain anchors whatever is built on it: a block touching rock on any side is held like one resting on the ground, so a room dug into a hill can hang shelves and beams from its walls. Rock beside a block also takes its weight: a column built against the wall of a pit carries nothing down to its foot, and only what rises above the rock piles up again. Loose ground (dirt, sand, clay, gravel) gives no such grip, and holds what is built against it only where it stands on rock all the way down. Garbage and scrap never hold anything but what is set on them. Terrain never weighs on buildings, but natural blocks set on a building do: a field on a roof weighs on it, and it holds nothing built out of it.</source>
       </trans-unit>
       <trans-unit id="468">
         <source xml:space="preserve">Mines and cave-ins</source>
+        <target state="translated">Minas y derrumbes</target>
       </trans-unit>
       <trans-unit id="469">
         <source xml:space="preserve">When cave-ins are on, rock above a hole follows the horizontal support rule: a ceiling spans twice the horizontal support of its rock, about 10 blocks in soft sandstone and shale, 14 in common stone, 18 in granite, basalt and gneiss, however deep the tunnel. Dig wider and leave pillars, or prop the ceiling up with a construction that reaches the ground by itself, like a column standing on the tunnel floor; a plank stuck under the ceiling does not count. Loose ground has no horizontal support: it pours down as soon as nothing holds it from below, and keeps a slope: a free pile of it stands at most 2 high and slides down anything steeper, unless it sits on a rock or masonry ledge or is wedged between two solids. Fallen rock stays rock.</source>
       </trans-unit>
       <trans-unit id="470">
         <source xml:space="preserve">Seeing the weight</source>
+        <target state="translated">Observando el peso</target>
       </trans-unit>
       <trans-unit id="471">
         <source xml:space="preserve">
@@ -3820,6 +3832,7 @@ When something you build or remove overloads a block, it cracks for a while befo
       </trans-unit>
       <trans-unit id="472">
         <source xml:space="preserve">Servers</source>
+        <target state="translated">Servidores</target>
       </trans-unit>
       <trans-unit id="473">
         <source xml:space="preserve">Each of these rules can be turned on or off by the server, and turned off in some claims or districts.</source>
